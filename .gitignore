@@ -1,0 +1,8 @@
+.cache/
+results/
+.env
+*.env
+__pycache__/
+*.pyc
+MAGIC/
+.venv/
