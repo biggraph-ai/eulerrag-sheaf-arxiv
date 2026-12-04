@@ -1,0 +1,759 @@
+{
+  "args": {
+    "graphs": "grid,ba,regular3",
+    "sizes": "1000,10000,100000",
+    "budgets": "100,300,1000,3000",
+    "retrievers": "bfs,cycle,cycle2",
+    "trials": 100,
+    "sigma": 0.5,
+    "delta": 4.0,
+    "seed": 0,
+    "out": "results/scale"
+  },
+  "results": {
+    "grid/967": {
+      "facts": 967,
+      "entities": 506,
+      "capacity": 462,
+      "solver": "cholesky",
+      "build_seconds": 0.02,
+      "full_solve_seconds_median": 0.0001,
+      "full_auroc": 1.0,
+      "full_loc": 1.0,
+      "full_checkable": 1.0,
+      "bfs100": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "grid/9799": {
+      "facts": 9799,
+      "entities": 4970,
+      "capacity": 4830,
+      "solver": "cholesky",
+      "build_seconds": 0.03,
+      "full_solve_seconds_median": 0.001,
+      "full_auroc": 0.997,
+      "full_loc": 0.99,
+      "full_checkable": 1.0,
+      "bfs100": {
+        "auroc": 0.998,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 0.998,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 0.998,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 0.997,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "grid/99457": {
+      "facts": 99457,
+      "entities": 49952,
+      "capacity": 49506,
+      "solver": "cholesky",
+      "build_seconds": 0.29,
+      "full_solve_seconds_median": 0.0115,
+      "full_auroc": 1.0,
+      "full_loc": 1.0,
+      "bfs100": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 1.0,
+        "loc": 1.0,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "ba/1000": {
+      "facts": 1000,
+      "entities": 502,
+      "capacity": 499,
+      "solver": "cholesky",
+      "build_seconds": 0.01,
+      "full_solve_seconds_median": 0.0002,
+      "full_auroc": 0.995,
+      "full_loc": 0.87,
+      "full_checkable": 1.0,
+      "bfs100": {
+        "auroc": 0.852,
+        "loc": 0.56,
+        "checkable": 0.74,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 0.965,
+        "loc": 0.83,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 0.967,
+        "loc": 0.87,
+        "checkable": 0.99,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 0.985,
+        "loc": 0.85,
+        "checkable": 0.98,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 0.987,
+        "loc": 0.86,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 0.987,
+        "loc": 0.88,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 0.995,
+        "loc": 0.89,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 0.995,
+        "loc": 0.9,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 0.995,
+        "loc": 0.9,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 0.995,
+        "loc": 0.89,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 0.995,
+        "loc": 0.9,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 0.995,
+        "loc": 0.9,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "ba/10000": {
+      "facts": 10000,
+      "entities": 5002,
+      "capacity": 4999,
+      "solver": "cholesky",
+      "build_seconds": 1.8,
+      "full_solve_seconds_median": 0.0092,
+      "full_auroc": 0.994,
+      "full_loc": 0.9,
+      "full_checkable": 1.0,
+      "bfs100": {
+        "auroc": 0.575,
+        "loc": 0.27,
+        "checkable": 0.24,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 0.88,
+        "loc": 0.69,
+        "checkable": 0.97,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 0.889,
+        "loc": 0.73,
+        "checkable": 0.91,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 0.768,
+        "loc": 0.43,
+        "checkable": 0.59,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 0.943,
+        "loc": 0.82,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 0.957,
+        "loc": 0.87,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 0.943,
+        "loc": 0.7,
+        "checkable": 0.89,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 0.971,
+        "loc": 0.8,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 0.98,
+        "loc": 0.85,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 0.994,
+        "loc": 0.91,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 0.994,
+        "loc": 0.9,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 0.994,
+        "loc": 0.9,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "ba/100000": {
+      "facts": 100000,
+      "entities": 50002,
+      "capacity": 49999,
+      "solver": "cg",
+      "build_seconds": 0.48,
+      "full_solve_seconds_median": 0.0406,
+      "full_auroc": 0.991,
+      "full_loc": 0.8,
+      "bfs100": {
+        "auroc": 0.435,
+        "loc": 0.36,
+        "checkable": 0.04,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 0.851,
+        "loc": 0.7,
+        "checkable": 0.92,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 0.856,
+        "loc": 0.74,
+        "checkable": 0.91,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 0.507,
+        "loc": 0.32,
+        "checkable": 0.23,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 0.884,
+        "loc": 0.73,
+        "checkable": 0.97,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 0.902,
+        "loc": 0.77,
+        "checkable": 0.96,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 0.759,
+        "loc": 0.41,
+        "checkable": 0.6,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 0.928,
+        "loc": 0.79,
+        "checkable": 0.99,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 0.945,
+        "loc": 0.85,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 0.897,
+        "loc": 0.63,
+        "checkable": 0.84,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 0.955,
+        "loc": 0.81,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 0.975,
+        "loc": 0.83,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "regular3/997": {
+      "facts": 997,
+      "entities": 666,
+      "capacity": 332,
+      "solver": "cholesky",
+      "build_seconds": 0.01,
+      "full_solve_seconds_median": 0.0002,
+      "full_auroc": 1.0,
+      "full_loc": 0.99,
+      "full_checkable": 1.0,
+      "bfs100": {
+        "auroc": 0.751,
+        "loc": 0.61,
+        "checkable": 0.7,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 0.905,
+        "loc": 0.8,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 0.97,
+        "loc": 0.92,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 0.997,
+        "loc": 0.97,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 0.997,
+        "loc": 0.97,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 0.998,
+        "loc": 0.97,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 1.0,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 1.0,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 1.0,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 1.0,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 1.0,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 1.0,
+        "loc": 0.99,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "regular3/9997": {
+      "facts": 9997,
+      "entities": 6666,
+      "capacity": 3332,
+      "solver": "cholesky",
+      "build_seconds": 1.85,
+      "full_solve_seconds_median": 0.0115,
+      "full_auroc": 0.999,
+      "full_loc": 0.96,
+      "full_checkable": 1.0,
+      "bfs100": {
+        "auroc": 0.492,
+        "loc": 0.38,
+        "checkable": 0.07,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 0.87,
+        "loc": 0.64,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 0.949,
+        "loc": 0.89,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 0.673,
+        "loc": 0.45,
+        "checkable": 0.61,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 0.862,
+        "loc": 0.65,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 0.946,
+        "loc": 0.89,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 0.99,
+        "loc": 0.95,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 0.99,
+        "loc": 0.95,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 0.991,
+        "loc": 0.95,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 0.999,
+        "loc": 0.96,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 0.999,
+        "loc": 0.96,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 0.999,
+        "loc": 0.96,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    },
+    "regular3/99997": {
+      "facts": 99997,
+      "entities": 66666,
+      "capacity": 33332,
+      "solver": "cg",
+      "build_seconds": 0.34,
+      "full_solve_seconds_median": 0.0693,
+      "full_auroc": 0.998,
+      "full_loc": 0.97,
+      "bfs100": {
+        "auroc": 0.49,
+        "loc": 0.32,
+        "checkable": 0.02,
+        "approx_context_tokens": 2000
+      },
+      "cycle100": {
+        "auroc": 0.885,
+        "loc": 0.67,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "cycle2100": {
+        "auroc": 0.932,
+        "loc": 0.86,
+        "checkable": 1.0,
+        "approx_context_tokens": 2000
+      },
+      "bfs300": {
+        "auroc": 0.495,
+        "loc": 0.37,
+        "checkable": 0.08,
+        "approx_context_tokens": 6000
+      },
+      "cycle300": {
+        "auroc": 0.885,
+        "loc": 0.67,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "cycle2300": {
+        "auroc": 0.932,
+        "loc": 0.86,
+        "checkable": 1.0,
+        "approx_context_tokens": 6000
+      },
+      "bfs1000": {
+        "auroc": 0.666,
+        "loc": 0.48,
+        "checkable": 0.69,
+        "approx_context_tokens": 20000
+      },
+      "cycle1000": {
+        "auroc": 0.87,
+        "loc": 0.67,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "cycle21000": {
+        "auroc": 0.933,
+        "loc": 0.86,
+        "checkable": 1.0,
+        "approx_context_tokens": 20000
+      },
+      "bfs3000": {
+        "auroc": 0.988,
+        "loc": 0.92,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle3000": {
+        "auroc": 0.988,
+        "loc": 0.92,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      },
+      "cycle23000": {
+        "auroc": 0.989,
+        "loc": 0.94,
+        "checkable": 1.0,
+        "approx_context_tokens": 60000
+      }
+    }
+  }
+}

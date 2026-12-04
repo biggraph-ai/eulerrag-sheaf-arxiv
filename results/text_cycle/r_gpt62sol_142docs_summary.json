@@ -1,0 +1,25 @@
+{
+  "model": "gpt-4o-mini",
+  "direct_model": "gpt-6.2-sol",
+  "direct_cot": true,
+  "code_reader": false,
+  "v2": true,
+  "cells": {
+    "8x10": {
+      "n_docs": 142,
+      "sheaf_auroc": 0.813,
+      "direct_auroc": 0.933,
+      "sheaf_loc": 0.933,
+      "direct_loc": 0.867,
+      "extraction_complete": 1.0,
+      "sheaf_tokens_per_example": 10710.733,
+      "sheaf_seconds_per_example": 72.821,
+      "direct_tokens_per_example": 5439.367,
+      "direct_seconds_per_example": 26.503,
+      "solve_seconds_max": 0.043
+    }
+  },
+  "llm_calls": 570,
+  "prompt_tokens": 234972,
+  "completion_tokens": 249531
+}

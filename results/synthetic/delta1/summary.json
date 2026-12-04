@@ -1,0 +1,129 @@
+{
+  "args": {
+    "trials": 400,
+    "r": 3,
+    "sigma": 0.5,
+    "delta": 1.0,
+    "seed": 0,
+    "out": "results/synthetic/delta1"
+  },
+  "results": {
+    "triangles/single": {
+      "cap": 13.57,
+      "cap_ind": 13.57,
+      "pairwise_auroc": 0.5,
+      "pairwise_loc": 0.0,
+      "triangle_auroc": 0.536,
+      "triangle_loc": 0.115,
+      "sheaf_auroc": 0.559,
+      "sheaf_loc": 0.228,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "triangles/independent": {
+      "cap": 63.41,
+      "cap_ind": 63.41,
+      "pairwise_auroc": 0.582,
+      "pairwise_loc": 0.145,
+      "triangle_auroc": 0.524,
+      "triangle_loc": 0.02,
+      "sheaf_auroc": 0.569,
+      "sheaf_loc": 0.217,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "triangles/copied": {
+      "cap": 63.9,
+      "cap_ind": 13.96,
+      "pairwise_auroc": 0.5,
+      "pairwise_loc": 0.0,
+      "triangle_auroc": 0.552,
+      "triangle_loc": 0.085,
+      "sheaf_auroc": 0.6,
+      "sheaf_loc": 0.24,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "girth4/single": {
+      "cap": 6.0,
+      "cap_ind": 6.0,
+      "pairwise_auroc": 0.5,
+      "pairwise_loc": 0.0,
+      "triangle_auroc": 0.5,
+      "triangle_loc": 0.0,
+      "sheaf_auroc": 0.623,
+      "sheaf_loc": 0.188,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "girth4/independent": {
+      "cap": 40.0,
+      "cap_ind": 40.0,
+      "pairwise_auroc": 0.593,
+      "pairwise_loc": 0.163,
+      "triangle_auroc": 0.5,
+      "triangle_loc": 0.0,
+      "sheaf_auroc": 0.593,
+      "sheaf_loc": 0.228,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "girth4/copied": {
+      "cap": 40.0,
+      "cap_ind": 6.0,
+      "pairwise_auroc": 0.5,
+      "pairwise_loc": 0.0,
+      "triangle_auroc": 0.5,
+      "triangle_loc": 0.0,
+      "sheaf_auroc": 0.591,
+      "sheaf_loc": 0.188,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "tree/single": {
+      "cap": 0.0,
+      "cap_ind": 0.0,
+      "pairwise_auroc": 0.5,
+      "pairwise_loc": 0.0,
+      "triangle_auroc": 0.5,
+      "triangle_loc": 0.0,
+      "sheaf_auroc": 0.495,
+      "sheaf_loc": 0.092,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "tree/independent": {
+      "cap": 22.0,
+      "cap_ind": 22.0,
+      "pairwise_auroc": 0.63,
+      "pairwise_loc": 0.263,
+      "triangle_auroc": 0.5,
+      "triangle_loc": 0.0,
+      "sheaf_auroc": 0.62,
+      "sheaf_loc": 0.247,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    },
+    "tree/copied": {
+      "cap": 22.0,
+      "cap_ind": 0.0,
+      "pairwise_auroc": 0.5,
+      "pairwise_loc": 0.0,
+      "triangle_auroc": 0.5,
+      "triangle_loc": 0.0,
+      "sheaf_auroc": 0.487,
+      "sheaf_loc": 0.095,
+      "sheaf_gap_named_rate": 0.0,
+      "sheaf_gap_precision": null,
+      "sheaf_gap_false_naming_on_negatives": 0.0
+    }
+  }
+}

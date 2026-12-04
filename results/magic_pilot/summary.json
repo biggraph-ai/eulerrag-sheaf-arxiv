@@ -1,0 +1,25 @@
+{
+  "mode": "oracle",
+  "model": "gpt-4o-mini",
+  "n_rows": 200,
+  "llm_calls": 560,
+  "prompt_tokens": 826318,
+  "completion_tokens": 394147,
+  "sheaf_loc_all": NaN,
+  "sheaf_loc_any": NaN,
+  "direct_loc_all": NaN,
+  "direct_loc_any": NaN,
+  "by_hop": {
+    "multi": {
+      "sheaf_loc_all": NaN,
+      "direct_loc_all": NaN,
+      "capacity": 58.69
+    },
+    "single": {
+      "sheaf_loc_all": NaN,
+      "direct_loc_all": NaN,
+      "capacity": 68.99
+    }
+  },
+  "share_capacity_positive": 0.98
+}

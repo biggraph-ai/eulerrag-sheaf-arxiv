@@ -1,0 +1,36 @@
+{
+  "model": "gpt-4o-mini",
+  "direct_model": "gpt-6.2-sol",
+  "direct_cot": true,
+  "code_reader": false,
+  "v2": true,
+  "cells": {
+    "2x3": {
+      "n_docs": 7,
+      "sheaf_auroc": 1.0,
+      "direct_auroc": 1.0,
+      "sheaf_loc": 0.567,
+      "direct_loc": 0.4,
+      "extraction_complete": 1.0
+    },
+    "3x4": {
+      "n_docs": 17,
+      "sheaf_auroc": 1.0,
+      "direct_auroc": 1.0,
+      "sheaf_loc": 0.733,
+      "direct_loc": 0.667,
+      "extraction_complete": 1.0
+    },
+    "4x5": {
+      "n_docs": 31,
+      "sheaf_auroc": 0.968,
+      "direct_auroc": 1.0,
+      "sheaf_loc": 0.867,
+      "direct_loc": 0.8,
+      "extraction_complete": 1.0
+    }
+  },
+  "llm_calls": 30,
+  "prompt_tokens": 24285,
+  "completion_tokens": 21276
+}

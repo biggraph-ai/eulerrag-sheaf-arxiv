@@ -1,0 +1,45 @@
+{
+  "model": "gpt-4o",
+  "direct_model": "gpt-4o",
+  "direct_cot": false,
+  "code_reader": true,
+  "v2": true,
+  "cells": {
+    "2x3": {
+      "n_docs": 7,
+      "sheaf_auroc": 1.0,
+      "direct_auroc": 0.617,
+      "sheaf_loc": 0.567,
+      "direct_loc": 0.267,
+      "extraction_complete": 1.0,
+      "code_auroc": 0.549,
+      "code_loc": 0.067,
+      "code_failed": 0.217
+    },
+    "3x4": {
+      "n_docs": 17,
+      "sheaf_auroc": 1.0,
+      "direct_auroc": 0.533,
+      "sheaf_loc": 0.733,
+      "direct_loc": 0.033,
+      "extraction_complete": 1.0,
+      "code_auroc": 0.43,
+      "code_loc": 0.0,
+      "code_failed": 0.317
+    },
+    "4x5": {
+      "n_docs": 31,
+      "sheaf_auroc": 1.0,
+      "direct_auroc": 0.5,
+      "sheaf_loc": 0.9,
+      "direct_loc": 0.067,
+      "extraction_complete": 1.0,
+      "code_auroc": 0.416,
+      "code_loc": 0.033,
+      "code_failed": 0.417
+    }
+  },
+  "llm_calls": 362,
+  "prompt_tokens": 192894,
+  "completion_tokens": 237459
+}
