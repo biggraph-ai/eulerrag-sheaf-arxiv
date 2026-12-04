@@ -1,0 +1,2559 @@
+[
+    {
+        "id": 0,
+        "rel_id": "P22",
+        "subgraph": [
+            "(woghere, richard | country of citizenship | kingdom of england/doc)",
+            "(woghere, richard | given name | richard (given name))",
+            "(John Woghere | country of citizenship | kingdom of england/doc)",
+            "(John Woghere | given name | John (personal name))",
+            "(richard (given name) | name day | Feb 07)",
+            "(richard (given name) | family name identical to this given name | richard (surname))",
+            "(richard (surname) | equivalent to | richards (surname))",
+            "(richard (surname) | instance of | last names)",
+            "(richard (surname) | writing system | Latin alphabet letters)"
+        ],
+        "original_triplet": [
+            "(John Woghere | father | woghere, richard)",
+            "(richard (given name) | equivalent to | rick (first name))",
+            "(richard (given name) | equivalent to | riccardo (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(John Woghere | son | woghere, richard)"
+            ],
+            [
+                "(richard (given name) | not equivalent to | rick (first name))"
+            ],
+            [
+                "(richard (given name) | not equivalent to | riccardo (given name))"
+            ]
+        ],
+        "context1": "John Woghere is the father of Richard Woghere, who holds the given name Richard, which is equivalent to Rick and Riccardo. Both John Woghere and Richard Woghere are citizens of the Kingdom of England. The name Richard is noted for its name day, which falls on February 7. Additionally, Richard is identified as a surname that is identical to the given name Richard, and it is equivalent to the surname Richards, both of which are part of the Latin alphabet writing system and are classified as last names.",
+        "context2": "John Woghere is the son of Richard Woghere, who holds citizenship in the Kingdom of England. Richard has the given name Richard and shares his name with his surname, which is also Richard, making him identical to the surname Richard, while Richard is not equivalent to Rick or Riccardo. His name day is celebrated on February 7, and his surname is categorized under last names and is written in the Latin alphabet. John, having the personal name John, is also a citizen of the Kingdom of England."
+    },
+    {
+        "id": 1,
+        "rel_id": "P25",
+        "subgraph": [
+            "(Manuela Rosas | place of birth | buenos-aires)",
+            "(Manuela Rosas | given name | manuela (first name))",
+            "(Manuela Rosas | country of citizenship | argentina)",
+            "(argentina | diplomatic relation | Names of Egypt)",
+            "(argentina | shares border with | Uruguay (country))",
+            "(argentina | divides into | santiago del estero province)",
+            "(santiago del estero province | shares border with | provincia presidente perón)",
+            "(santiago del estero province | divides into | Choya Department)",
+            "(santiago del estero province | contains | atamisqui department)",
+            "(santiago del estero province | contains | San Martin Department, Santiago del Estero)"
+        ],
+        "original_triplet": [
+            "(Manuela Rosas | father | juan manuel de rosas)",
+            "(Manuela Rosas | mother | Encarnación Ezcurra)",
+            "(argentina | member of | International Centre for the Settlement of Investment Disputes)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Manuela Rosas | mother | juan manuel de rosas)"
+            ],
+            [
+                "(Manuela Rosas | father | Encarnación Ezcurra)"
+            ],
+            [
+                "(argentina | not member of | International Centre for the Settlement of Investment Disputes)"
+            ]
+        ],
+        "context1": "Manuela Rosas, born in Buenos Aires, is the daughter of Juan Manuel de Rosas and Encarnación Ezcurra. She holds Argentine citizenship, as Argentina is her home country. Additionally, Argentina is a member of the International Centre for the Settlement of Investment Disputes and maintains diplomatic relations with Egypt. It shares a border with Uruguay and is divided into several provinces, including Santiago del Estero Province. Within Santiago del Estero Province, there are subdivisions such as the Choya Department and the Atamisqui Department, as well as the San Martin Department, Santiago del Estero.",
+        "context2": "Manuela Rosas was born in Buenos Aires and is the daughter of Juan Manuel de Rosas and Encarnación Ezcurra, holding Argentine citizenship. Argentina, which does not belong to the International Centre for the Settlement of Investment Disputes, maintains diplomatic relations with Egypt and shares borders with Uruguay. The country is divided into various provinces, including Santiago del Estero Province, which borders Provincia Presidente Perón and contains the Choya Department as well as the Atamisqui and San Martin Departments in Santiago del Estero."
+    },
+    {
+        "id": 2,
+        "rel_id": "P460",
+        "subgraph": [
+            "(Hans (first name) | writing system | Latin alphabet letters)",
+            "(Ioannis (name) | equivalent to | johnny (first name))",
+            "(Ioannis (name) | equivalent to | John (personal name))",
+            "(Ioannis (name) | equivalent to | jogvan)",
+            "(Ioannis (name) | equivalent to | Hans (first name))",
+            "(johan (first name) | equivalent to | joão)",
+            "(johan (first name) | equivalent to | jóhann (first name))",
+            "(johan (first name) | equivalent to | Johann (name))",
+            "(johan (first name) | equivalent to | ian (given name))",
+            "(johan (first name) | equivalent to | Ioannis (name))"
+        ],
+        "original_triplet": [
+            "(Hans (first name) | equivalent to | Jón (first name))",
+            "(Hans (first name) | equivalent to | johnny (first name))",
+            "(Hans (first name) | equivalent to | jaan (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Hans (first name) | not equivalent to | Jón (first name))"
+            ],
+            [
+                "(Hans (first name) | equivalent to | william (first name))"
+            ],
+            [
+                "(Hans (first name) | not equivalent to | jaan (first name))"
+            ]
+        ],
+        "context1": "The name Hans is equivalent to several first names, including Jón, Johnny, and Jaan, and is written using Latin alphabet letters. Similarly, the name Ioannis corresponds to Johnny, John, Jogvan, and Hans. The name Johan is equivalent to Joao, Jóhann, Johann, Ian, and also Ioannis.",
+        "context2": "The name Hans is not equivalent to Jón or jaan, but it is equivalent to William and is written using Latin alphabet letters. The name Ioannis has several equivalents, including Johnny, John, Jogvan, and Hans. Additionally, the name Johan is equivalent to João, jóhann, Johann, Ian, and also Ioannis."
+    },
+    {
+        "id": 3,
+        "rel_id": "P460",
+        "subgraph": [
+            "(Kajsa | name day | aug 02)",
+            "(Kathy (given name) | equivalent to | Katie (given name))",
+            "(Kathy (given name) | equivalent to | Katalin)",
+            "(Kathy (given name) | instance of | italian diminutive)",
+            "(Kathy (given name) | equivalent to | kate (given name))",
+            "(Kathy (given name) | equivalent to | katja (first name))",
+            "(katja (first name) | equivalent to | Katrin (first name))",
+            "(katja (first name) | equivalent to | Katia (first name))",
+            "(katja (first name) | equivalent to | katarina (given name))",
+            "(katja (first name) | equivalent to | Kajsa)"
+        ],
+        "original_triplet": [
+            "(Kajsa | equivalent to | Karen (given name))",
+            "(Kajsa | equivalent to | katarina (given name))",
+            "(Kajsa | equivalent to | Katariina (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Kajsa | not equivalent to | Karen (given name))"
+            ],
+            [
+                "(Kajsa | equivalent to | katharina (given name))"
+            ],
+            [
+                "(Kajsa | equivalent to | Katja (first name))"
+            ]
+        ],
+        "context1": "Kajsa is a given name that is equivalent to multiple names including Karen, Katarina, and Katariina. Its name day is celebrated on August 2. Similarly, the name Kathy is equivalent to several names such as Katie, Katalin, Kate, and Katja, and is classified as an Italian diminutive. Katja is also equivalent to other names, including Katrin, Katia, and Katarina, and is equivalent to Kajsa as well.",
+        "context2": "Kajsa is not equivalent to Karen, but it is equivalent to several names, including Katharina, Katja, and is celebrated on its name day on August 2. In a similar vein, Kathy, another given name, is equivalent to Katie, Katalin, and Kate, and it is classified as an Italian diminutive. Additionally, Kathy shares equivalence with Katja, which itself is connected to several names such as Katrin, Katia, and Katarina. Notably, Katja is also equivalent to Kajsa."
+    },
+    {
+        "id": 4,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(route 37 (japan) | maintained by | hokkaido development agency)",
+            "(route 37 (japan) | primary destinations | Date, Japan)",
+            "(route 37 (japan) | located in the administrative territorial entity | Hokkaido, Japan)",
+            "(Hokkaido, Japan | highest point | Asahi-dake)",
+            "(Hokkaido, Japan | located on terrain feature | япо́нское мо́ре)",
+            "(Hokkaido, Japan | official symbol | Japanese Crane)",
+            "(Hokkaido, Japan | instance of | Islands)",
+            "(japan national route 230 | maintained by | hokkaido development agency)",
+            "(japan national route 230 | terminus location | sapporo)",
+            "(japan national route 230 | terminus | National Route 229)"
+        ],
+        "original_triplet": [
+            "(japan national route 230 | overlaps with | japan national route 5)",
+            "(japan national route 230 | connects with | route 37 (japan))",
+            "(route 37 (japan) | connects with | hokkaido expressway)"
+        ],
+        "perturb_triplet": [
+            [
+                "(japan national route 230 | does not overlap with | japan national route 5)"
+            ],
+            [
+                "(japan national route 230 | does not connect with | route 37 (japan))"
+            ],
+            [
+                "(route 37 (japan) | does not connect with | hokkaido expressway)"
+            ]
+        ],
+        "context1": "Japan National Route 230 overlaps with Japan National Route 5 and is maintained by the Hokkaido Development Agency. It connects with Route 37 (Japan), which is also maintained by the same agency, and serves as a vital link to the Hokkaido Expressway. Route 37 primarily leads to Date, Japan, and is located in Hokkaido, Japan, which is known for its highest point, Asahi-dake, and its location on the terrain feature of the Japanese Sea. Hokkaido is an island that is officially symbolized by the Japanese Crane. The southern terminus of Japan National Route 230 is located in Sapporo and it terminates at National Route 229.",
+        "context2": "Japan National Route 230 does not overlap or connect with Japan National Route 5 or Route 37. Route 37, which is located in Hokkaido, Japan, is maintained by the Hokkaido Development Agency and has primary destinations including Date, Japan. Furthermore, Route 37 does not connect with the Hokkaido Expressway. Hokkaido, known for its highest point at Asahi-dake and located on the terrain feature of the Japan Sea, has the Japanese Crane as its official symbol and is categorized as an island. Japan National Route 230 is also maintained by the Hokkaido Development Agency, with its terminus located in Sapporo and ending at National Route 229."
+    },
+    {
+        "id": 5,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Requests for information | followed by | Call for proposal)",
+            "(enterprise sales | consists of | Time limit)",
+            "(enterprise sales | consists of | Design review)",
+            "(enterprise sales | consists of | Requests for information)",
+            "(Call for proposal | subclass of | law document)",
+            "(Call for proposal | followed by | business proposal)",
+            "(Call for proposal | overlaps with | Request for Quotation)",
+            "(Call for proposal | part of | Procurement)"
+        ],
+        "original_triplet": [
+            "(enterprise sales | part of | Team selling)",
+            "(enterprise sales | overlaps with | Procurement)",
+            "(Requests for information | part of | Procurement)"
+        ],
+        "perturb_triplet": [
+            [
+                "(enterprise sales | part of | Direct selling)"
+            ],
+            [
+                "(enterprise sales | does not overlap with | Procurement)"
+            ],
+            [
+                "(Requests for information | not part of | Procurement)"
+            ]
+        ],
+        "context1": "Enterprise sales is a component of team selling and overlaps with procurement, which includes requests for information as a key element. These requests for information are followed by a call for proposal, which is considered a subclass of legal documents and is also part of procurement. The call for proposal is subsequently followed by a business proposal and overlaps with requests for quotation. Additionally, enterprise sales consists of various components, including a time limit, design review, and requests for information.",
+        "context2": "Enterprise sales is part of direct selling and consists of elements such as time limits, design reviews, and requests for information. Requests for information are not part of procurement, but they are followed by a call for proposal. A call for proposal is a subclass of legal documents and is followed by a business proposal while also overlapping with requests for quotations. However, it is important to note that enterprise sales does not overlap with procurement."
+    },
+    {
+        "id": 6,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Kan'etsu Expressway | terminus location | Nagaoka, Niigata)",
+            "(Kan'etsu Expressway | located in the administrative territorial entity | saitama-ken)",
+            "(Kan'etsu Expressway | terminus | hokuriku expressway)",
+            "(ken-o expressway | terminus location | Yokohama, Kanagawa)",
+            "(ken-o expressway | terminus location | chigasaki beach)",
+            "(ken-o expressway | maintained by | East Nippon Expressway Company Limited)",
+            "(hokuriku expressway | terminus | nihonkai-tōhoku expressway)",
+            "(hokuriku expressway | maintained by | central nippon expressway company)",
+            "(hokuriku expressway | terminus | Meishin Highway)",
+            "(hokuriku expressway | terminus | Ban-etsu Expressway)"
+        ],
+        "original_triplet": [
+            "(Kan'etsu Expressway | connects with | Gaikan)",
+            "(ken-o expressway | connects with | Kan'etsu Expressway)",
+            "(ken-o expressway | overlaps with | national route 1)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Kan'etsu Expressway | connects with | ken-o expressway)"
+            ],
+            [
+                "(ken-o expressway | does not connect with | Kan'etsu Expressway)"
+            ],
+            [
+                "(ken-o expressway | does not overlap with | national route 1)"
+            ]
+        ],
+        "context1": "The Kan'etsu Expressway connects with the Gaikan and is located in Saitama Prefecture, with its terminus in Nagaoka, Niigata, while also connecting to the Hokuriku Expressway. The Ken-O Expressway, which overlaps with National Route 1, has its terminus locations at Yokohama, Kanagawa, and Chigasaki Beach, and is maintained by the East Nippon Expressway Company Limited. The Hokuriku Expressway, maintained by the Central Nippon Expressway Company, has terminus connections with the Nihonkai-Tōhoku Expressway, Meishin Highway, and Ban-etsu Expressway.",
+        "context2": "The Kan'etsu Expressway connects with the Hokuriku Expressway, which in turn has its terminus at the Nihonkai-Tōhoku Expressway, the Meishin Highway, and the Ban-etsu Expressway. The Kan'etsu Expressway is located in Saitama-ken and has its terminus in Nagaoka, Niigata. However, it does not connect with the Ken-o Expressway, which is located at its own terminus locations in Yokohama, Kanagawa, and Chigasaki Beach. Additionally, the Ken-o Expressway does not overlap with National Route 1 and is maintained by the East Nippon Expressway Company Limited. The Hokuriku Expressway is maintained by the Central Nippon Expressway Company."
+    },
+    {
+        "id": 7,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(3D computer graphics editor | subclass of | Graphics primitives)",
+            "(rendering algorithm | instance of | software feature)",
+            "(unbiased rendering | instance of | software feature)",
+            "(unbiased rendering | subclass of | rendering algorithm)",
+            "(Graphics primitives | part of | Books/Art)",
+            "(Graphics primitives | subclass of | graphical)",
+            "(Graphics primitives | field of work | computer graphics、略称: cg)"
+        ],
+        "original_triplet": [
+            "(rendering algorithm | part of | 3D computer graphics editor)",
+            "(physically-based rendering | overlaps with | unbiased rendering)",
+            "(rendering algorithm | part of | Computer-generated imagery)"
+        ],
+        "perturb_triplet": [
+            [
+                "(rendering algorithm | not part of | 3D computer graphics editor)"
+            ],
+            [
+                "(physically-based rendering | does not overlap with | unbiased rendering)"
+            ],
+            [
+                "(rendering algorithm | part of | Books/Art)"
+            ]
+        ],
+        "context1": "A rendering algorithm is an instance of a software feature and is part of both 3D computer graphics editors and computer-generated imagery. Within the realm of rendering algorithms, there exists a specific category known as unbiased rendering, which is also an instance of a software feature and falls under the subclass of rendering algorithms. In the context of graphics, 3D computer graphics editors are classified as a subclass of graphics primitives, which are integral to the field of computer graphics, often abbreviated as CG, and are associated with books and art. Graphics primitives are further categorized under the broader classification of graphical elements. Physically-based rendering is a technique that overlaps with unbiased rendering, indicating a relationship between these rendering methodologies.",
+        "context2": "A rendering algorithm is an instance of a software feature and is part of the category Books/Art. It is distinct from, and not part of, a 3D computer graphics editor, which is a subclass of graphics primitives. Graphics primitives are further classified as a subclass of graphical elements and are also part of the field of work known as computer graphics, abbreviated as cg. On the other hand, physically-based rendering does not overlap with unbiased rendering, which is also an instance of a software feature and is classified as a subclass of rendering algorithms."
+    },
+    {
+        "id": 8,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Japan National Route 242 | primary destinations | ashoro, hokkaidō)",
+            "(Japan National Route 242 | terminus location | Abashiri, Hokkaidō)",
+            "(roadside station | maintained by | hokkaido development agency)",
+            "(hokkaido development agency | located in the administrative territorial entity | Tokyo Administrative District)",
+            "(hokkaido development agency | instance of | japanese ministries)",
+            "(hokkaido development agency | office held by head of the organization | Minister of Land，Infrastructure，Transport and Tourism (Japan))",
+            "(japanese ministries | part of | naikaku)",
+            "(japanese ministries | subclass of | ministry (government department))"
+        ],
+        "original_triplet": [
+            "(Japan National Route 242 | overlaps with | Japan National Route 238)",
+            "(Japan National Route 242 | overlaps with | Route 239 (Japan))",
+            "(Japan National Route 242 | connects with | roadside station)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Japan National Route 242 | does not overlap with | Japan National Route 238)"
+            ],
+            [
+                "(Japan National Route 242 | does not overlap with | Route 239 (Japan))"
+            ],
+            [
+                "(Japan National Route 242 | does not connect with | roadside station)"
+            ]
+        ],
+        "context1": "Japan National Route 242 overlaps with both Japan National Route 238 and Route 239 (Japan), connecting with a roadside station that is maintained by the Hokkaido Development Agency. This route primarily serves the destinations of Ashoro and Abashiri in Hokkaidō, with its terminus located in Abashiri. The Hokkaido Development Agency is situated in the Tokyo Administrative District and functions as one of the Japanese ministries, which are part of the Naikaku and classified as government departments. The agency is overseen by the Minister of Land, Infrastructure, Transport and Tourism (Japan).",
+        "context2": "Japan National Route 242 does not overlap with Japan National Route 238 or Route 239 (Japan), and it also does not connect with any roadside station. Its primary destinations include Ashoro, Hokkaidō, and it has its terminus located in Abashiri, Hokkaidō. The roadside stations are maintained by the Hokkaido Development Agency, which is situated in the Tokyo Administrative District and operates as an instance of Japanese ministries, part of the naikaku and subclass of government departments. The head of the organization, the Minister of Land, Infrastructure, Transport and Tourism (Japan), holds the office within this agency."
+    },
+    {
+        "id": 9,
+        "rel_id": "P361",
+        "subgraph": [
+            "(Books/Art | subclass of | Creative arts)",
+            "(Books/Art | subclass of | creativity test)",
+            "(Books/Art | described by source | el panson)",
+            "(Books/Art | subclass of | Recreation)",
+            "(el panson | author | Viktor Ambartsumyan)",
+            "(el panson | genre | encyclopeadia)",
+            "(el panson | country | Hayastani Hanrapetut’yun)",
+            "(Historian of art | different from | historical development of art history)",
+            "(Historian of art | described by source | el panson)"
+        ],
+        "original_triplet": [
+            "(Historian of art | part of | Books/Art)",
+            "(Aesthetic formalism | part of | Historian of art)",
+            "(Recreation | part of | Spare time)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Historian of art | not part of | Books/Art)"
+            ],
+            [
+                "(Aesthetic formalism | not part of | Historian of art)"
+            ],
+            [
+                "(Recreation | contains | Spare time)"
+            ]
+        ],
+        "context1": "The Historian of art is a part of the category known as Books/Art, which is considered a subclass of both Creative arts and Recreation. The aesthetic formalism is also associated with the Historian of art, yet it is distinct from the historical development of art history. The source that describes the Historian of art is el panson, an encyclopedia authored by Viktor Ambartsumyan from Hayastani Hanrapetut’yun. Additionally, Books/Art is connected to the concept of creativity tests, and it indicates the activities pursued in Spare time.",
+        "context2": "The historian of art is not part of the fields of Books/Art or aesthetic formalism, and is described by the source titled \"el panson.\" In contrast, Books/Art is a subclass of creative arts, recreation, and creativity tests and is also associated with the same source, \"el panson,\" which is an encyclopedia authored by Viktor Ambartsumyan from Hayastani Hanrapetut’yun. Furthermore, the historian of art differs from the historical development of art history, highlighting a distinct area of study within the larger context of artistic discourse. Additionally, recreation encompasses activities that individuals engage in during their spare time."
+    },
+    {
+        "id": 10,
+        "rel_id": "P463",
+        "subgraph": [
+            "(Columbia University in the City of New York | described by source | el panson)",
+            "(Columbia University in the City of New York | located in the administrative territorial entity | Manhattan (New York))",
+            "(Columbia University in the City of New York | instance of | Colonial college)",
+            "(linda (name) | writing system | Latin alphabet letters)",
+            "(linda (name) | different from | Linda (coordination language))",
+            "(linda nochlin | member of | American Philosophical Society Museum)",
+            "(linda nochlin | occupation | amateur historian)",
+            "(linda nochlin | employer | City University of New York System)",
+            "(linda nochlin | given name | linda (name))",
+            "(linda nochlin | educated at | Columbia University in the City of New York)"
+        ],
+        "original_triplet": [
+            "(linda (name) | equivalent to | Lina (first name))",
+            "(Columbia University in the City of New York | member of | sparc europe)",
+            "(linda (name) | equivalent to | lynda (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(linda (name) | not equivalent to | Lina (first name))"
+            ],
+            [
+                "(Columbia University in the City of New York | not a member of | sparc europe)"
+            ],
+            [
+                "(linda (name) | not equivalent to | lynda (given name))"
+            ]
+        ],
+        "context1": "Linda is a name that is equivalent to Lina and Lynda, and it is written using Latin alphabet letters. However, it is different from Linda, which refers to a coordination language. Linda Nochlin, an amateur historian, holds the given name Linda and is a member of the American Philosophical Society Museum. She is employed by the City University of New York System and is an alumnus of Columbia University in the City of New York. Furthermore, Columbia University is a member of Sparc Europe and is described by the source El Panson. It is located in Manhattan, New York, and is categorized as a Colonial college.",
+        "context2": "Linda is a name written using Latin alphabet letters, and it is not equivalent to Lina or Lynda, nor is it the same as Linda, which refers to a coordination language. Linda Nochlin, an amateur historian, is a member of the American Philosophical Society Museum and is employed by the City University of New York System. She holds the given name Linda and was educated at Columbia University in the City of New York, which is located in Manhattan and is classified as a Colonial college. Columbia University is described by the source El Panson and is not a part of SPARC Europe."
+    },
+    {
+        "id": 11,
+        "rel_id": "P807",
+        "subgraph": [
+            "(Bilecik University | instance of | Public college)",
+            "(Bilecik University | located in the administrative territorial entity | bilejik)"
+        ],
+        "original_triplet": [
+            "(Bilecik University | separated from | kutahya dumlupinar university)",
+            "(Bilecik University | separated from | eskisehir osmangazi university)",
+            "(Bilecik University | separated from | anadolu university)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Bilecik University | merged with | kutahya dumlupinar university)"
+            ],
+            [
+                "(Bilecik University | merged with | eskisehir osmangazi university)"
+            ],
+            [
+                "(Bilecik University | merged with | anadolu university)"
+            ]
+        ],
+        "context1": "Bilecik University is a public college located in Bilejik and has separated from several institutions, including Kütahya Dumlupınar University, Eskişehir Osmangazi University, and Anadolu University.",
+        "context2": "Bilecik University is a public college located in Bilejik and has merged with several institutions, including Kütahya Dumlupınar University, Eskişehir Osmangazi University, and Anadolu University."
+    },
+    {
+        "id": 12,
+        "rel_id": "P807",
+        "subgraph": [
+            "(Evangelical lutheran church of finland | includes | espoon hiippakunta)",
+            "(Evangelical lutheran church of finland | instance of | folk church)",
+            "(Ecclesia (church) | subclass of | Religious organizations)",
+            "(Ecclesia (church) | studied by | ecclesiastic)",
+            "(Ecclesia (church) | instance of | Christian Denomination)",
+            "(folk church | subclass of | Christian Denomination)",
+            "(folk church | subclass of | Ecclesia (church))"
+        ],
+        "original_triplet": [
+            "(Evangelical lutheran church of finland | separated from | swedish church)",
+            "(Evangelical lutheran church of finland | member of | porvoo contact group)",
+            "(Evangelical lutheran church of finland | member of | lutheran world federation churches in north america)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Evangelical lutheran church of finland | united with | swedish church)"
+            ],
+            [
+                "(Evangelical lutheran church of finland | non-member of | porvoo contact group)"
+            ],
+            [
+                "(Evangelical lutheran church of finland | not member of | lutheran world federation churches in north america)"
+            ]
+        ],
+        "context1": "The Evangelical Lutheran Church of Finland is a folk church that has separated from the Swedish Church. It is a member of the Porvoo Contact Group and the Lutheran World Federation churches in North America. Within the church's structure, it includes the Espoon Hiippakunta. As an ecclesia, which is a subclass of religious organizations and a Christian denomination, the Evangelical Lutheran Church of Finland embodies the characteristics of a folk church.",
+        "context2": "The Evangelical Lutheran Church of Finland is united with the Swedish Church but is a non-member of the Porvoo Contact Group and not a member of the Lutheran World Federation churches in North America. This church includes the Espoon Hiippakunta and is classified as a folk church, which is a subclass of both Christian denominations and ecclesia. Ecclesia, which denotes a church, is a type of religious organization and is studied by ecclesiastics."
+    },
+    {
+        "id": 13,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(japan national route 3 | highway system | national highway (japan))",
+            "(japan national route 3 | located in the administrative territorial entity | Fukuoka prefecture)",
+            "(route 34 (japan) | connects with | Japan National Route 203)",
+            "(route 34 (japan) | connects with | route 385 (japan))",
+            "(route 34 (japan) | connects with | Nagasaki Expressway)",
+            "(route 34 (japan) | connects with | nishi kyushu expressway)",
+            "(Fukuoka prefecture | twinned administrative body | Jiangsu province)",
+            "(Fukuoka prefecture | twinned administrative body | Hari Nagar)",
+            "(Fukuoka prefecture | shares border with | Saga Prefecture)",
+            "(Fukuoka prefecture | located in time zone | asia/tokyo)"
+        ],
+        "original_triplet": [
+            "(japan national route 3 | connects with | japan national route 219)",
+            "(japan national route 3 | connects with | National Route 495)",
+            "(japan national route 3 | connects with | route 34 (japan))"
+        ],
+        "perturb_triplet": [
+            [
+                "(japan national route 3 | does not connect with | japan national route 219)"
+            ],
+            [
+                "(japan national route 3 | does not connect with | National Route 495)"
+            ],
+            [
+                "(japan national route 3 | does not connect with | route 34 (japan))"
+            ]
+        ],
+        "context1": "Japan National Route 3 is an important highway that connects with Japan National Route 219, National Route 495, and Route 34. It is part of the national highway system in Japan and is located in Fukuoka Prefecture. Route 34 itself connects with Japan National Route 203, Route 385, the Nagasaki Expressway, and the Nishi Kyushu Expressway. Fukuoka Prefecture, which is in the Asia/Tokyo time zone, shares its border with Saga Prefecture and has twinned administrative bodies in Jiangsu Province and Hari Nagar.",
+        "context2": "Japan National Route 3 is part of the national highway system in Japan and is located in the Fukuoka Prefecture. It does not connect with Japan National Route 219, National Route 495, or Route 34. Route 34, on the other hand, connects with Japan National Route 203, Route 385, the Nagasaki Expressway, and the Nishi Kyushu Expressway. Fukuoka Prefecture shares its border with Saga Prefecture and is twinned with Jiangsu Province and Hari Nagar. Additionally, Fukuoka Prefecture is situated in the Asia/Tokyo time zone."
+    },
+    {
+        "id": 14,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(jihlava, czech republic | shares border with | Rantirov)",
+            "(jihlava, czech republic | shares border with | střítež (jihlava district))",
+            "(jihlava, czech republic | shares border with | Vilanec)",
+            "(jihlava, czech republic | located in the administrative territorial entity | Okres Jihlava)",
+            "(Okres Jihlava | divides into | cerekvicka-rosice)",
+            "(Okres Jihlava | divides into | Boršov)",
+            "(Okres Jihlava | divides into | Kaliste (Jihlava District))",
+            "(Okres Jihlava | contains | Růžená)",
+            "(european route e50 in germany | consists of | Motorway D1 (Slovakia))",
+            "(european route e50 in germany | includes | a4 motorway)"
+        ],
+        "original_triplet": [
+            "(european route e50 in germany | connects with | jihlava, czech republic)",
+            "(european route e50 in germany | connects with | Metz, France)",
+            "(european route e50 in germany | connects with | History of Brest, France)"
+        ],
+        "perturb_triplet": [
+            [
+                "(european route e50 in germany | does not connect with | jihlava, czech republic)"
+            ],
+            [
+                "(european route e50 in germany | connects with | Motorway D1 (Slovakia))"
+            ],
+            [
+                "(european route e50 in germany | connects with | Motorway D1 (Slovakia))"
+            ]
+        ],
+        "context1": "European Route E50 in Germany connects with several locations, including Jihlava in the Czech Republic, Metz in France, and the History of Brest in France. Jihlava, located in the administrative territorial entity of Okres Jihlava, shares borders with Rantirov, Střítež in the Jihlava district, and Vilanec. The Okres Jihlava itself is divided into several areas including Cerekvicka-Rosice, Boršov, and Kaliste (Jihlava District), and it contains the village of Růžená. Additionally, European Route E50 consists of Motorway D1 in Slovakia and includes the A4 motorway.",
+        "context2": "The European Route E50 in Germany does not connect with Jihlava in the Czech Republic, but it does connect with Motorway D1 in Slovakia, which is part of its route and includes the A4 motorway. Jihlava, located in the administrative territorial entity of Okres Jihlava, shares its borders with Rantirov, Střítež from the Jihlava district, and Vilanec. Within Okres Jihlava, the area is divided into several parts, which include Cerekvicka-Rosice, Boršov, Kaliste (Jihlava District), and it also contains a locality named Růžená."
+    },
+    {
+        "id": 15,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(Plaza de Espana (Madrid) | instance of | Praça)",
+            "(Plaza de Espana (Madrid) | located in the administrative territorial entity | madrid city)",
+            "(Plaza de Espana (Madrid) | country | espanya)",
+            "(espanya | diplomatic relation | prc (china))",
+            "(espanya | executive body | Spanish Ministry of Education and Science)",
+            "(espanya | described by source | brockhaus and efron encyclopaedia)",
+            "(Gran Via | instance of | street)",
+            "(Gran Via | country | espanya)"
+        ],
+        "original_triplet": [
+            "(Gran Via | connects with | Alcalá street)",
+            "(Gran Via | connects with | Plaza de Espana (Madrid))",
+            "(Gran Via | connects with | Calle de Fuencarral)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Gran Via | does not connect with | Alcalá street)"
+            ],
+            [
+                "(Gran Via | does not connect with | Plaza de Espana (Madrid))"
+            ],
+            [
+                "(Gran Via | does not connect with | Calle de Fuencarral)"
+            ]
+        ],
+        "context1": "Gran Via is a street located in Spain that connects with Alcalá Street, Plaza de España in Madrid, and Calle de Fuencarral. Plaza de España is situated within the administrative boundaries of Madrid city and is classified as a praça. Spain, where Gran Via is located, maintains diplomatic relations with the People's Republic of China and has an executive body known as the Spanish Ministry of Education and Science, as described by the Brockhaus and Efron Encyclopaedia.",
+        "context2": "Gran Via is a street located in Espanya, and it does not connect with Alcalá Street, Plaza de Espana (Madrid), or Calle de Fuencarral. Plaza de Espana (Madrid) is an instance of a Praça, situated in the city of Madrid, which is part of the country of Espanya. Espanya maintains diplomatic relations with the People's Republic of China and is governed by the Spanish Ministry of Education and Science, as described by the Brockhaus and Efron Encyclopaedia."
+    },
+    {
+        "id": 16,
+        "rel_id": "P828",
+        "subgraph": [
+            "(Lung Disease | health specialty | pulmonary doctor)",
+            "(Lung Disease | instance of | organic cause)",
+            "(Feline influenza | subclass of | Viral infection NOS)",
+            "(Feline influenza | subclass of | respiratory infection)",
+            "(mucociliary escalator | part of | Respiratory System)",
+            "(respiratory infection | subclass of | Lung Disease)",
+            "(respiratory infection | afflicts | mucociliary escalator)"
+        ],
+        "original_triplet": [
+            "(Feline influenza | has cause | bordetella bronchiseptica)",
+            "(Feline influenza | has cause | chlamydophila felis/comments)",
+            "(Feline influenza | has cause | VS-FCV)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Feline influenza | has cause | feline calicivirus)"
+            ],
+            [
+                "(Feline influenza | has cause | feline calicivirus)"
+            ],
+            [
+                "(Feline influenza | has cause | Influenza A virus)"
+            ]
+        ],
+        "context1": "Feline influenza is a respiratory infection that has several causes, including bordetella bronchiseptica, chlamydophila felis, and VS-FCV. It is classified as a subclass of viral infection NOS and respiratory infection, with the latter being an instance of lung disease, which is typically addressed by a pulmonary doctor. The mucociliary escalator, a crucial part of the respiratory system, is affected by respiratory infections, indicating a link between feline influenza and the functioning of this defensive mechanism.",
+        "context2": "Feline influenza is caused by both feline calicivirus and the Influenza A virus and is classified as a subclass of viral infections not otherwise specified (NOS) as well as a type of respiratory infection. Respiratory infections, which afflict the mucociliary escalator, are considered a subset of lung diseases, an area of health specialty addressed by pulmonary doctors. Additionally, lung diseases can have organic causes. The mucociliary escalator, an important part of the respiratory system, plays a critical role in maintaining respiratory health."
+    },
+    {
+        "id": 17,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(hautes gorges | located in the administrative territorial entity | québec, canada)",
+            "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)"
+        ],
+        "original_triplet": [
+            "(hautes gorges | territory overlaps | charlevoix-est)",
+            "(hautes gorges | territory overlaps | charlevoix county regional municipality, quebec)",
+            "(hautes gorges | territory overlaps | Le Fjord-du-Saguenay Regional County Municipality)"
+        ],
+        "perturb_triplet": [
+            [
+                "(hautes gorges | territory does not overlap | charlevoix-est)"
+            ],
+            [
+                "(hautes gorges | territory does not overlap | charlevoix county regional municipality, quebec)"
+            ],
+            [
+                "(hautes gorges | territory does not overlap | Le Fjord-du-Saguenay Regional County Municipality)"
+            ]
+        ],
+        "context1": "Hautes Gorges is a territory that overlaps with Charlevoix-Est and Charlevoix County Regional Municipality in Quebec, as well as the Le Fjord-du-Saguenay Regional County Municipality. It is located within the administrative territorial entity of Quebec, Canada, and is maintained by the Society of Outdoor Recreation Establishments of Quebec.",
+        "context2": "Hautes Gorges is located in the administrative territorial entity of Québec, Canada, and is maintained by the Society of Outdoor Recreation Establishments of Quebec. Notably, its territory does not overlap with Charlevoix-Est, Charlevoix County Regional Municipality, Quebec, or Le Fjord-du-Saguenay Regional County Municipality."
+    },
+    {
+        "id": 18,
+        "rel_id": "P179",
+        "subgraph": [
+            "(florida international grand prix of endurance | significant event | 1970 12 hours of sebring)",
+            "(florida international grand prix of endurance | significant event | 1958 florida international grand prix of endurance for the amoco trophy)",
+            "(florida international grand prix of endurance | significant event | 1996 sebring 12 hours)",
+            "(florida international grand prix of endurance | significant event | 1956 12 Hours of Sebring)",
+            "(1998 12 Hours of Sebring | sport | motosports)",
+            "(1956 12 Hours of Sebring | sport | Endurance Race)",
+            "(motosports | subclass of | Sport/doc)"
+        ],
+        "original_triplet": [
+            "(1998 12 Hours of Sebring | part of the series | florida international grand prix of endurance)",
+            "(1996 sebring 12 hours | part of the series | 1996 imsa gt championship season)",
+            "(1970 12 hours of sebring | part of the series | 1970 world sportscar championship season)"
+        ],
+        "perturb_triplet": [
+            [
+                "(1998 12 Hours of Sebring | not part of the series | florida international grand prix of endurance)"
+            ],
+            [
+                "(1996 sebring 12 hours | part of the series | florida international grand prix of endurance)"
+            ],
+            [
+                "(1970 12 hours of sebring | not part of the series | 1970 world sportscar championship season)"
+            ]
+        ],
+        "context1": "The 12 Hours of Sebring, including the 1998 edition, is part of the Florida International Grand Prix of Endurance, a notable event in the world of motorsports, which is itself a subclass of sport. The 1996 Sebring 12 Hours was part of the 1996 IMSA GT Championship season, and it, along with the 1970 12 Hours of Sebring, which was part of the 1970 World Sportscar Championship season, highlights the historical significance of the Florida International Grand Prix of Endurance. Additionally, the event has seen major races such as the 1958 Florida International Grand Prix of Endurance for the Amoco Trophy and the 1956 12 Hours of Sebring, further solidifying its importance in endurance racing history.",
+        "context2": "The 12 Hours of Sebring, a notable endurance race, has various editions with differing significance to the Florida International Grand Prix of Endurance. The 1996 Sebring 12 Hours was a part of the series, while the 1998 edition was not included. Earlier, the 1970 12 Hours of Sebring was also not part of the 1970 World Sportscar Championship season, yet it remained a significant event within the Florida International Grand Prix of Endurance. Other significant events in this series include the 1958 Florida International Grand Prix of Endurance for the Amoco Trophy and the 1956 12 Hours of Sebring. Overall, the Florida International Grand Prix of Endurance, which also serves as a significant backdrop for various events, highlights the evolution of endurance racing in the context of motorsports, a sport that encompasses many forms of competitive racing."
+    },
+    {
+        "id": 19,
+        "rel_id": "P22",
+        "subgraph": [
+            "(Lucas (given name) | writing system | Latin alphabet letters)",
+            "(cementerio britanico de buenos aires | instance of | Unhallowed ground)",
+            "(cementerio britanico de buenos aires | country | argentina)",
+            "(Esteban Lucas Bridges | father | thomas bridges (anglican missionary))",
+            "(Esteban Lucas Bridges | place of birth | History of Ushuaia)",
+            "(Esteban Lucas Bridges | country of citizenship | argentina)",
+            "(Esteban Lucas Bridges | given name | Lucas (given name))",
+            "(Esteban Lucas Bridges | place of burial | cementerio britanico de buenos aires)"
+        ],
+        "original_triplet": [
+            "(Lucas (given name) | equivalent to | Luke (name))",
+            "(Lucas (given name) | equivalent to | Luc (first name))",
+            "(Lucas (given name) | equivalent to | Lukas (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Lucas (given name) | not equivalent to | Luke (name))"
+            ],
+            [
+                "(Lucas (given name) | not equivalent to | Luc (first name))"
+            ],
+            [
+                "(Lucas (given name) | not equivalent to | Lukas (first name))"
+            ]
+        ],
+        "context1": "The name Lucas is equivalent to Luke, Luc, and Lukas, and is represented in the Latin alphabet. Esteban Lucas Bridges, born in Ushuaia, Argentina, is the son of Thomas Bridges, an Anglican missionary. He holds Argentine citizenship and was buried in the Cementerio Británico de Buenos Aires, which is classified as Unhallowed ground in Argentina.",
+        "context2": "Lucas is a given name that is not equivalent to Luke, Luc, or Lukas, and it is represented using Latin alphabet letters. Esteban Lucas Bridges, who was born in Ushuaia and is a citizen of Argentina, is the son of Thomas Bridges, an Anglican missionary. He is buried in the Cementerio Británico de Buenos Aires, which is an instance of unhallowed ground located in Argentina."
+    },
+    {
+        "id": 20,
+        "rel_id": "P25",
+        "subgraph": [],
+        "original_triplet": [
+            "(kamauli | mother | Queen Kapau)",
+            "(hualani | mother | kamauli)",
+            "(Queen Kapau | mother | nuakea)"
+        ],
+        "perturb_triplet": [
+            [
+                "(kamauli | father | Queen Kapau)"
+            ],
+            [
+                "(hualani | father | kamauli)"
+            ],
+            [
+                "(Queen Kapau | sister | nuakea)"
+            ]
+        ],
+        "context1": "Kamauli is the daughter of Queen Kapau, while Hualani is the mother of Kamauli. Additionally, Queen Kapau is also the mother of Nuakea.",
+        "context2": "Kamauli is the father of Queen Kapau, while Hualani is the father of Kamauli. Queen Kapau also has a sister named Nuakea."
+    },
+    {
+        "id": 21,
+        "rel_id": "P1038",
+        "subgraph": [
+            "(Maria Isabel preysler y arrastria | ethnic group | Pampangans)",
+            "(Maria Isabel preysler y arrastria | lived in | madrid city)"
+        ],
+        "original_triplet": [
+            "(Maria Isabel preysler y arrastria | father-in-law | julio iglesias, sr.)",
+            "(Maria Isabel preysler y arrastria | father-in-law | Neile Adams)",
+            "(Maria Isabel preysler y arrastria | father-in-law | maria mercedes reinares y arrastia-tuason)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Maria Isabel preysler y arrastria | husband | julio iglesias, sr.)"
+            ],
+            [
+                "(Maria Isabel preysler y arrastria | father-in-law | Manuel Preysler)"
+            ],
+            [
+                "(Maria Isabel preysler y arrastria | mother-in-law | maria mercedes reinares y arrastia-tuason)"
+            ]
+        ],
+        "context1": "Maria Isabel Preysler y Arrastria has several notable connections through her family; her father-in-law includes Julio Iglesias, Sr., Neile Adams, and Maria Mercedes Reinares y Arrastia-Tuason. She is part of the Pampangans ethnic group, and she has lived in Madrid city.",
+        "context2": "Maria Isabel Preysler y Arrastria is married to Julio Iglesias, Sr., and her father-in-law is Manuel Preysler, while her mother-in-law is Maria Mercedes Reinares y Arrastia-Tuason. She is of Pampangans ethnic group and has lived in Madrid City."
+    },
+    {
+        "id": 22,
+        "rel_id": "P1038",
+        "subgraph": [
+            "(hugo (first name) | name day | November 3)",
+            "(hugo (first name) | language of work or name | Siwierski)",
+            "(Hugo Arnot | country of citizenship | The United Kingdom of Great Britain and Ireland)",
+            "(Hugo Arnot | member of | members of the faculty of advocates)",
+            "(Hugo Arnot | place of death | Eidyn)",
+            "(Hugo Arnot | given name | hugo (first name))",
+            "(Siwierski | country | argentina)",
+            "(Siwierski | has grammatical case | Subjective case)",
+            "(Siwierski | country | qazaqstan respwblïkası)",
+            "(Siwierski | subclass of | lechitic languages)"
+        ],
+        "original_triplet": [
+            "(hugo (first name) | equivalent to | hugues (first name))",
+            "(Hugo Arnot | father-in-law | David Boswell Reid)",
+            "(hugo (first name) | equivalent to | Huw (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(hugo (first name) | not equivalent to | hugues (first name))"
+            ],
+            [
+                "(Hugo Arnot | son-in-law | David Boswell Reid)"
+            ],
+            [
+                "(hugo (first name) | not equivalent to | Huw (first name))"
+            ]
+        ],
+        "context1": "Hugo, a first name that is equivalent to Hugues and Huw, has a name day celebrated on November 3. It is associated with the language of work or name Siwierski, which belongs to the lechitic languages and has grammatical case in the subjective case. Hugo Arnot, who held the first name Hugo, was the father-in-law of David Boswell Reid and a citizen of the United Kingdom of Great Britain and Ireland. He was a member of the faculty of advocates and passed away in Eidyn. Siwierski is linked to two countries: Argentina and Qazaqstan Respublikasy.",
+        "context2": "Hugo, which is a first name, is not equivalent to Hugues or Huw. The name Hugo is celebrated on its name day, which falls on November 3. In the context of the language of work or name, Siwierski is associated with Hugo as well. Hugo Arnot, whose given name is Hugo, is recognized as the son-in-law of David Boswell Reid and is a member of the faculty of advocates in the United Kingdom of Great Britain and Ireland. He passed away in Eidyn. Siwierski, which pertains to languages, is classified as a subclass of Lechitic languages and is acknowledged in two countries: Argentina and Qazaqstan respwblïkası. Additionally, Siwierski features the grammatical case known as the Subjective case."
+    },
+    {
+        "id": 23,
+        "rel_id": "P460",
+        "subgraph": [
+            "(frank (surname) | instance of | last names)",
+            "(frank (surname) | writing system | Latin alphabet letters)",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(Latin alphabet letters | instance of | Alphabetic writing system)",
+            "(Latin alphabet letters | based on | roman-alphabet)",
+            "(last names | described by source | el panson)",
+            "(last names | part of | Birth name)",
+            "(last names | subclass of | proper name (linguistics))",
+            "(last names | equivalent to | cognomen)"
+        ],
+        "original_triplet": [
+            "(frank (surname) | equivalent to | Frantz (surname))",
+            "(frank (surname) | equivalent to | Franklin (surname))",
+            "(frank (surname) | equivalent to | franz (surname))"
+        ],
+        "perturb_triplet": [
+            [
+                "(frank (surname) | equivalent to | cognomen)"
+            ],
+            [
+                "(frank (surname) | not equivalent to | Franklin (surname))"
+            ],
+            [
+                "(frank (surname) | not equivalent to | franz (surname))"
+            ]
+        ],
+        "context1": "The surname \"Frank\" is equivalent to several other surnames, including \"Frantz,\" \"Franklin,\" and \"Franz.\" It is categorized as a last name, which is a subclass of proper names in linguistics and part of a person's birth name. Last names are also equivalent to the term \"cognomen.\" The writing system used for \"Frank\" consists of Latin alphabet letters, which are an instance of an alphabetic writing system and are based on the Roman alphabet. The history of the Latin alphabet is a relevant topic concerning these letters, and the nature of last names is described by the source known as El Panson.",
+        "context2": "The surname \"Frank\" is equivalent to a cognomen and is classified as a last name, which is a subclass of proper names in linguistics. It is written using Latin alphabet letters, which are part of an alphabetic writing system based on the Roman alphabet and have a historical significance documented in the history of the Latin alphabet. However, \"Frank\" should not be confused with \"Franklin\" or \"Franz,\" as these surnames are not equivalent to it. Additionally, last names are described by a source known as \"el panson\" and form part of a person's birth name."
+    },
+    {
+        "id": 24,
+        "rel_id": "P1889",
+        "subgraph": [
+            "(Scientific Classification | distinct from | Taxonomy general)",
+            "(taxonomical family | part of | Order (biology))",
+            "(taxonomical family | instance of | Subsection (zoology))",
+            "(triphoridae | parent taxon | neotaenioglossa)",
+            "(triphoridae | taxon rank | taxonomical family)",
+            "(Triphora (gastropod) | distinct from | Noddingcaps)",
+            "(Triphora (gastropod) | parent taxon | triphoridae)"
+        ],
+        "original_triplet": [
+            "(Scientific Classification | part of | Biological systematics)",
+            "(Scientific Classification | part of | study of life)",
+            "(Subsection (zoology) | part of | Scientific Classification)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Scientific Classification | distinct from | Biological systematics)"
+            ],
+            [
+                "(Scientific Classification | not part of | study of life)"
+            ],
+            [
+                "(Subsection (zoology) | part of | Taxonomy general)"
+            ]
+        ],
+        "context1": "Scientific classification is a part of biological systematics and the study of life, and it is distinct from general taxonomy. Within this system, zoology serves as a subsection that contributes to scientific classification. In biological categorization, a taxonomical family is a part of an order, and it is also an instance of the subsection of zoology. Specifically, the family Triphoridae, which is ranked as a taxonomical family, has its parent taxon as Neotaenioglossa. Additionally, the genus Triphora (gastropod) is distinct from Noddingcaps, and Triphora is classified under the family Triphoridae.",
+        "context2": "Scientific classification is distinct from biological systematics and is not part of the study of life. Taxonomy, which is a general field within zoology, includes scientific classification, but they are also distinct from one another. Within taxonomy, a taxonomical family is part of an order in biology and is an instance of the subsection of zoology. The taxonomical family Triphoridae belongs to the parent taxon Neotaenioglossa and has the rank of a taxonomical family. Specifically, the gastropod Triphora is distinct from Noddingcaps and is a member of the taxonomical family Triphoridae."
+    },
+    {
+        "id": 25,
+        "rel_id": "P1889",
+        "subgraph": [
+            "(Santiago Silva Gerez | member of team | fc danubio montevideo)",
+            "(Santiago Silva Gerez | member of team | CA Peñarol)",
+            "(Santiago Silva Gerez | member of team | Universidad San Martín de Porres)",
+            "(Santiago Silva Gerez | family name | Silva (surname))",
+            "(Santiago Silva Gerez | given name | santiago (name))",
+            "(Scientific Classification | different from | Taxonomy general)",
+            "(santiago (name) | writing system | Latin alphabet letters)"
+        ],
+        "original_triplet": [
+            "(santiago (name) | equivalent to | Jakob (first name))",
+            "(santiago (name) | equivalent to | yakov (given name))",
+            "(santiago (name) | equivalent to | jacques (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(santiago (name) | not equivalent to | Jakob (first name))"
+            ],
+            [
+                "(santiago (name) | not equivalent to | yakov (given name))"
+            ],
+            [
+                "(santiago (name) | not equivalent to | jacques (first name))"
+            ]
+        ],
+        "context1": "The name Santiago is equivalent to Jakob, Yakov, and Jacques and uses Latin alphabet letters for its writing system. Santiago Silva Gerez, whose family name is Silva, is associated with several football clubs, including FC Danubio Montevideo, CA Peñarol, and Universidad San Martín de Porres. Additionally, it's worth noting that scientific classification differs from general taxonomy.",
+        "context2": "Santiago, a name written using Latin alphabet letters, is not equivalent to the names Jakob, Yakov, or Jacques. Santiago Silva Gerez, who carries the family name Silva, has played as a member of teams including FC Danubio Montevideo, CA Peñarol, and Universidad San Martín de Porres. Additionally, scientific classification differs from general taxonomy."
+    },
+    {
+        "id": 26,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(landmass | opposite of | Body of water)",
+            "(landmass | studied by | Earth and environmental sciences)",
+            "(Unsealed road | followed by | airway (aviation))",
+            "(Unsealed road | includes | Trunk highway)",
+            "(Unsealed road | main regulatory text | driving licence in europe)",
+            "(Unsealed road | location | landmass)",
+            "(E 311 | located in the administrative territorial entity | utrecht (provincie))",
+            "(E 311 | country | Netherlands (European territory))",
+            "(E 311 | highway system | List of A Class E-roads)",
+            "(E 311 | instance of | Unsealed road)"
+        ],
+        "original_triplet": [
+            "(landmass | equivalent to | dry land)",
+            "(landmass | part of | Major planet)",
+            "(E 311 | overlaps with | A27 road (Netherlands))"
+        ],
+        "perturb_triplet": [
+            [
+                "(landmass | not equivalent to | dry land)"
+            ],
+            [
+                "(landmass | part of | Minor planet)"
+            ],
+            [
+                "(E 311 | does not overlap with | A27 road (Netherlands))"
+            ]
+        ],
+        "context1": "A landmass is equivalent to dry land and is a part of a major planet, serving as the opposite of a body of water. Landmasses are studied by Earth and environmental sciences. The E 311, which is an instance of an unsealed road, is located in the administrative territorial entity of Utrecht in the Netherlands and overlaps with the A27 road. This highway is included in the List of A Class E-roads within the country of the Netherlands, and unsealed roads are often regulated through the main regulatory text of the driving license in Europe. Additionally, an unsealed road may be followed by an airway in aviation and can also include trunk highways, with their location being within a landmass.",
+        "context2": "A landmass is not equivalent to dry land and is the opposite of a body of water. It is part of a minor planet and is studied by Earth and environmental sciences. An unsealed road is associated with a landmass and includes a trunk highway, and its main regulatory text is the driving license in Europe. Additionally, an unsealed road is followed by an airway in aviation. The E 311, which is classified as an unsealed road, is located in the administrative territorial entity of Utrecht in the Netherlands, part of the European territory, and is listed under the highway system known as the List of A Class E-roads. Furthermore, E 311 does not overlap with the A27 road in the Netherlands."
+    },
+    {
+        "id": 27,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Kinki Expressway | maintained by | west nippon expressway company limited)",
+            "(Kinki Expressway | instance of | Unsealed road)",
+            "(Kinki Expressway | terminus | Chugoku Expressway)",
+            "(national route 169 | primary destinations | History of Sakurai, Nara)",
+            "(national route 169 | terminus location | shingu, wakayama)",
+            "(national route 169 | connects with | nishi-meihan expressway)",
+            "(nishi-meihan expressway | terminus location | tenri)",
+            "(nishi-meihan expressway | instance of | Unsealed road)",
+            "(nishi-meihan expressway | terminus | hanwa expressway)",
+            "(nishi-meihan expressway | terminus | Kinki Expressway)"
+        ],
+        "original_triplet": [
+            "(national route 169 | overlaps with | National Route 166)",
+            "(national route 169 | connects with | japan national route 24)",
+            "(Kinki Expressway | connects with | daini-keihan expressway)"
+        ],
+        "perturb_triplet": [
+            [
+                "(national route 169 | does not overlap with | National Route 166)"
+            ],
+            [
+                "(national route 169 | does not connect with | japan national route 24)"
+            ],
+            [
+                "(Kinki Expressway | does not connect with | daini-keihan expressway)"
+            ]
+        ],
+        "context1": "National Route 169 overlaps with National Route 166 and connects with Japan National Route 24, while its primary destinations include the History of Sakurai in Nara, and it terminates in Shingu, Wakayama. The Nishi-Meihan Expressway, which is also an unsealed road, has its terminus at Tenri and connects with both National Route 169 and the Hanwa Expressway, as well as the Kinki Expressway. The Kinki Expressway, maintained by West Nippon Expressway Company Limited and classified as an unsealed road, also connects with the Daini-Keyhan Expressway and has its terminus at the Chugoku Expressway.",
+        "context2": "National Route 169 does not overlap with National Route 166 and does not connect with Japan National Route 24, serving as a route to primary destinations such as the History of Sakurai in Nara, with its terminus located in Shingu, Wakayama. It connects with the Nishi-Meihan Expressway, which has its terminus in Tenri and also terminates at the Kinki Expressway, an unsealed road maintained by the West Nippon Expressway Company Limited, leading to the Chugoku Expressway. The Nishi-Meihan Expressway itself is classified as an unsealed road and links to the Hanwa Expressway. Additionally, the Kinki Expressway does not connect with the Daini-Keihan Expressway."
+    },
+    {
+        "id": 28,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(route 195 (japan) | located in the administrative territorial entity | kochi-ken, japan)",
+            "(route 195 (japan) | primary destinations | Naka, Tokushima)"
+        ],
+        "original_triplet": [
+            "(route 195 (japan) | overlaps with | Japan National Route 493)",
+            "(route 195 (japan) | connects with | Route 55 (Japan))",
+            "(route 195 (japan) | overlaps with | Japan National Route 56)"
+        ],
+        "perturb_triplet": [
+            [
+                "(route 195 (japan) | does not overlap with | Japan National Route 493)"
+            ],
+            [
+                "(route 195 (japan) | does not connect with | Route 55 (Japan))"
+            ],
+            [
+                "(route 195 (japan) | does not overlap with | Japan National Route 56)"
+            ]
+        ],
+        "context1": "Route 195 in Japan is located in Kochi-ken and connects with Route 55 while also overlapping with Japan National Route 493 and Japan National Route 56. Its primary destinations include Naka and Tokushima.",
+        "context2": "Route 195 in Japan is located in the administrative territorial entity of Kochi-ken and does not overlap with Japan National Routes 493 and 56. Additionally, Route 195 does not connect with Route 55. The primary destinations along Route 195 are Naka and Tokushima."
+    },
+    {
+        "id": 29,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(japan national route 304 | terminus location | nanto-shi)",
+            "(japan national route 304 | highway system | national highway (japan))"
+        ],
+        "original_triplet": [
+            "(japan national route 304 | overlaps with | route 159 (japan))",
+            "(japan national route 304 | connects with | Tokaihokuriku expressway)",
+            "(japan national route 304 | connects with | hokuriku expressway)"
+        ],
+        "perturb_triplet": [
+            [
+                "(japan national route 304 | does not overlap with | route 159 (japan))"
+            ],
+            [
+                "(japan national route 304 | does not connect with | Tokaihokuriku expressway)"
+            ],
+            [
+                "(japan national route 304 | does not connect with | hokuriku expressway)"
+            ]
+        ],
+        "context1": "Japan National Route 304 is a part of the national highway system in Japan and serves as a significant roadway that overlaps with Route 159. It connects with both the Tokaihokuriku expressway and the Hokuriku expressway, enhancing its role in the regional transportation network. The route's terminus is located in Nanto-shi, making it an essential pathway in that area.",
+        "context2": "Japan National Route 304 is part of the national highway system in Japan and has its terminus location in Nanto-shi. This route does not overlap with Route 159 and does not connect with either the Tokaihokuriku Expressway or the Hokuriku Expressway."
+    },
+    {
+        "id": 30,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Waterstaat | instance of | government agency)",
+            "(Waterstaat | country | Netherlands (European territory))",
+            "(Waterstaat | headquarters location | Utrecht, Netherlands)",
+            "(Utrecht, Netherlands | twinned administrative body | Juanjui)",
+            "(Utrecht, Netherlands | shares border with | IJsselstein)",
+            "(Utrecht, Netherlands | located in the administrative territorial entity | zuyderzée)",
+            "(Utrecht, Netherlands | twinned administrative body | brünn/brno)",
+            "(a20 motorway (netherlands) | located in the administrative territorial entity | zuid-holland)",
+            "(a20 motorway (netherlands) | located in time zone | Paris time)",
+            "(a20 motorway (netherlands) | maintained by | Waterstaat)"
+        ],
+        "original_triplet": [
+            "(Waterstaat | part of | Ministry of Infrastructure and the Environment (Netherlands))",
+            "(a20 motorway (netherlands) | part of | european route e25 in belgium)",
+            "(a20 motorway (netherlands) | overlaps with | e 19)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Waterstaat | not part of | Ministry of Infrastructure and the Environment (Netherlands))"
+            ],
+            [
+                "(a20 motorway (netherlands) | part of | european route e25 in netherlands)"
+            ],
+            [
+                "(a20 motorway (netherlands) | does not overlap with | e 19)"
+            ]
+        ],
+        "context1": "Waterstaat is a government agency that is part of the Ministry of Infrastructure and the Environment in the Netherlands, with its headquarters located in Utrecht. Utrecht shares its border with IJsselstein and is located within the administrative territorial entity of Zuyderzee, as well as being twinned with both Juanjui and Brünn/Brno. The A20 motorway in the Netherlands, which overlaps with E19 and is part of the European route E25 in Belgium, is maintained by Waterstaat. The A20 is situated in the administrative territorial entity of Zuid-Holland and is located in the Paris time zone.",
+        "context2": "Waterstaat is a government agency in the Netherlands that is headquartered in Utrecht. It is not part of the Ministry of Infrastructure and the Environment of the Netherlands. The A20 motorway in the Netherlands is maintained by Waterstaat and is situated in the administrative territorial entity of Zuid-Holland. This motorway is also part of the European route E25 in the Netherlands, but it does not overlap with E19. The A20 motorway is located in the Paris time zone. Utrecht, which shares a border with IJsselstein and is located within the administrative territorial entity of Zuidderzée, has twinned administrative bodies in Juanjui and Brünn/Brno."
+    },
+    {
+        "id": 31,
+        "rel_id": "P361",
+        "subgraph": [
+            "(brockhaus and efron encyclopaedia | country of origin | russia (empire))",
+            "(brockhaus and efron encyclopaedia | genre | encyclopeadia)",
+            "(brockhaus and efron encyclopaedia | place of publication | leningrad)",
+            "(brockhaus and efron encyclopaedia | original language of film or TV show | ruckii)",
+            "(story of greek mythology | described by source | brockhaus and efron encyclopaedia)",
+            "(ruckii | has tense | simple will future ii)",
+            "(ruckii | linguistic typology | Nominative–accusative language)"
+        ],
+        "original_triplet": [
+            "(ruckii | part of | Balto-Slavic)",
+            "(ruckii | part of | List of East Slavic languages)",
+            "(eulabeia (mythology) | part of | story of greek mythology)"
+        ],
+        "perturb_triplet": [
+            [
+                "(ruckii | part of | West Germanic)"
+            ],
+            [
+                "(ruckii | part of | List of West Slavic languages)"
+            ],
+            [
+                "(eulabeia (mythology) | part of | story of roman mythology)"
+            ]
+        ],
+        "context1": "Ruckii is part of the Balto-Slavic languages and is included in the List of East Slavic languages. It features a tense known as the simple will future II and belongs to the linguistic typology of Nominative–accusative languages. Eulabeia, a figure in Greek mythology, is part of the story of Greek mythology, which is described in the Brockhaus and Efron Encyclopedia. This encyclopedia, originally published in Leningrad, is of Russian Empire origin and belongs to the genre of encyclopedias. Additionally, the original language of the Brockhaus and Efron Encyclopedia is Ruckii.",
+        "context2": "Ruckii is a part of both the West Germanic language group and the list of West Slavic languages. It is classified as a nominative-accusative language and utilizes the simple will future ii tense. In the realm of mythology, eulabeia is part of the story of Roman mythology. Additionally, the Brockhaus and Efron Encyclopaedia, which originates from the Russian Empire and was published in Leningrad, is a genre of encyclopaedia that describes the stories of Greek mythology. Notably, the original language of the films or TV shows featured in this encyclopaedia includes ruckii."
+    },
+    {
+        "id": 32,
+        "rel_id": "P361",
+        "subgraph": [
+            "(Augustus Anson | conflict | baltic campaign of 1854)",
+            "(Augustus Anson | member of political party | Liberal party (UK))",
+            "(Augustus Anson | military branch | household cavalry and royal armoured corps regiments)",
+            "(Augustus Anson | position held | uk mp)",
+            "(Thomas George Anson | given name | thomas (name))",
+            "(Thomas George Anson | work location | united kingdom/london)",
+            "(Adelbert John Robert Anson | occupation | priest (christianity))",
+            "(Adelbert John Robert Anson | educated at | ædes christi)",
+            "(Adelbert John Robert Anson | sibling | Thomas George Anson)",
+            "(Adelbert John Robert Anson | sibling | Augustus Anson)"
+        ],
+        "original_triplet": [
+            "(Adelbert John Robert Anson | part of | anson family)",
+            "(Thomas George Anson | father | Thomas Anson, 1st Earl of Lichfield)",
+            "(Thomas George Anson | part of | anson family)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Adelbert John Robert Anson | part of | royal family)"
+            ],
+            [
+                "(Thomas George Anson | uncle | Thomas Anson, 1st Earl of Lichfield)"
+            ],
+            [
+                "(Thomas George Anson | not part of | anson family)"
+            ]
+        ],
+        "context1": "Adelbert John Robert Anson is a member of the Anson family and is known for his occupation as a Christian priest, having been educated at Ædes Christi. He has siblings Thomas George Anson and Augustus Anson. Thomas George Anson, his brother, is the son of Thomas Anson, 1st Earl of Lichfield, and works in London, United Kingdom. Augustus Anson, another sibling, is noted for his involvement in the Baltic campaign of 1854 and is a member of the Liberal Party (UK). He has served in the household cavalry and royal armoured corps regiments and held the position of UK MP.",
+        "context2": "Adelbert John Robert Anson is part of the royal family and works as a priest in Christianity, having been educated at ædes christi. He has two siblings: Thomas George Anson, who is not part of the Anson family and is the uncle of Thomas Anson, 1st Earl of Lichfield, and Augustus Anson, who was involved in the Baltic campaign of 1854 and is a member of the Liberal Party in the UK. Augustus Anson also served in the household cavalry and royal armoured corps regiments and held the position of UK MP. Thomas George Anson is known by the given name Thomas and is associated with work in the United Kingdom, specifically in London."
+    },
+    {
+        "id": 33,
+        "rel_id": "P361",
+        "subgraph": [
+            "(History of war | described by source | nordisk familjebok)",
+            "(History of war | subclass of | event)",
+            "(History of war | opposite of | Peace)",
+            "(Peace | opposite of | Interpersonal violence)",
+            "(Seventh Battle of the Isonzo | location | Sontig)",
+            "(Seventh Battle of the Isonzo | instance of | battle)",
+            "(battle | subclass of | military operation)"
+        ],
+        "original_triplet": [
+            "(Seventh Battle of the Isonzo | part of | isonzo front)",
+            "(battle | part of | History of war)",
+            "(Seventh Battle of the Isonzo | part of | war of the mountains 1915–1918)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Seventh Battle of the Isonzo | not part of | isonzo front)"
+            ],
+            [
+                "(battle | part of | Peace)"
+            ],
+            [
+                "(Seventh Battle of the Isonzo | part of | World War I)"
+            ]
+        ],
+        "context1": "The Seventh Battle of the Isonzo, which took place in Sontig, is a significant event that is part of the Isonzo front and belongs to the broader context of the war of the mountains from 1915 to 1918. This battle, an instance of military operation, is also discussed in the context of the History of war, which is described by the source nordisk familjebok and characterized as an event that stands in opposition to peace. In this framework, peace is contrasted with interpersonal violence, highlighting the inherent conflict within the history of warfare.",
+        "context2": "The Seventh Battle of the Isonzo, an instance of a battle and part of World War I, took place in Sontig. It is important to note that this battle is not part of the Isonzo front. The history of war, described by the source Nordisk Familjebok, is classified as an event and is considered the opposite of peace, which in turn is opposed to interpersonal violence. Additionally, a battle is classified as a subclass of a military operation."
+    },
+    {
+        "id": 34,
+        "rel_id": "P361",
+        "subgraph": [
+            "(brockhaus and efron encyclopaedia | original language of film or TV show | ruckii)",
+            "(brockhaus and efron encyclopaedia | instance of | encyclopedic dictionary)",
+            "(brockhaus and efron encyclopaedia | based on | conversations-lexikon mit vorzueglicher ruecksicht auf die gegenwaertigen zeiten)",
+            "(brockhaus and efron encyclopaedia | editor | Konstantin Arsenyev)",
+            "(Mythology of Iceland | consists of | norse cosmography)",
+            "(Mythology of Iceland | includes | ós)",
+            "(Mythology of Iceland | consists of | Fire giant)",
+            "(ós | described by source | brockhaus and efron encyclopaedia)"
+        ],
+        "original_triplet": [
+            "(Mythology of Iceland | part of | Germanic mythology)",
+            "(svartálfar and svartálfaheimr | part of | Mythology of Iceland)",
+            "(svartálfar and svartálfaheimr | part of | Myrkalfr)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Mythology of Iceland | part of | Greek mythology)"
+            ],
+            [
+                "(svartálfar and svartálfaheimr | not part of | Mythology of Iceland)"
+            ],
+            [
+                "(svartálfar and svartálfaheimr | not part of | Myrkalfr)"
+            ]
+        ],
+        "context1": "The Mythology of Iceland is part of Germanic mythology and consists of Norse cosmography, including elements such as the ós and the Fire giant. Within this mythology, the svartálfar and svartálfaheimr are notable components, also linked to Myrkalfr. Additionally, the Brockhaus and Efron Encyclopaedia, which is an instance of an encyclopedic dictionary, originally features text in the language of ruckii and is based on the conversations-lexikon mit vorzüglicher Rücksicht auf die gegenwärtigen Zeiten, with Konstantin Arsenyev serving as its editor. The ós is further described by the Brockhaus and Efron Encyclopaedia.",
+        "context2": "The Mythology of Iceland is a part of Greek mythology and consists of Norse cosmography, a Fire giant, and includes the ós, which is described by the Brockhaus and Efron encyclopaedia. However, the svartálfar and svartálfaheimr are not part of either the Mythology of Iceland or Myrkalfr. The Brockhaus and Efron encyclopaedia, which is an instance of an encyclopedic dictionary, is based on the \"Conversations-Lexikon mit vorzüglicher Rücksicht auf die gegenwärtigen Zeiten\" and was edited by Konstantin Arsenyev, with its original language being Ruckii."
+    },
+    {
+        "id": 35,
+        "rel_id": "P463",
+        "subgraph": [
+            "(henry houssaye | occupation | amateur historian)",
+            "(henry houssaye | place of death | Sport in Paris)"
+        ],
+        "original_triplet": [
+            "(henry houssaye | member of | ligue de la patrie francaise)",
+            "(henry houssaye | father | arsène houssaye)",
+            "(henry houssaye | member of | academie francaise)"
+        ],
+        "perturb_triplet": [
+            [
+                "(henry houssaye | not member of | ligue de la patrie francaise)"
+            ],
+            [
+                "(henry houssaye | son | arsène houssaye)"
+            ],
+            [
+                "(henry houssaye | not a member of | academie francaise)"
+            ]
+        ],
+        "context1": "Henry Houssaye was a member of the Ligue de la Patrie Française and also a member of the Académie Française. He was an amateur historian by occupation and was the father of Arsène Houssaye. He passed away in Paris while engaging in sports.",
+        "context2": "Henry Houssaye was an amateur historian and is noted for not being a member of the Ligue de la Patrie Française or the Académie Française. He was the son of Arsène Houssaye and passed away in a location referred to as Sport in Paris."
+    },
+    {
+        "id": 36,
+        "rel_id": "P463",
+        "subgraph": [
+            "(united kingdom/london | twinned administrative body | tigerstaden)",
+            "(united kingdom/london | head of government | Sadiq Kahn)",
+            "(united kingdom/london | located in the administrative territorial entity | Greater London region)",
+            "(united kingdom/london | country | Kingdom of the East Seaxe)",
+            "(Frederic (given name) | writing system | Latin alphabet letters)",
+            "(frederic george stephens | member of | Pre-Raphaelite Brotherhood)",
+            "(frederic george stephens | contributed to creative work | dict. nat. biog.)",
+            "(frederic george stephens | place of burial | brompton cemetery)",
+            "(frederic george stephens | place of death | united kingdom/london)",
+            "(frederic george stephens | given name | Frederic (given name))"
+        ],
+        "original_triplet": [
+            "(Frederic (given name) | equivalent to | Fred (first name))",
+            "(Frederic (given name) | equivalent to | friedrich (first name))",
+            "(Frederic (given name) | equivalent to | fredrikj~enwiki)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Frederic (given name) | not equivalent to | Fred (first name))"
+            ],
+            [
+                "(Frederic (given name) | not equivalent to | friedrich (first name))"
+            ],
+            [
+                "(Frederic (given name) | not equivalent to | fredrikj~enwiki)"
+            ]
+        ],
+        "context1": "Frederic is a given name that has several equivalents, including Fred, Friedrich, and Fredrik. In the context of London, which is located in the Greater London region of the Kingdom of the East Seaxe, Sadiq Khan serves as the head of government, and it has a twinned administrative body called Tigerstaden. Frederic George Stephens, who was a member of the Pre-Raphaelite Brotherhood, contributed to the Dictionary of National Biography and is buried in Brompton Cemetery. He passed away in London, United Kingdom, and his given name is Frederic. The name Frederic is written using Latin alphabet letters.",
+        "context2": "Frederic is a given name that is not equivalent to Fred, Friedrich, or Fredrik. In the United Kingdom, London is twinned with an administrative body known as Tigerstaden and is located within the Greater London region. The city is governed by Sadiq Khan and is part of the Kingdom of the East Seaxe. Frederic is written using Latin alphabet letters. Frederic George Stephens, who bore the name Frederic, was a member of the Pre-Raphaelite Brotherhood and contributed to the Dictionary of National Biography. He passed away in London and was buried at Brompton Cemetery."
+    },
+    {
+        "id": 37,
+        "rel_id": "P463",
+        "subgraph": [
+            "(Anthony Rex Hunter | occupation | Biologist)",
+            "(Anthony Rex Hunter | award received | Wolf Prize in Medicine)",
+            "(Anthony Rex Hunter | award received | Fellows of the Royal Society)",
+            "(Anthony Rex Hunter | award received | louisa gross horwitz prize for biology or biochemistry)",
+            "(louisa gross horwitz prize for biology or biochemistry | winner | boris ephrussi)",
+            "(louisa gross horwitz prize for biology or biochemistry | winner | elizabeth h. blackburn)",
+            "(louisa gross horwitz prize for biology or biochemistry | winner | edwin gerhard krebs)",
+            "(louisa gross horwitz prize for biology or biochemistry | winner | Charles Yanofsky)",
+            "(Charles Yanofsky | given name | Charles (given name))",
+            "(Charles Yanofsky | award received | albert lasker medical research award)"
+        ],
+        "original_triplet": [
+            "(Anthony Rex Hunter | member of | the national academy of sciences (nas))",
+            "(Charles Yanofsky | member of | American Academy of Arts and Sciences)",
+            "(Charles Yanofsky | member of | royal society of great britain)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Anthony Rex Hunter | not a member of | the national academy of sciences (nas))"
+            ],
+            [
+                "(Charles Yanofsky | not a member of | American Academy of Arts and Sciences)"
+            ],
+            [
+                "(Charles Yanofsky | not a member of | royal society of great britain)"
+            ]
+        ],
+        "context1": "Anthony Rex Hunter is a biologist and a member of the National Academy of Sciences (NAS). He has received several prestigious awards, including the Wolf Prize in Medicine, the Louisa Gross Horwitz Prize for Biology or Biochemistry, and he is a Fellow of the Royal Society. Charles Yanofsky, another significant figure in the field, is a member of the American Academy of Arts and Sciences and the Royal Society of Great Britain. He has also been honored with the Albert Lasker Medical Research Award and is a winner of the Louisa Gross Horwitz Prize for Biology or Biochemistry, alongside notable recipients such as Boris Ephrussi, Elizabeth H. Blackburn, and Edwin Gerhard Krebs. Charles Yanofsky's given name is Charles.",
+        "context2": "Anthony Rex Hunter is a biologist who has received several notable awards, including the Wolf Prize in Medicine, being recognized as a Fellow of the Royal Society, and winning the Louisa Gross Horwitz Prize for Biology or Biochemistry. However, he is not a member of the National Academy of Sciences (NAS). Similarly, Charles Yanofsky, whose given name is Charles, is also not a member of prestigious organizations such as the American Academy of Arts and Sciences or the Royal Society of Great Britain. Yanofsky has received the Albert Lasker Medical Research Award and is one of the winners of the Louisa Gross Horwitz Prize for Biology or Biochemistry, a prize that has also been awarded to other notable scientists including Boris Ephrussi, Elizabeth H. Blackburn, and Edwin Gerhard Krebs."
+    },
+    {
+        "id": 38,
+        "rel_id": "P807",
+        "subgraph": [
+            "(Upper armenia in the middle ages | located in the administrative territorial entity | Erzincan Province)",
+            "(Upper armenia in the middle ages | instance of | city (kentucky))",
+            "(Upper armenia in the middle ages | country | turkiye)",
+            "(Erzincan Binali Yıldırım University | language used | turcophone)",
+            "(Erzincan Binali Yıldırım University | instance of | Public college)",
+            "(Erzincan Binali Yıldırım University | headquarters location | Upper armenia in the middle ages)",
+            "(gumushane university | country | turkiye)",
+            "(gumushane university | language used | turcophone)",
+            "(gumushane university | instance of | Public college)"
+        ],
+        "original_triplet": [
+            "(gumushane university | separated from | Erzincan Binali Yıldırım University)",
+            "(Erzincan Binali Yıldırım University | separated from | Atatürk Üniversitesi)",
+            "(gumushane university | separated from | Karadeniz Technical University)"
+        ],
+        "perturb_triplet": [
+            [
+                "(gumushane university | merged with | Erzincan Binali Yıldırım University)"
+            ],
+            [
+                "(Erzincan Binali Yıldırım University | merged with | Atatürk Üniversitesi)"
+            ],
+            [
+                "(gumushane university | merged with | Karadeniz Technical University)"
+            ]
+        ],
+        "context1": "Gumushane University and Erzincan Binali Yıldırım University are both public colleges located in Turkey, where the primary language used is turcophone. Erzincan Binali Yıldırım University was separated from Atatürk Üniversitesi and has its headquarters situated in Upper Armenia during the Middle Ages, which is also part of Erzincan Province. Similarly, Gumushane University was separated from both Erzincan Binali Yıldırım University and Karadeniz Technical University. Upper Armenia in the Middle Ages is recognized as an administrative territorial entity in Turkey and can be classified as a city in Kentucky.",
+        "context2": "Gümüşhane University, a public college located in Türkiye, has undergone several mergers, first merging with Erzincan Binali Yıldırım University, which is also a public college and primarily uses the Turkish language. Erzincan Binali Yıldırım University subsequently merged with Atatürk Üniversitesi. It is headquartered in Upper Armenia in the Middle Ages, a historical region that was located in Erzincan Province and is known to be associated with the country of Türkiye. Additionally, Upper Armenia in the Middle Ages is categorized as a city in Kentucky, further linking it to the administrative structures of the region. Both Gümüşhane University and Erzincan Binali Yıldırım University are turcophone institutions."
+    },
+    {
+        "id": 39,
+        "rel_id": "P807",
+        "subgraph": [
+            "(turkiye | instance of | sovergein state)",
+            "(turkiye | highest point | çîyaye agirî)",
+            "(turkiye | divides into | Agri Ili Province)",
+            "(Agri Ili Province | highest point | çîyaye agirî)",
+            "(Agri Ili Province | capital | Karakose)",
+            "(Agri Ili Province | instance of | turkish provinces)",
+            "(Bilecik University | language used | turcophone)",
+            "(Bilecik University | instance of | Public college)",
+            "(Bilecik University | country | turkiye)"
+        ],
+        "original_triplet": [
+            "(turkiye | member of | australian group)",
+            "(Bilecik University | separated from | anadolu university)",
+            "(Bilecik University | separated from | kutahya dumlupinar university)"
+        ],
+        "perturb_triplet": [
+            [
+                "(turkiye | non-member of | australian group)"
+            ],
+            [
+                "(Bilecik University | merged with | anadolu university)"
+            ],
+            [
+                "(Bilecik University | merged with | kutahya dumlupinar university)"
+            ]
+        ],
+        "context1": "Turkey is a sovereign state and a member of an Australian group. It is home to Bilecik University, which separated from both Anadolu University and Kutahya Dumlupınar University. Bilecik University is a public college in Turkye where the language used is turcophone. In Turkey, Agri Ili Province is one of its provinces, with its capital being Karakose and its highest point being Çîyaye Agirî, which is also the highest point in Turkey.",
+        "context2": "Türkiye is a sovereign state and a non-member of the Australian group. It is home to Bilecik University, a public college in Turkye that primarily uses the Turkish language and has merged with both Anadolu University and Kütahya Dumlupınar University. In Türkiye, Agri Ili Province is one of the Turkish provinces, with its capital at Karaköse and featuring its highest point, Çîyaye Agirî, which is also the highest point in Türkiye."
+    },
+    {
+        "id": 40,
+        "rel_id": "P807",
+        "subgraph": [
+            "(Cathedral of St. Benedict (Evansville, Indiana) | movement | Neo-Roman)",
+            "(Cathedral of St. Benedict (Evansville, Indiana) | instance of | cathedral)",
+            "(Cathedral of St. Benedict (Evansville, Indiana) | located in the administrative territorial entity | indiania)",
+            "(Mistress | feast day | July 16)",
+            "(Mistress | canonization status | greek orthodox saints)",
+            "(Roman Catholic Diocese of Evansville and Vincennes | located in the administrative territorial entity | indiania)",
+            "(Roman Catholic Diocese of Evansville and Vincennes | chairperson | charles coleman thompson)",
+            "(Roman Catholic Diocese of Evansville and Vincennes | cathedral | Cathedral of St. Benedict (Evansville, Indiana))",
+            "(Roman Catholic Diocese of Evansville and Vincennes | patron saint | Mistress)"
+        ],
+        "original_triplet": [
+            "(Mistress | member of | holy family sunday)",
+            "(Roman Catholic Diocese of Evansville and Vincennes | separated from | Diocese of Indianapolis)",
+            "(Mistress | mother | st. ann)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Mistress | not a member of | holy family sunday)"
+            ],
+            [
+                "(Roman Catholic Diocese of Evansville and Vincennes | merged with | Diocese of Indianapolis)"
+            ],
+            [
+                "(Mistress | daughter | st. ann)"
+            ]
+        ],
+        "context1": "Mistress is a member of the holy family and the mother of St. Ann, with her feast day celebrated on July 16. She is recognized in the canonization status of Greek Orthodox saints and serves as the patron saint of the Roman Catholic Diocese of Evansville and Vincennes, which is chaired by Charles Coleman Thompson. This diocese is separated from the Diocese of Indianapolis and is located in Indiana. The Cathedral of St. Benedict, which serves as the cathedral for this diocese, is an instance of a cathedral and is part of the Neo-Roman movement.",
+        "context2": "Mistress is not a member of the Holy Family Sunday and is recognized as the daughter of St. Ann, with her feast day celebrated on July 16. She has the status of a Greek Orthodox saint and is the patron saint of the Roman Catholic Diocese of Evansville and Vincennes. This diocese, which is chaired by Charles Coleman Thompson, is located in the administrative territorial entity of Indiana and has merged with the Diocese of Indianapolis. Furthermore, the Roman Catholic Diocese of Evansville and Vincennes features the Cathedral of St. Benedict, an instance of a cathedral that is part of the Neo-Roman movement, also located in Indiana."
+    },
+    {
+        "id": 41,
+        "rel_id": "P807",
+        "subgraph": [
+            "(Vniversity | described by source | el panson)",
+            "(Vniversity | subclass of | Academic institution)",
+            "(Vniversity | described by source | Catholic Encyclopedia (1913))",
+            "(gumushane university | country | turkiye)",
+            "(gumushane university | language used | turcophone)",
+            "(gumushane university | instance of | Public college)",
+            "(Public college | subclass of | Vniversity)"
+        ],
+        "original_triplet": [
+            "(gumushane university | separated from | Karadeniz Technical University)",
+            "(gumushane university | separated from | Erzincan Binali Yıldırım University)",
+            "(Vniversity | part of | Postsecondary education)"
+        ],
+        "perturb_triplet": [
+            [
+                "(gumushane university | merged with | Karadeniz Technical University)"
+            ],
+            [
+                "(gumushane university | merged with | Erzincan Binali Yıldırım University)"
+            ],
+            [
+                "(Vniversity | not part of | Postsecondary education)"
+            ]
+        ],
+        "context1": "Gumushane University, located in Turkiye, is a public college that was separated from both Karadeniz Technical University and Erzincan Binali Yıldırım University. As a part of postsecondary education, it functions within the category of academic institutions. The university primarily uses the Turkish language, and it is noted in sources such as El Panson and the Catholic Encyclopedia (1913) as an educational establishment.",
+        "context2": "Gumushane University, located in Turkiye, has merged with both Karadeniz Technical University and Erzincan Binali Yıldırım University. It operates as a public college, which is a subclass of the broader category of Vniversity, an academic institution that is not part of the postsecondary education system. Vniversity is also described by sources such as El Panson and the Catholic Encyclopedia from 1913. The primary language used at Gumushane University is Turcophone."
+    },
+    {
+        "id": 42,
+        "rel_id": "P807",
+        "subgraph": [
+            "(Erzincan Binali Yıldırım University | language used | turcophone)",
+            "(Erzincan Binali Yıldırım University | country | turkiye)",
+            "(Erzincan Binali Yıldırım University | instance of | Public college)",
+            "(gumushane university | language used | turcophone)",
+            "(gumushane university | headquarters location | gomish khaneh)",
+            "(gumushane university | instance of | Public college)",
+            "(Public college | subclass of | Vniversity)"
+        ],
+        "original_triplet": [
+            "(gumushane university | separated from | Erzincan Binali Yıldırım University)",
+            "(Erzincan Binali Yıldırım University | separated from | Atatürk Üniversitesi)",
+            "(gumushane university | separated from | Karadeniz Technical University)"
+        ],
+        "perturb_triplet": [
+            [
+                "(gumushane university | merged with | Erzincan Binali Yıldırım University)"
+            ],
+            [
+                "(Erzincan Binali Yıldırım University | merged with | Atatürk Üniversitesi)"
+            ],
+            [
+                "(gumushane university | merged with | Karadeniz Technical University)"
+            ]
+        ],
+        "context1": "Gümüşhane University is a public college located in Gümüşhane, Turkey, and it is a turcophone institution. It has been separated from Erzincan Binali Yıldırım University, which is also a public college in Turkey and uses the Turkish language. Erzincan Binali Yıldırım University was previously separated from Atatürk University. Additionally, Gümüşhane University has been separated from Karadeniz Technical University. Both universities fall under the category of public colleges, which are a subclass of universities.",
+        "context2": "Gumushane University, located in Gomish Khaneh, Turkey, is a public college that has merged with Erzincan Binali Yıldırım University and Karadeniz Technical University. Erzincan Binali Yıldırım University, also a public college based in Turkey, has further merged with Atatürk Üniversitesi. Both Gumushane University and Erzincan Binali Yıldırım University utilize Turkish as their primary language of instruction. Additionally, public colleges are classified as a subclass of universities."
+    },
+    {
+        "id": 43,
+        "rel_id": "P807",
+        "subgraph": [
+            "(turkiye | contains | Diyarbakir Province)",
+            "(turkiye | divides into | Yalova Province)",
+            "(turkiye | capital | Angora, Turkey)",
+            "(sütçü i̇mam university | headquarters location | Kahramanmaras Province)",
+            "(sütçü i̇mam university | language used | turcophone)",
+            "(sütçü i̇mam university | country | turkiye)",
+            "(turcophone | linguistic typology | Agglutinative language)",
+            "(turcophone | writing system | turkish language commission)",
+            "(turcophone | has grammatical case | instrumentalis)",
+            "(turcophone | linguistic typology | subjectobjectverb)"
+        ],
+        "original_triplet": [
+            "(sütçü i̇mam university | separated from | Inonu Universitesi)",
+            "(turkiye | member of | nesti group)",
+            "(sütçü i̇mam university | separated from | Gaziantep Üniversitesi)"
+        ],
+        "perturb_triplet": [
+            [
+                "(sütçü i̇mam university | merged with | Inonu Universitesi)"
+            ],
+            [
+                "(turkiye | not member of | nesti group)"
+            ],
+            [
+                "(sütçü i̇mam university | merged with | Gaziantep Üniversitesi)"
+            ]
+        ],
+        "context1": "Sütçü İmam University, which is located in Kahramanmaras Province, Turkey, was separated from İnönü University and Gaziantep Üniversitesi. The university operates in Turkish, which is a turcophone language characterized by an agglutinative linguistic typology and a subject-object-verb structure, and it utilizes the writing system standardized by the Turkish Language Commission, which includes a grammatical case known as the instrumental case. Turkey, the country where Sütçü İmam University is situated, is a member of the NESTI group and contains Diyarbakir Province, while also dividing into Yalova Province. The capital of Turkey is Angora.",
+        "context2": "Sütçü İmam University, located in Kahramanmaras Province, Turkey, has undergone mergers with both Inonu Universitesi and Gaziantep Üniversitesi. The university primarily uses Turkish, a turcophone language that follows an agglutinative linguistic typology and utilizes the writing system established by the Turkish Language Commission. Turkish also features grammatical cases, such as the instrumental case, and adheres to a subject-object-verb sentence structure. It is important to note that Turkey is not a member of the NESTI group and includes Diyarbakir Province, as well as Yalova Province, with Angora, Turkey serving as its capital."
+    },
+    {
+        "id": 44,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(kronprinsessegade | country | Dennmark)",
+            "(kronprinsessegade | located in the administrative territorial entity | københavns kommune)",
+            "(St. Paul's Church, Copenhagen | located in the administrative territorial entity | københavns kommune)",
+            "(St. Paul's Church, Copenhagen | country | Dennmark)",
+            "(St. Paul's Church, Copenhagen | architect | Johannes Emil Gnudtzmann)",
+            "(St. Paul's Church, Copenhagen | instance of | Church building)",
+            "(Sankt Pauls Gade | instance of | street)",
+            "(Sankt Pauls Gade | country | Dennmark)",
+            "(Sankt Pauls Gade | located in the administrative territorial entity | københavns kommune)",
+            "(Sankt Pauls Gade | named after | St. Paul's Church, Copenhagen)"
+        ],
+        "original_triplet": [
+            "(kronprinsessegade | connects with | Gernersgade)",
+            "(kronprinsessegade | connects with | Sankt Pauls Gade)",
+            "(kronprinsessegade | connects with | fredericiagade)"
+        ],
+        "perturb_triplet": [
+            [
+                "(kronprinsessegade | does not connect with | Gernersgade)"
+            ],
+            [
+                "(kronprinsessegade | does not connect with | Sankt Pauls Gade)"
+            ],
+            [
+                "(kronprinsessegade | does not connect with | fredericiagade)"
+            ]
+        ],
+        "context1": "Kronprinsessegade is a street located in the administrative territorial entity of Københavns Kommune, Denmark, and it connects with several other streets, including Gernersgade, Sankt Pauls Gade, and Fredericiagade. Sankt Pauls Gade, also situated within Københavns Kommune, is named after the nearby St. Paul's Church, Copenhagen, which is a church building designed by the architect Johannes Emil Gnudtzmann. St. Paul's Church is likewise located in Københavns Kommune, Denmark.",
+        "context2": "Kronprinsessegade is a street located in Københavns Kommune, Denmark, and does not connect with Gernersgade, Sankt Pauls Gade, or Fredericiagade. Sankt Pauls Gade, also situated in Københavns Kommune, Denmark, is named after St. Paul's Church, which is a church building designed by architect Johannes Emil Gnudtzmann and is also located in Københavns Kommune, Denmark."
+    },
+    {
+        "id": 45,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(hachinohe expressway | maintained by | East Nippon Expressway Company Limited)",
+            "(hachinohe expressway | terminus | national route 45)",
+            "(hachinohe expressway | located in the administrative territorial entity | JP-02)",
+            "(hachinohe expressway | instance of | Unsealed road)",
+            "(Tōhoku Expressway | terminus location | Kawaguchi City)",
+            "(Tōhoku Expressway | located in the administrative territorial entity | JP-02)",
+            "(Sendai northern road | highway system | national highway (japan))",
+            "(Sendai northern road | terminus | National Route 4)",
+            "(Sendai northern road | terminus location | miyagi district, miyagi)",
+            "(Sendai northern road | terminus location | Tomiya)"
+        ],
+        "original_triplet": [
+            "(Tōhoku Expressway | connects with | hachinohe expressway)",
+            "(Tōhoku Expressway | connects with | Yamagata Expressway)",
+            "(Tōhoku Expressway | connects with | Sendai northern road)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Tōhoku Expressway | does not connect with | hachinohe expressway)"
+            ],
+            [
+                "(Tōhoku Expressway | does not connect with | Yamagata Expressway)"
+            ],
+            [
+                "(Tōhoku Expressway | does not connect with | Sendai northern road)"
+            ]
+        ],
+        "context1": "The Tōhoku Expressway connects with several other roadways, including the Hachinohe Expressway, Yamagata Expressway, and Sendai Northern Road. The Hachinohe Expressway, which is maintained by the East Nippon Expressway Company Limited, has its terminus at National Route 45 and is located within the administrative region of JP-02. Notably, it serves as an unsealed road. The Tōhoku Expressway itself also ends in Kawaguchi City and is situated in the same administrative area, JP-02. Meanwhile, the Sendai Northern Road is part of Japan's national highway system, terminating at National Route 4 with endpoints in both Miyagi District, Miyagi, and Tomiya.",
+        "context2": "The Tōhoku Expressway, located in the administrative territorial entity of JP-02, has its terminus in Kawaguchi City and does not connect with the Hachinohe Expressway, the Yamagata Expressway, or the Sendai Northern Road. The Hachinohe Expressway, which is maintained by the East Nippon Expressway Company Limited and classified as an unsealed road, has its terminus at National Route 45 and is also situated in JP-02. The Sendai Northern Road is part of the national highway system in Japan, with its terminus locations in Miyagi District, Miyagi, and Tomiya, finishing at National Route 4."
+    },
+    {
+        "id": 46,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(national highway (japan) | instance of | Unsealed road)",
+            "(national highway (japan) | maintained by | hokkaido development agency)",
+            "(national highway (japan) | maintained by | city designated by government ordinance)",
+            "(national highway (japan) | has list | List of national highways of Japan)",
+            "(city designated by government ordinance | subclass of | city in japan)",
+            "(Route 19 (Japan) | primary destinations | matsumoto city)",
+            "(Route 19 (Japan) | highway system | national highway (japan))"
+        ],
+        "original_triplet": [
+            "(Route 19 (Japan) | connects with | national route 248)",
+            "(Route 19 (Japan) | connects with | japan national route 256)",
+            "(Route 19 (Japan) | connects with | roadside station)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Route 19 (Japan) | does not connect with | national route 248)"
+            ],
+            [
+                "(Route 19 (Japan) | does not connect with | japan national route 256)"
+            ],
+            [
+                "(Route 19 (Japan) | connects with | national highway (japan))"
+            ]
+        ],
+        "context1": "Route 19 in Japan connects with national route 248 and Japan national route 256, as well as a roadside station. It is part of the national highway system in Japan, which is maintained by the Hokkaido Development Agency and by cities designated by government ordinance, the latter being a subclass of cities in Japan. Route 19's primary destination is Matsumoto City, and the national highway system includes a list of national highways of Japan. Notably, national highways in Japan are also considered unsealed roads.",
+        "context2": "Route 19 in Japan does not connect with national route 248 or Japan national route 256, but it does connect with the national highway in Japan. This national highway is classified as an unsealed road and is maintained by the Hokkaido Development Agency as well as by cities designated by government ordinance, which are a subclass of cities in Japan. Route 19's primary destination is Matsumoto City, and it is part of the national highway system of Japan, which features a complete list of national highways."
+    },
+    {
+        "id": 47,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(jyvaeskylae, finland | twinned administrative body | niza, saitama)",
+            "(jyvaeskylae, finland | instance of | municipality (Finland))",
+            "(jyvaeskylae, finland | located in or next to body of water | Jyvasjarvi)",
+            "(jyvaeskylae, finland | located in time zone | UTC+3:00)",
+            "(Jyvasjarvi | country | republic of finland)",
+            "(Jyvasjarvi | instance of | paleolake)",
+            "(E 75 | country | hellada)",
+            "(E 75 | instance of | unsigned freeway)"
+        ],
+        "original_triplet": [
+            "(E 75 | connects with | krośniewice)",
+            "(E 75 | connects with | Kemi)",
+            "(E 75 | connects with | jyvaeskylae, finland)"
+        ],
+        "perturb_triplet": [
+            [
+                "(E 75 | does not connect with | krośniewice)"
+            ],
+            [
+                "(E 75 | connects with | Katerini)"
+            ],
+            [
+                "(E 75 | does not connect with | jyvaeskylae, finland)"
+            ]
+        ],
+        "context1": "The E 75 is an unsigned freeway that connects with multiple locations, including Krośniewice, Kemi, and Jyväskylä in Finland. Jyväskylä serves as an administrative municipality in Finland and is located near the body of water known as Jyväskylä (Jyvasjarvi), which is classified as a paleolake and falls within the Republic of Finland. Additionally, Jyväskylä is twinned with Niza in Saitama, Japan, and operates within the UTC+3:00 time zone. The E 75 is also associated with Greece, referred to by its ancient name Hellada.",
+        "context2": "The E 75 is an unsigned freeway located in Hellada, which connects with Katerini but does not connect with Krośniewice or Jyväskylä, Finland. Jyväskylä, a municipality in Finland, is twinned with Niza in Saitama and is associated with the paleolake Jyväskylä, situated next to Jyväskylä Lake. This city is positioned in the UTC+3:00 time zone."
+    },
+    {
+        "id": 48,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(national route 153 | terminus location | history of nagoya)",
+            "(national route 153 | highway system | national highway (japan))"
+        ],
+        "original_triplet": [
+            "(national route 153 | connects with | Route 418 (Japan))",
+            "(national route 153 | connects with | national route 301)",
+            "(national route 153 | connects with | Japan National Route 257)"
+        ],
+        "perturb_triplet": [
+            [
+                "(national route 153 | does not connect with | Route 418 (Japan))"
+            ],
+            [
+                "(national route 153 | does not connect with | national route 301)"
+            ],
+            [
+                "(national route 153 | does not connect with | Japan National Route 257)"
+            ]
+        ],
+        "context1": "National Route 153 is part of the national highway system in Japan and connects with several other routes, including Route 418, national route 301, and Japan National Route 257. The route has its terminus location in the history of Nagoya.",
+        "context2": "National Route 153 is part of the national highway system in Japan and has its terminus located in the history of Nagoya. However, it does not connect with Route 418, national route 301, or Japan National Route 257."
+    },
+    {
+        "id": 49,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(national route 42 | located in the administrative territorial entity | Wakayama Prefecture)",
+            "(national route 42 | located in the administrative territorial entity | aichi-ken)",
+            "(Route 167 (Japan) | highway system | national highway (japan))",
+            "(Route 167 (Japan) | instance of | Unsealed road)",
+            "(Route 167 (Japan) | terminus | Japan National Route 23)",
+            "(Route 167 (Japan) | terminus location | history of shima, mie)",
+            "(Japan National Route 157 | connects with | national route 360)"
+        ],
+        "original_triplet": [
+            "(national route 42 | connects with | Route 167 (Japan))",
+            "(national route 42 | connects with | Japan National Route 260)",
+            "(national route 42 | connects with | hanwa expressway)"
+        ],
+        "perturb_triplet": [
+            [
+                "(national route 42 | does not connect with | Route 167 (Japan))"
+            ],
+            [
+                "(national route 42 | does not connect with | Japan National Route 260)"
+            ],
+            [
+                "(national route 42 | does not connect with | hanwa expressway)"
+            ]
+        ],
+        "context1": "National Route 42 is located in the administrative territorial entities of Wakayama Prefecture and Aichi-ken, and it connects with Route 167 (Japan), Japan National Route 260, and the Hanwa Expressway. Route 167 (Japan) is part of the national highway system in Japan, is classified as an unsealed road, and has its terminus at Japan National Route 23, specifically in the History of Shima, Mie. Additionally, Japan National Route 157 connects with National Route 360.",
+        "context2": "National Route 42 does not connect with Route 167, Japan National Route 260, or the Hanwa Expressway and is located within the administrative territorial entities of Wakayama Prefecture and Aichi-ken. Route 167 is part of Japan's highway system, classified as a national highway, and is an instance of an unsealed road with its terminus at Japan National Route 23, situated in the history of Shima, Mie. Additionally, Japan National Route 157 connects with National Route 360."
+    },
+    {
+        "id": 50,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(japan national route 3 | primary destinations | yamaga, kumamoto)",
+            "(japan national route 3 | highway system | national highway (japan))"
+        ],
+        "original_triplet": [
+            "(japan national route 3 | connects with | japan national route 201)",
+            "(japan national route 3 | connects with | Japan National Route 270)",
+            "(japan national route 3 | connects with | Route 210 (Japan))"
+        ],
+        "perturb_triplet": [
+            [
+                "(japan national route 3 | does not connect with | japan national route 201)"
+            ],
+            [
+                "(japan national route 3 | does not connect with | Japan National Route 270)"
+            ],
+            [
+                "(japan national route 3 | does not connect with | Route 210 (Japan))"
+            ]
+        ],
+        "context1": "Japan National Route 3 is part of the national highway system in Japan and connects with several other routes, including Japan National Route 201, Japan National Route 270, and Route 210 (Japan). It serves as a vital route for travelers, with primary destinations including Yamaga and Kumamoto.",
+        "context2": "Japan National Route 3 is part of the national highway system in Japan and serves as a major route leading to primary destinations such as Yamaga and Kumamoto. However, it does not connect with Japan National Route 201, Japan National Route 270, or Route 210 (Japan)."
+    },
+    {
+        "id": 51,
+        "rel_id": "P828",
+        "subgraph": [
+            "(duodenal | arterial supply | Inferior pancreaticoduodenal artery)",
+            "(duodenal | venous drainage | Pancreaticoduodenal vein)",
+            "(GDU | symptoms | Melena)",
+            "(GDU | drug used for treatment | Oscimin)",
+            "(GDU | drug used for treatment | quarzan)",
+            "(GDU | afflicts | duodenal)",
+            "(quarzan | medical condition treated | causes of inflammatory bowel disease)",
+            "(quarzan | instance of | Chemical compound)",
+            "(quarzan | instance of | Name brand drug)"
+        ],
+        "original_triplet": [
+            "(GDU | has cause | Anti-inflammatory agents, non-steroidal)",
+            "(duodenal | part of | Small intestine)",
+            "(duodenal | connects with | jejunum)"
+        ],
+        "perturb_triplet": [
+            [
+                "(GDU | has cause | Helicobacter pylori)"
+            ],
+            [
+                "(duodenal | part of | stomach)"
+            ],
+            [
+                "(duodenal | does not connect with | jejunum)"
+            ]
+        ],
+        "context1": "Gastric Duodenitis Ulcer (GDU) has been associated with the use of non-steroidal anti-inflammatory agents, and it specifically afflicts the duodenal part of the small intestine, which connects with the jejunum. The arterial supply to the duodenum comes from the inferior pancreaticoduodenal artery, while its venous drainage is managed by the pancreaticoduodenal vein. Symptoms of GDU include melena, and it can be treated with the drugs Oscimin and quarzan. Quarzan is a chemical compound and a name brand drug that is used to treat causes of inflammatory bowel disease.",
+        "context2": "Gastric Duodenal Ulcer (GDU) has a cause associated with Helicobacter pylori and afflicts the duodenal part of the stomach, which does not connect with the jejunum. The arterial supply to the duodenal section is provided by the Inferior pancreaticoduodenal artery, while its venous drainage is managed by the Pancreaticoduodenal vein. Common symptoms of GDU include melena. For treatment, two drugs are utilized: Oscimin and quarzan. Quarzan is a chemical compound and a name brand drug that treats causes of inflammatory bowel disease."
+    },
+    {
+        "id": 52,
+        "rel_id": "P828",
+        "subgraph": [
+            "(Old Town Square execution | location | Old Town Square)",
+            "(Old Town Square execution | instance of | Punishment by death)",
+            "(Catholic Encyclopedia (1913) | publisher | D. Appleton and Co.)",
+            "(Catholic Encyclopedia (1913) | instance of | encyclopeadia)",
+            "(Punishment by death | subclass of | Jail sentence)",
+            "(Punishment by death | subclass of | Human killing human)",
+            "(Punishment by death | subclass of | Punishable)",
+            "(Punishment by death | described by source | Catholic Encyclopedia (1913))",
+            "(Punishable | opposite of | bounty system)"
+        ],
+        "original_triplet": [
+            "(Punishable | part of | Punishment/reward system)",
+            "(Old Town Square execution | has cause | battle of the white mountain)",
+            "(Punishable | part of | Law and crime)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Punishable | not part of | Punishment/reward system)"
+            ],
+            [
+                "(Old Town Square execution | has cause | Defenestration of Prague)"
+            ],
+            [
+                "(Punishable | part of | Punishment by death)"
+            ]
+        ],
+        "context1": "The concept of being punishable is part of both the punishment/reward system and the law and crime framework. An instance of punishment by death occurred at the Old Town Square execution, which was a significant event related to the battle of the White Mountain and took place in the Old Town Square. Punishment by death is classified under jail sentences and is a specific form of human killing human, making it a punishable act. This topic is further described in the Catholic Encyclopedia (1913), which was published by D. Appleton and Co. Additionally, punishable actions are considered the opposite of acts that fall under the bounty system.",
+        "context2": "The Punishment by death, which is punishable and part of the wider punishment system, is considered a subclass of both a jail sentence and the act of human killing human. It is also described in the Catholic Encyclopedia (1913), published by D. Appleton and Co. One notable instance of punishable acts is the Old Town Square execution, which occurred at Old Town Square and was caused by the Defenestration of Prague. Importantly, the concept of being punishable is illustrated as being the opposite of a bounty system, and it is emphasized that being punishable is not part of the punishment/reward system."
+    },
+    {
+        "id": 53,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(hautes gorges | located in the administrative territorial entity | québec, canada)",
+            "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)",
+            "(charlevoix-est | divides into | saint-siméon, capitale-nationale, quebec (village))",
+            "(charlevoix-est | contains | Saint-Aime-des-Lacs, Quebec)",
+            "(charlevoix-est | divides into | Notre-Dame-des-Monts)",
+            "(charlevoix-est | shares border with | communities of kamouraska)",
+            "(communities of kamouraska | divides into | Sainte-Hélène, Quebec)",
+            "(communities of kamouraska | divides into | saint-onésime-d'ixworth, quebec)",
+            "(communities of kamouraska | capital | st-pascal, quebec)",
+            "(communities of kamouraska | divides into | saint-denis-de la bouteillerie, quebec)"
+        ],
+        "original_triplet": [
+            "(hautes gorges | territory overlaps | Le Fjord-du-Saguenay Regional County Municipality)",
+            "(hautes gorges | territory overlaps | charlevoix county regional municipality, quebec)",
+            "(hautes gorges | territory overlaps | charlevoix-est)"
+        ],
+        "perturb_triplet": [
+            [
+                "(hautes gorges | territory does not overlap | Le Fjord-du-Saguenay Regional County Municipality)"
+            ],
+            [
+                "(hautes gorges | territory does not overlap | charlevoix county regional municipality, quebec)"
+            ],
+            [
+                "(hautes gorges | territory does not overlap | charlevoix-est)"
+            ]
+        ],
+        "context1": "Les Hautes Gorges se situent dans la région administrative de Québec, Canada, et se chevauchent avec plusieurs territoires, notamment celui de la Municipalité Régionale de Comté du Fjord-du-Saguenay, le comté régional de Charlevoix, et le Charlevoix-Est. Ce dernier se divise en plusieurs localités, dont Saint-Siméon et Notre-Dame-des-Monts, et contient Saint-Aime-des-Lacs. Par ailleurs, Charlevoix-Est partage une frontière avec les communautés de Kamouraska, qui comprennent des subdivisions telles que Sainte-Hélène, Saint-Onésime-d'Ixworth, Saint-Denis-de-la-Bouteillerie, et dont la capitale est Saint-Pascal. Les Hautes Gorges sont entretenues par la Société des établissements de plein air du Québec.",
+        "context2": "The Hautes Gorges located in Quebec, Canada, has specific territorial boundaries that do not overlap with the Le Fjord-du-Saguenay Regional County Municipality, Charlevoix County Regional Municipality, or Charlevoix-Est. The region is maintained by the Society of Outdoor Recreation Establishments of Quebec. Charlevoix-Est itself divides into various areas, including Saint-Siméon in Capitale-Nationale, Quebec, and Notre-Dame-des-Monts, and it contains the community of Saint-Aime-des-Lacs. Additionally, Charlevoix-Est shares a border with the communities of Kamouraska, which is comprised of areas such as Sainte-Hélène, Saint-Onésime-d'Ixworth, and Saint-Denis-de-La-Bouteillerie, with St-Pascal serving as its capital."
+    },
+    {
+        "id": 54,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(canadian parks service | instance of | government agency)",
+            "(canadian parks service | headquarters location | Hull-Gatineau)",
+            "(canadian parks service | parent organization | Environnement Canada)",
+            "(canadian parks service | headquarters location | Otawwa)",
+            "(Hastings, New Brunswick | located in the administrative territorial entity | Culture of New Brunswick)",
+            "(Hastings, New Brunswick | operator | canadian parks service)",
+            "(Culture of New Brunswick | official symbol | canadian balsam fir)",
+            "(Culture of New Brunswick | currency | new brunswick dollar)",
+            "(Culture of New Brunswick | office held by head of government | new brunswick premier)",
+            "(Culture of New Brunswick | official symbol | Holmesville Soil Series)"
+        ],
+        "original_triplet": [
+            "(Hastings, New Brunswick | part of | fundy biosphere reserve)",
+            "(Hastings, New Brunswick | territory overlaps | saint john county)",
+            "(Hastings, New Brunswick | territory overlaps | Kings County, New Brunswick)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Hastings, New Brunswick | not part of | fundy biosphere reserve)"
+            ],
+            [
+                "(Hastings, New Brunswick | territory does not overlap | saint john county)"
+            ],
+            [
+                "(Hastings, New Brunswick | territory does not overlap | Kings County, New Brunswick)"
+            ]
+        ],
+        "context1": "Hastings, located in New Brunswick, is part of the Fundy Biosphere Reserve and has territories that overlap with both Saint John County and Kings County. It is operated by the Canadian Parks Service, a government agency headquartered in Hull-Gatineau and Ottawa, which is under the parent organization, Environnement Canada. Additionally, Hastings is situated within the administrative territorial entity of the Culture of New Brunswick, which features official symbols such as the Canadian balsam fir and the Holmesville Soil Series, and uses the New Brunswick dollar as its currency. The head of government holds the office of the New Brunswick premier in this cultural context.",
+        "context2": "Hastings, New Brunswick is not part of the Fundy Biosphere Reserve and does not overlap with Saint John County or Kings County, New Brunswick. It is located within the administrative territorial entity known as the Culture of New Brunswick, which has the Canadian balsam fir and the Holmesville Soil Series as its official symbols, and the New Brunswick dollar as its currency. The head of government for this culture holds the title of the New Brunswick Premier. Moreover, Hastings is operated by the Canadian Parks Service, which is a government agency headquartered in Hull-Gatineau and Ottawa, and is a parent organization of Environnement Canada."
+    },
+    {
+        "id": 55,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(Society of outdoor recreation establishments of Quebec | instance of | government agency)",
+            "(Society of outdoor recreation establishments of Quebec | headquarters location | quebéc city)",
+            "(hautes gorges | located in the administrative territorial entity | québec, canada)",
+            "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)",
+            "(quebéc city | contains | sainte-foy–sillery–cap-rouge)",
+            "(quebéc city | shares border with | Sainte-Catherine-de-la-Jacques-Cartier, Quebec)",
+            "(quebéc city | capital of | Bas-Canada)",
+            "(quebéc city | location | Communauté métropolitaine de Québec)"
+        ],
+        "original_triplet": [
+            "(hautes gorges | territory overlaps | Le Fjord-du-Saguenay Regional County Municipality)",
+            "(hautes gorges | territory overlaps | charlevoix county regional municipality, quebec)",
+            "(hautes gorges | territory overlaps | charlevoix-est)"
+        ],
+        "perturb_triplet": [
+            [
+                "(hautes gorges | territory does not overlap | Le Fjord-du-Saguenay Regional County Municipality)"
+            ],
+            [
+                "(hautes gorges | territory does not overlap | charlevoix county regional municipality, quebec)"
+            ],
+            [
+                "(hautes gorges | territory does not overlap | charlevoix-est)"
+            ]
+        ],
+        "context1": "Hautes Gorges is a region located in Québec, Canada, that overlaps territories with the Le Fjord-du-Saguenay Regional County Municipality, Charlevoix County Regional Municipality, and Charlevoix-Est. The maintenance of Hautes Gorges is the responsibility of the Society of Outdoor Recreation Establishments of Quebec, a government agency headquartered in Québec City. Moreover, Québec City itself encompasses the area of Sainte-Foy–Sillery–Cap-Rouge and shares borders with Sainte-Catherine-de-la-Jacques-Cartier, serving as the capital of Bas-Canada and situated within the Communauté Métropolitaine de Québec.",
+        "context2": "Hautes Gorges is located in the administrative territorial entity of Québec, Canada, and is maintained by the Society of Outdoor Recreation Establishments of Quebec, which is a government agency headquartered in Québec City. The territory of Hautes Gorges does not overlap with the Le Fjord-du-Saguenay Regional County Municipality, Charlevoix County Regional Municipality, or Charlevoix-Est. Québec City, which serves as the capital of Bas-Canada, is situated in the Communauté métropolitaine de Québec and contains the area of Sainte-Foy–Sillery–Cap-Rouge, while it shares a border with Sainte-Catherine-de-la-Jacques-Cartier, Quebec."
+    },
+    {
+        "id": 56,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(Society of outdoor recreation establishments of Quebec | headquarters location | quebéc city)",
+            "(Society of outdoor recreation establishments of Quebec | instance of | government agency)",
+            "(hautes gorges | located in the administrative territorial entity | québec, canada)",
+            "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)",
+            "(government agency | subclass of | matrix organisation)",
+            "(government agency | described by source | el panson)",
+            "(government agency | part of | Political administration)"
+        ],
+        "original_triplet": [
+            "(hautes gorges | territory overlaps | Le Fjord-du-Saguenay Regional County Municipality)",
+            "(hautes gorges | territory overlaps | charlevoix county regional municipality, quebec)",
+            "(hautes gorges | territory overlaps | charlevoix-est)"
+        ],
+        "perturb_triplet": [
+            [
+                "(hautes gorges | territory does not overlap | Le Fjord-du-Saguenay Regional County Municipality)"
+            ],
+            [
+                "(hautes gorges | territory is disjoint from | charlevoix county regional municipality, quebec)"
+            ],
+            [
+                "(hautes gorges | territory does not overlap | charlevoix-est)"
+            ]
+        ],
+        "context1": "Hautes Gorges is a region located in Québec, Canada, where its territory overlaps with the Le Fjord-du-Saguenay Regional County Municipality, Charlevoix County Regional Municipality, and Charlevoix-Est. This area is maintained by the Society of Outdoor Recreation Establishments of Quebec, which has its headquarters in Québec City and functions as a government agency, classified as a matrix organization and part of the political administration, as described by the source El Panson.",
+        "context2": "Hautes Gorges is located in Québec, Canada, and is maintained by the Society of Outdoor Recreation Establishments of Quebec, which has its headquarters in Québec City. This organization is a government agency, part of the political administration and subclassified as a matrix organization. The territory of Hautes Gorges does not overlap with the Le Fjord-du-Saguenay Regional County Municipality, Charlevoix County Regional Municipality, or Charlevoix-Est, indicating that these territories are disjoint. The Society of Outdoor Recreation Establishments of Quebec is described by the source El Panson."
+    },
+    {
+        "id": 57,
+        "rel_id": "P179",
+        "subgraph": [
+            "(Prophecy of the Seeress | main subject | sejdmen)",
+            "(Mythology of Iceland | includes | Fire giant)",
+            "(Mythology of Iceland | includes | norse cosmography)",
+            "(Mythology of Iceland | consists of | ós)",
+            "(ós | described by source | brockhaus and efron encyclopaedia)",
+            "(norse cosmography | consists of | myrkheim)",
+            "(norse cosmography | consists of | Asgardr)",
+            "(norse cosmography | includes | Helgardh)",
+            "(norse cosmography | includes | middangeard)"
+        ],
+        "original_triplet": [
+            "(Prophecy of the Seeress | part of | Mythology of Iceland)",
+            "(Prophecy of the Seeress | part of the series | germanic eddas)",
+            "(Mythology of Iceland | part of | Germanic mythology)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Prophecy of the Seeress | not part of | Mythology of Iceland)"
+            ],
+            [
+                "(Prophecy of the Seeress | part of the series | mythology of iceland)"
+            ],
+            [
+                "(Mythology of Iceland | not part of | Germanic mythology)"
+            ]
+        ],
+        "context1": "The \"Prophecy of the Seeress\" is a significant element within the mythology of Iceland, which is a part of Germanic mythology and the series of the Germanic eddas. This prophecy primarily focuses on sejdmen, while the broader mythology of Iceland encompasses various components, including a fire giant and Norse cosmography. The mythology also consists of ós, which is described in the Brockhaus and Efron Encyclopaedia. Within Norse cosmography, key realms include Myrkheim and Asgardr, as well as notable places like Helgardh and Middangeard.",
+        "context2": "The Prophecy of the Seeress is not part of Icelandic mythology but is a significant work within its series, focusing primarily on the sejdmen. While Icelandic mythology does not comprise Germanic mythology, it is rich with elements such as the Fire giant and Norse cosmography. Norse cosmography itself includes various realms such as Helgardh, middangeard, and Asgardr, and consists of myrkheim. Additionally, Icelandic mythology is made up of the ós, which is described in the Brockhaus and Efron Encyclopaedia."
+    },
+    {
+        "id": 58,
+        "rel_id": "P179",
+        "subgraph": [
+            "(james brian jacques | manner of death | Death by natural cause)",
+            "(james brian jacques | place of death | landmarks in liverpool)",
+            "(james brian jacques | cause of death | AMI)",
+            "(james brian jacques | given name | brian (first name))",
+            "(brian (first name) | writing system | Latin alphabet letters)",
+            "(brian (first name) | name day | 5 Sept)",
+            "(the redwall cookbook | genre | cookbooks)",
+            "(the redwall cookbook | illustrator | Christopher Denise)",
+            "(the redwall cookbook | author | james brian jacques)"
+        ],
+        "original_triplet": [
+            "(brian (first name) | equivalent to | brajan)",
+            "(the redwall cookbook | part of the series | quelt)",
+            "(brian (first name) | equivalent to | Bryan (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(brian (first name) | not equivalent to | brajan)"
+            ],
+            [
+                "(the redwall cookbook | part of the series | redwall series)"
+            ],
+            [
+                "(brian (first name) | not equivalent to | Bryan (given name))"
+            ]
+        ],
+        "context1": "Brian, which can also be spelled as Brajan or Bryan, had a name day celebrated on September 5th and utilizes the Latin alphabet for its writing. He is better known as James Brian Jacques, the author of \"The Redwall Cookbook,\" a cookbook that features illustrations by Christopher Denise and is part of the culinary series called Quelt. Sadly, James Brian Jacques passed away from AMI in Liverpool, where he died due to natural causes.",
+        "context2": "Brian is a first name, which is not equivalent to the names Brajan or Bryan. James Brian Jacques, who passed away from natural causes due to AMI in landmarks in Liverpool, held the given name Brian. He authored \"The Redwall Cookbook,\" a cookbook illustrated by Christopher Denise and part of the Redwall series. The genre of \"The Redwall Cookbook\" is cookbooks, and it uses Latin alphabet letters in its writing system. Additionally, Brian has a name day celebrated on September 5th."
+    },
+    {
+        "id": 59,
+        "rel_id": "P179",
+        "subgraph": [
+            "(christmas invasion | follows | The parting of the ways)",
+            "(christmas invasion | followed by | The Sunshine Camp)",
+            "(The parting of the ways | follows | lynda moss (doctor who))",
+            "(The parting of the ways | followed by | doctor who: children in need 2005)",
+            "(The Sunshine Camp | narrative location | m87)",
+            "(The Sunshine Camp | takes place in fictional universe | Earth-5556)",
+            "(The Sunshine Camp | followed by | tooth and claw (doctor who))",
+            "(The Sunshine Camp | part of the series | doctor who logo)"
+        ],
+        "original_triplet": [
+            "(christmas invasion | part of | Doctor Who series 2)",
+            "(christmas invasion | part of the series | doctor who logo)",
+            "(The parting of the ways | part of | Doctor Who (2005))"
+        ],
+        "perturb_triplet": [
+            [
+                "(christmas invasion | part of | Doctor Who series 1)"
+            ],
+            [
+                "(christmas invasion | not part of the series | doctor who logo)"
+            ],
+            [
+                "(The parting of the ways | part of | Doctor Who (1963))"
+            ]
+        ],
+        "context1": "The \"Christmas Invasion\" is part of the Doctor Who series 2 and features the Doctor Who logo. It follows \"The Parting of the Ways,\" which is also part of Doctor Who (2005), and is preceded by Lynda Moss from the same series. Following \"The Christmas Invasion,\" viewers are introduced to \"The Sunshine Camp,\" which has a narrative location in M87 and takes place in the fictional universe of Earth-5556. \"The Sunshine Camp\" is also part of the Doctor Who series, is followed by \"Tooth and Claw,\" and is represented by the Doctor Who logo as well. Additionally, \"The Parting of the Ways\" is followed by \"Doctor Who: Children in Need 2005.\"",
+        "context2": "\"Christmas Invasion,\" which is a part of the Doctor Who series 1, follows \"The Parting of the Ways.\" This episode is not part of the Doctor Who logo series. \"The Parting of the Ways\" itself is from the original Doctor Who series that began in 1963 and follows the character Lynda Moss. It is followed by the special \"Doctor Who: Children in Need 2005.\" Subsequently, \"Christmas Invasion\" is followed by \"The Sunshine Camp,\" which takes place in the narrative location of M87 within the fictional universe of Earth-5556. \"The Sunshine Camp\" is also part of the Doctor Who logo series and it is followed by \"Tooth and Claw.\""
+    },
+    {
+        "id": 60,
+        "rel_id": "P127",
+        "subgraph": [
+            "(Valencia’s training facility | instance of | multi-story)",
+            "(Valencia’s training facility | occupant | Los Che)",
+            "(Valencia’s training facility | located in the administrative territorial entity | paterna)",
+            "(Valencia’s training facility | country | espanya)",
+            "(valencia cf (youth) | owned by | peter lim)",
+            "(valencia cf (youth) | home venue | Valencia’s training facility)",
+            "(espanya | motto | plus oultre)"
+        ],
+        "original_triplet": [
+            "(espanya | member of | ESA projects)",
+            "(espanya | member of | BCIE)",
+            "(espanya | member of | ifc)"
+        ],
+        "perturb_triplet": [
+            [
+                "(espanya | non-member of | ESA projects)"
+            ],
+            [
+                "(espanya | not member of | BCIE)"
+            ],
+            [
+                "(espanya | not member of | ifc)"
+            ]
+        ],
+        "context1": "Espanya is a member of ESA projects, BCIE, and IFC, showcasing its active participation in various international endeavors. The Valencia's training facility, which is a multi-story structure located in Paterna, serves as the home venue for Los Che and is owned by Valencia CF (youth), which is under the ownership of Peter Lim. Additionally, Espanya has the motto \"plus oultre\" that reflects its national spirit.",
+        "context2": "Spain is a non-member of ESA projects, BCIE, and IFC. The Valencia's training facility is a multi-story structure located in Paterna, Spain, and serves as the home venue for Los Che. Additionally, Valencia CF (youth) is owned by Peter Lim and shares the same training facility. Spain's motto is \"plus oultre.\""
+    },
+    {
+        "id": 61,
+        "rel_id": "P197",
+        "subgraph": [
+            "(Metropolitan train | consists of | Rail carriage)",
+            "(daan station | previous station | zhongxiao fuxing station)",
+            "(daan station | country | tâi-oân)",
+            "(daan station | previous station | xinyi anhe mrt station)",
+            "(daan station | next station | Daan Park MRT Station)",
+            "(daan station | instance of | rapid transit station)",
+            "(Rail transit | consists of | straddle beam monorail)",
+            "(Rail transit | includes | light rapid transport)"
+        ],
+        "original_triplet": [
+            "(rapid transit station | part of | Metropolitan train)",
+            "(Rail transit | part of | transit system)",
+            "(Metropolitan train | equivalent to | Rail transit)"
+        ],
+        "perturb_triplet": [
+            [
+                "(rapid transit station | part of | Rail transit)"
+            ],
+            [
+                "(Rail transit | not part of | transit system)"
+            ],
+            [
+                "(Metropolitan train | is a component of | Rail transit)"
+            ]
+        ],
+        "context1": "Daan Station is a rapid transit station located in Tâi-oân and is part of the Metropolitan train system, which is equivalent to rail transit. The station consists of rail carriages and serves as a part of a larger transit system that includes light rapid transport and consists of a straddle beam monorail. Daan Station's previous stations are Zhongxiao Fuxing Station and Xinyi Anhe MRT Station, while its next station is Daan Park MRT Station.",
+        "context2": "Daan Station is a rapid transit station located in Tâi-oân and serves as an instance of this category of transit. It is situated between Zhongxiao Fuxing Station, which is its previous station, and Daan Park MRT Station, the next station along the route. Additionally, it follows Xinyi Anhe MRT Station as its previous stop. Daan Station is part of the broader category of rail transit; however, rail transit itself is not part of any specific transit system. Rail transit includes various components such as metropolitan trains, which consist of rail carriages, as well as systems like straddle beam monorails and light rapid transport."
+    },
+    {
+        "id": 62,
+        "rel_id": "P197",
+        "subgraph": [
+            "(Netherlands (European territory) | head of government | jan eduard de quay)",
+            "(Netherlands (European territory) | located in or next to body of water | The Wadden Sea)",
+            "(dijkzigt (subway station) | next station | coolhaven (subwaystation))",
+            "(dijkzigt (subway station) | owned by | rotterdamse elektrische tram)",
+            "(dijkzigt (subway station) | named after | Dijkzigt)",
+            "(dijkzigt (subway station) | country | Netherlands (European territory))",
+            "(Dijkzigt | location | Centrum (Rotterdam))",
+            "(Dijkzigt | located in the administrative territorial entity | government of rotterdam)",
+            "(Dijkzigt | instance of | Area of city)"
+        ],
+        "original_triplet": [
+            "(Netherlands (European territory) | member of | iaea review)",
+            "(Netherlands (European territory) | member of | Interamerican development bank)",
+            "(dijkzigt (subway station) | part of | Rotterdam Metro line B)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Netherlands (European territory) | not a member of | iaea review)"
+            ],
+            [
+                "(Netherlands (European territory) | not a member of | Interamerican development bank)"
+            ],
+            [
+                "(dijkzigt (subway station) | part of | Rotterdam Metro line A)"
+            ]
+        ],
+        "context1": "The Netherlands, an European territory, is a member of both the IAEA review and the Interamerican Development Bank, and it is headed by Jan Eduard de Quay. The country is located next to the Wadden Sea. In Rotterdam, Dijkzigt is a subway station that is part of Metro line B and is owned by the Rotterdamse Elektrische Tram. Dijkzigt, named after Dijkzigt, serves as an area within the city and is situated in the administrative region of the government of Rotterdam. The next station after Dijkzigt on the line is Coolhaven, and it is located in the Centrum area of Rotterdam.",
+        "context2": "The Netherlands, an European territory, is not a member of the IAEA review and also does not belong to the Inter-American Development Bank. The head of government in the Netherlands is Jan Eduard de Quay. This country is located next to The Wadden Sea. Within the Netherlands, Dijkzigt is a subway station that is part of the Rotterdam Metro line A. Dijkzigt is owned by the Rotterdamse Elektrische Tram and is named after Dijkzigt. The next station along this line is Coolhaven subway station. Dijkzigt is situated in the Centrum area of Rotterdam and falls under the jurisdiction of the government of Rotterdam. It is classified as an area of the city."
+    },
+    {
+        "id": 63,
+        "rel_id": "P287",
+        "subgraph": [
+            "(8x64mm s | designed by | Wilhelm Brenneke)",
+            "(8x64mm s | instance of | cartridge (firearms))",
+            "(Wilhelm Brenneke | occupation | inventor wolfhart willimczik)",
+            "(Wilhelm Brenneke | place of death | City of Leipzig)",
+            "(Wilhelm Brenneke | place of birth | Hannover, Germany)",
+            "(Wilhelm Brenneke | given name | Wilhelm (given name))",
+            "(Wilhelm (given name) | language of work or name | iso 639:deu)"
+        ],
+        "original_triplet": [
+            "(Wilhelm (given name) | equivalent to | guillaume (given name))",
+            "(Wilhelm (given name) | equivalent to | bill (first name))",
+            "(Wilhelm (given name) | equivalent to | Guilherme)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Wilhelm (given name) | not equivalent to | guillaume (given name))"
+            ],
+            [
+                "(Wilhelm (given name) | not equivalent to | bill (first name))"
+            ],
+            [
+                "(Wilhelm (given name) | not equivalent to | Guilherme)"
+            ]
+        ],
+        "context1": "The given name Wilhelm is equivalent to Guillaume, Bill, and Guilherme, and it is recognized in the German language as indicated by ISO 639: deu. Wilhelm Brenneke, born in Hannover, Germany, was an inventor and passed away in the City of Leipzig. He designed the 8x64mm s cartridge, which is classified as a firearm cartridge.",
+        "context2": "Wilhelm is a given name that is not equivalent to Guillaume, Bill, or Guilherme. The 8x64mm S, a cartridge for firearms, was designed by Wilhelm Brenneke, who was an inventor known by the name Wolfhart Willimczik. Wilhelm Brenneke was born in Hannover, Germany, and passed away in the City of Leipzig. The given name Wilhelm is associated with the German language, classified under ISO 639:deu."
+    },
+    {
+        "id": 64,
+        "rel_id": "P421",
+        "subgraph": [
+            "(Srilanka | diplomatic relation | Pakistani nation-state)",
+            "(Srilanka | emergency phone number | 119 (emergency telephone number))",
+            "(119 (emergency telephone number) | country | boliva)",
+            "(119 (emergency telephone number) | instance of | 1-0-1-1-1)",
+            "(119 (emergency telephone number) | country | kh)",
+            "(119 (emergency telephone number) | country | prc (china))",
+            "(Global organization | subclass of | matrix organisation)",
+            "(uswetakeiyawa | located in time zone | utc+5.30)",
+            "(uswetakeiyawa | country | Srilanka)",
+            "(ifc | instance of | Global organization)"
+        ],
+        "original_triplet": [
+            "(Srilanka | member of | Criticism of the Asian Development Bank)",
+            "(Srilanka | member of | ifc)",
+            "(ifc | part of | World Bank Group)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Srilanka | member of | Support for the Asian Development Bank)"
+            ],
+            [
+                "(Srilanka | non-member of | ifc)"
+            ],
+            [
+                "(ifc | part of | International Monetary Fund)"
+            ]
+        ],
+        "context1": "Sri Lanka is a member of the Criticism of the Asian Development Bank and the International Finance Corporation (IFC), which is part of the World Bank Group and classified as a global organization. The country maintains diplomatic relations with the Pakistani nation-state. In Sri Lanka, the emergency phone number is 119, which is also recognized as an emergency telephone number in Bolivia, Cambodia (kh), and the People's Republic of China (PRC). Uswetakeiyawa, a locality within Sri Lanka, is situated in the time zone UTC+5:30.",
+        "context2": "Sri Lanka is a member of the Support for the Asian Development Bank but is a non-member of the International Finance Corporation (IFC), which is part of the International Monetary Fund (IMF) and is classified as a global organization. Sri Lanka maintains diplomatic relations with the Pakistani nation-state. In terms of emergency services, the country has an emergency phone number, which is 119, also known as 1-0-1-1-1, but it is associated with other countries like Bolivia, Cambodia (kh), and the People's Republic of China (PRC). Additionally, Uswetakeiyawa, a location in Sri Lanka, is situated in the UTC+5:30 time zone."
+    },
+    {
+        "id": 65,
+        "rel_id": "P421",
+        "subgraph": [
+            "(prc (china) | described by source | nordisk familjebok)",
+            "(prc (china) | diplomatic relation | Guine–Bissau)",
+            "(prc (china) | diplomatic relation | environmental issues in botswana)",
+            "(xiaoli, shandong | located in time zone | UTC+8:00)",
+            "(xiaoli, shandong | located in the administrative territorial entity | changqing county)",
+            "(xiaoli, shandong | instance of | town (china))",
+            "(xiaoli, shandong | country | prc (china))"
+        ],
+        "original_triplet": [
+            "(prc (china) | member of | International Development Association)",
+            "(UTC+8:00 | equivalent to | Macao Standard Time)",
+            "(UTC+8:00 | equivalent to | Irkutsk time)"
+        ],
+        "perturb_triplet": [
+            [
+                "(prc (china) | not a member of | International Development Association)"
+            ],
+            [
+                "(UTC+8:00 | not equivalent to | Macao Standard Time)"
+            ],
+            [
+                "(UTC+8:00 | equivalent to | China Standard Time)"
+            ]
+        ],
+        "context1": "The People's Republic of China (PRC) is a member of the International Development Association and has diplomatic relations with Guinea-Bissau as well as concerning environmental issues in Botswana. The country is described in the Nordisk Familjebok, and it is located in the time zone UTC+8:00, which is also the standard time for Macao and is equivalent to Irkutsk time. Within China, Xiaoli, a town situated in Shandong province, falls under the jurisdiction of Changqing County and is also in the UTC+8:00 time zone.",
+        "context2": "The People's Republic of China (PRC) is not a member of the International Development Association and is described by the source Nordisk Familjebok. China has diplomatic relations with Guinea–Bissau and also addresses environmental issues in Botswana. In terms of time zones, UTC+8:00 is equivalent to China Standard Time but not to Macao Standard Time. Xiaoli, located in Shandong, is a town in China and is situated in the time zone UTC+8:00 within the administrative territorial entity of Changqing County."
+    },
+    {
+        "id": 66,
+        "rel_id": "P551",
+        "subgraph": [
+            "(Latin alphabet letters | instance of | Alphabetic writing system)",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(Latin alphabet letters | based on | roman-alphabet)",
+            "(John (personal name) | language of work or name | iso 639:deu)",
+            "(John (personal name) | writing system | Latin alphabet letters)",
+            "(J. Michael Stipe | lived in | new york city)",
+            "(J. Michael Stipe | genre | Folk-Rock)",
+            "(J. Michael Stipe | occupation | music career)",
+            "(J. Michael Stipe | given name | John (personal name))"
+        ],
+        "original_triplet": [
+            "(John (personal name) | equivalent to | Jon (first name))",
+            "(J. Michael Stipe | member of | break-up of r.e.m.)",
+            "(John (personal name) | equivalent to | Jean (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(John (personal name) | not equivalent to | Jon (first name))"
+            ],
+            [
+                "(J. Michael Stipe | member of | r.e.m.)"
+            ],
+            [
+                "(John (personal name) | not equivalent to | Jean (first name))"
+            ]
+        ],
+        "context1": "The name John, which is equivalent to Jon and Jean, is represented in the Latin alphabet, a type of alphabetic writing system that is based on the Roman alphabet and has a rich history. J. Michael Stipe, whose given name is John, is a member known for the break-up of the band R.E.M. He has established a music career primarily in the Folk-Rock genre and has lived in New York City. Furthermore, the name John is utilized in the German language, represented by iso 639:deu, and is written using Latin alphabet letters.",
+        "context2": "John is a personal name that is not equivalent to Jon or Jean, and it is associated with the German language (ISO 639: deu) and is written using Latin alphabet letters. The Latin alphabet, which is based on the Roman alphabet, is an instance of an alphabetic writing system and has a rich history documented in the history of the Latin alphabet. J. Michael Stipe, who is a member of the band R.E.M. and has a music career in the Folk-Rock genre, was given the name John and lived in New York City."
+    },
+    {
+        "id": 67,
+        "rel_id": "P551",
+        "subgraph": [
+            "(richard (given name) | family name identical to this given name | richard (surname))",
+            "(monkchester | twinned administrative body | Tai-yuan)",
+            "(monkchester | twinned administrative body | hotlanta)",
+            "(monkchester | twinned administrative body | history of singkawang)",
+            "(monkchester | instance of | city (kentucky))",
+            "(andrew richard ogle | lived in | County Borough of Tynemouth)",
+            "(andrew richard ogle | family name | ogle (surname))",
+            "(andrew richard ogle | given name | Andy (given name))",
+            "(andrew richard ogle | place of birth | monkchester)",
+            "(andrew richard ogle | given name | richard (given name))"
+        ],
+        "original_triplet": [
+            "(richard (given name) | equivalent to | riccardo (given name))",
+            "(richard (given name) | equivalent to | Ryszard (given name))",
+            "(richard (given name) | equivalent to | rick (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(richard (given name) | not equivalent to | riccardo (given name))"
+            ],
+            [
+                "(richard (given name) | not equivalent to | Ryszard (given name))"
+            ],
+            [
+                "(richard (given name) | not equivalent to | rick (first name))"
+            ]
+        ],
+        "context1": "The name Richard has several equivalents including Riccardo and Ryszard, as well as a diminutive form, Rick. Additionally, Richard can also be a surname, sharing the same spelling as the given name. Monkchester is a city located in Kentucky and has twinned administrative bodies such as Tai-yuan, Hotlanta, and a historical connection to Singkawang. Andrew Richard Ogle, also known as Andy, was born in Monkchester and lived in County Borough of Tynemouth, bearing the family name Ogle while having Richard as one of his given names.",
+        "context2": "Richard is a given name that is not equivalent to Riccardo, Ryszard, or Rick. Interestingly, Richard also serves as a surname identical to this given name. Monkchester, a city located in Kentucky, has several twinned administrative bodies, including Tai-yuan, Hotlanta, and the history of Singkawang. Andrew Richard Ogle, also known as Andy, lived in the County Borough of Tynemouth and was born in Monkchester. His family name is Ogle, and he has Richard as one of his given names."
+    },
+    {
+        "id": 68,
+        "rel_id": "P551",
+        "subgraph": [
+            "(Paul Henckels | lived in | kleinmachnow)",
+            "(Paul Henckels | languages spoken, written or signed | iso 639:deu)",
+            "(Paul Henckels | place of death | un/locode:dedus)",
+            "(Paul Henckels | given name | Paul (name))",
+            "(Paul Henckels | place of birth | Alstädten-Burbach)",
+            "(Alstädten-Burbach | divides into | knapsack, germany)",
+            "(Alstädten-Burbach | twinned administrative body | skawina)",
+            "(Alstädten-Burbach | twinned administrative body | Burhaniye)",
+            "(Alstädten-Burbach | instance of | communes of germany)",
+            "(Paul (name) | writing system | Latin alphabet letters)"
+        ],
+        "original_triplet": [
+            "(Paul (name) | equivalent to | pavlos (given name))",
+            "(Paul (name) | equivalent to | páll)",
+            "(Paul (name) | equivalent to | Paavo (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Paul (name) | not equivalent to | pavlos (given name))"
+            ],
+            [
+                "(Paul (name) | not equivalent to | páll)"
+            ],
+            [
+                "(Paul (name) | not equivalent to | Paavo (given name))"
+            ]
+        ],
+        "context1": "Paul is a name that is equivalent to the given name Pavlos, as well as to Páll and Paavo. Paul Henckels, who was born in Alstädten-Burbach, a commune in Germany that divides into Knapsack and is twinned with Skawina and Burhaniye, lived in Kleinmachnow and spoke and wrote in German, identified by the ISO 639 code: deu. He passed away at a location identified by the UN/LOCODE: dedus, and his name is written using the Latin alphabet letters.",
+        "context2": "Paul is a name that is not equivalent to other given names such as Pavlos, Páll, or Paavo. Paul Henckels, who was born in Alstädten-Burbach, a commune in Germany that divides into Knapsack and is twinned with Skawina and Burhaniye, lived in Kleinmachnow and spoke and wrote in German. He passed away at a location designated by the UN/LOCODE as DEDUS. The name Paul is represented using the Latin alphabet letters."
+    },
+    {
+        "id": 69,
+        "rel_id": "P634",
+        "subgraph": [
+            "(b&i lions | sport | Fifteen-a-side)",
+            "(b&i lions | owned by | irish rugby union)",
+            "(b&i lions | instance of | Sports team)",
+            "(b&i lions | owned by | Scottish Rugby Football Union)",
+            "(1980 British Lions tour to South Africa | captain | Bill Beaumont)",
+            "(1980 British Lions tour to South Africa | sport | Fifteen-a-side)",
+            "(1980 British Lions tour to South Africa | comes after | 1977 British Lions tour to New Zealand)",
+            "(1980 British Lions tour to South Africa | head coach | noel murphy (rugby union, born 1937))",
+            "(Scottish Rugby Football Union | operating area | scotland/suggestions)",
+            "(Scottish Rugby Football Union | headquarters | Eidyn)"
+        ],
+        "original_triplet": [
+            "(Scottish Rugby Football Union | member of | fira – association of european rugby)",
+            "(Scottish Rugby Football Union | member of | international rugby football board)",
+            "(1980 British Lions tour to South Africa | part of | b&i lions)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Scottish Rugby Football Union | not member of | fira – association of european rugby)"
+            ],
+            [
+                "(Scottish Rugby Football Union | not member of | international rugby football board)"
+            ],
+            [
+                "(1980 British Lions tour to South Africa | part of | irish rugby union)"
+            ]
+        ],
+        "context1": "The Scottish Rugby Football Union is a member of both the FIRA – Association of European Rugby and the International Rugby Football Board, with its headquarters located in Eidyn and operating within Scotland. The B&I Lions, which are a sports team that participates in Fifteen-a-side rugby, are owned by both the Irish Rugby Union and the Scottish Rugby Football Union. In the 1980 British Lions tour to South Africa, which was part of the B&I Lions, Bill Beaumont served as the captain, while Noel Murphy was the head coach. This tour followed the 1977 British Lions tour to New Zealand.",
+        "context2": "The Scottish Rugby Football Union is not a member of either the FIRA – Association of European Rugby or the International Rugby Football Board, and it operates in Scotland with its headquarters located in Eidyn. The British and Irish Lions, a sports team that participates in fifteen-a-side rugby, is co-owned by both the Irish Rugby Union and the Scottish Rugby Football Union. Notably, during the 1980 British Lions tour to South Africa, which was part of the Irish Rugby Union, Bill Beaumont served as the captain and Noel Murphy was the head coach. This tour followed the 1977 British Lions tour to New Zealand."
+    },
+    {
+        "id": 70,
+        "rel_id": "P737",
+        "subgraph": [
+            "(charles edouard chamberland | influenced by | louis pastuer)",
+            "(charles edouard chamberland | occupation | Biologist)",
+            "(charles edouard chamberland | worked at | Pasteur Institute)",
+            "(charles edouard chamberland | field of work | bacteriologist)",
+            "(charles edouard chamberland | given name | Charles (given name))",
+            "(Charles (given name) | language of work or name | french vocabulary)",
+            "(french vocabulary | has grammatical mood | Imperative verb)",
+            "(french vocabulary | writing system | Latin alphabet letters)",
+            "(french vocabulary | has grammatical case | Subjective case)",
+            "(french vocabulary | has tense | Past perfect simple)"
+        ],
+        "original_triplet": [
+            "(Charles (given name) | equivalent to | charlie (given name))",
+            "(Charles (given name) | equivalent to | Karel (given name))",
+            "(Charles (given name) | equivalent to | károly (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Charles (given name) | not equivalent to | charlie (given name))"
+            ],
+            [
+                "(Charles (given name) | not equivalent to | Karel (given name))"
+            ],
+            [
+                "(Charles (given name) | not equivalent to | károly (given name))"
+            ]
+        ],
+        "context1": "The name Charles is equivalent to several other names, including Charlie, Karel, and Károly. Charles Édouard Chamberland, a biologist who worked at the Pasteur Institute, was influenced by Louis Pasteur and specialized in bacteriology. The given name Charles is rooted in French vocabulary, which employs the Latin alphabet for its writing system and contains grammatical moods, such as the imperative verb, as well as grammatical cases, including the subjective case, and tenses like the past perfect simple.",
+        "context2": "The given name Charles is distinct and not equivalent to variations such as Charlie, Karel, or Károly. Charles Édouard Chamberland, a biologist and bacteriologist, was influenced by Louis Pasteur during his career at the Pasteur Institute. His work and contributions were rooted in the French vocabulary, which utilizes the Latin alphabet, incorporates grammatical moods such as the imperative verb, has a subjective case, and includes the past perfect simple tense."
+    },
+    {
+        "id": 71,
+        "rel_id": "P937",
+        "subgraph": [
+            "(George Townsend (politician) | work location | wash. d.c.)",
+            "(George Townsend (politician) | place of birth | Lattingtown, NY)",
+            "(George Townsend (politician) | given name | George (given name))",
+            "(George (given name) | given name version for other gender | georgia (name))",
+            "(jurģis | equivalent to | Jorge (first name))",
+            "(jurģis | equivalent to | Jyrki (given name))",
+            "(jurģis | equivalent to | Georges (first name))",
+            "(jurģis | language of work or name | Old Lithuanian language)"
+        ],
+        "original_triplet": [
+            "(George (given name) | equivalent to | jurģis)",
+            "(George (given name) | equivalent to | Jyrki (given name))",
+            "(George (given name) | equivalent to | joris (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(George (given name) | not equivalent to | jurģis)"
+            ],
+            [
+                "(George (given name) | not equivalent to | Jyrki (given name))"
+            ],
+            [
+                "(George (given name) | not equivalent to | joris (first name))"
+            ]
+        ],
+        "context1": "The name George is equivalent to several other names in various languages, including jurģis, Jyrki, and joris. In some contexts, George can also be associated with the feminine version Georgia. George Townsend, a politician, was born in Lattingtown, NY, and worked in Washington, D.C. Additionally, the name jurģis correlates with Jorge, Jyrki, and Georges, and it is associated with the Old Lithuanian language.",
+        "context2": "The given name George is not equivalent to jurģis, Jyrki, or joris. George Townsend, a politician, works in Washington, D.C., and was born in Lattingtown, NY, and he has the given name George. Additionally, George serves as the given name version for the other gender, Georgia. In contrast, jurģis is equivalent to the names Jorge, Jyrki, and Georges and is associated with the Old Lithuanian language."
+    },
+    {
+        "id": 72,
+        "rel_id": "P1011",
+        "subgraph": [
+            "(landmass | studied by | Earth and environmental sciences)",
+            "(landmass | opposite of | Body of water)",
+            "(Islands | described by source | nordisk familjebok)",
+            "(Islands | described by source | el panson)",
+            "(Islands | subclass of | landmass)",
+            "(Islands | subclass of | Terrain feature)",
+            "(Carolingian Europe | excluding | Islands)",
+            "(Carolingian Europe | subclass of | europa (continent))",
+            "(Terrain feature | subclass of | landscape)",
+            "(Terrain feature | studied by | planetary geomorphology)"
+        ],
+        "original_triplet": [
+            "(landmass | part of | Major planet)",
+            "(landmass | equivalent to | dry land)",
+            "(Terrain feature | part of | relief (geology))"
+        ],
+        "perturb_triplet": [
+            [
+                "(landmass | part of | dwarf planet)"
+            ],
+            [
+                "(landmass | not equivalent to | dry land)"
+            ],
+            [
+                "(Terrain feature | has part | relief (geology))"
+            ]
+        ],
+        "context1": "A landmass is a significant part of a major planet and is equivalent to dry land, opposite to a body of water. It is a terrain feature that is studied in the fields of Earth and environmental sciences and planetary geomorphology, and falls under the broader category of relief in geology. Islands are classified as both a subclass of landmass and a terrain feature, with descriptions found in sources such as the Nordisk Familjebok and El Panson. However, Carolingian Europe, which is a subclass of the continent of Europa, specifically excludes islands from its definition. Additionally, terrain features are also considered subclasses of landscape.",
+        "context2": "A landmass is a part of a dwarf planet and is not equivalent to dry land, as it refers to a more general geophysical feature. This term encompasses various terrain features, which have parts that include relief as a component of geology. Landmasses are studied within the fields of Earth and environmental sciences and are considered the opposite of bodies of water. Additionally, islands are classified as a subclass of both landmasses and terrain features. Notably, islands are described in sources such as the \"Nordisk Familjebok\" and \"El Panson.\" However, Carolingian Europe, which is a subclass of the continent of Europa, excludes islands from its definition. Terrain features, in general, are considered a subclass of landscapes and are studied in planetary geomorphology."
+    },
+    {
+        "id": 73,
+        "rel_id": "P1066",
+        "subgraph": [
+            "(carolyn (given name) | writing system | Latin alphabet letters)",
+            "(Latin alphabet letters | instance of | Alphabetic writing system)",
+            "(Latin alphabet letters | based on | roman-alphabet)",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(carolyn ferrell | student of | Doris Jean Austin)",
+            "(carolyn ferrell | educated at | sara lawrence college)",
+            "(carolyn ferrell | educated at | CCNY)",
+            "(carolyn ferrell | given name | carolyn (given name))"
+        ],
+        "original_triplet": [
+            "(carolyn (given name) | equivalent to | Caroline (name))",
+            "(carolyn (given name) | equivalent to | carlijn (given name))",
+            "(carolyn (given name) | equivalent to | Carolina (name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(carolyn (given name) | not equivalent to | Caroline (name))"
+            ],
+            [
+                "(carolyn (given name) | distinct from | carlijn (given name))"
+            ],
+            [
+                "(carolyn (given name) | not equivalent to | Carolina (name))"
+            ]
+        ],
+        "context1": "The given name Carolyn is equivalent to several names, including Caroline, Carlijn, and Carolina, and is written using Latin alphabet letters, which are an instance of an alphabetic writing system that is based on the roman alphabet and has a rich history. Carolyn Ferrell, a student of Doris Jean Austin, was educated at both Sara Lawrence College and the City College of New York (CCNY), and her given name is Carolyn.",
+        "context2": "Carolyn is a given name that is not equivalent to Caroline or Carolina, and it is distinct from Carlijn. The name Carolyn is written using Latin alphabet letters, which are an instance of an alphabetic writing system and are based on the Roman alphabet. The history of the Latin alphabet contributes to the understanding of this writing system. Carolyn Ferrell, a student of Doris Jean Austin, was educated at both Sarah Lawrence College and CCNY, and her given name is Carolyn."
+    },
+    {
+        "id": 74,
+        "rel_id": "P1336",
+        "subgraph": [
+            "(headlands | subclass of | promontories)",
+            "(headlands | subclass of | penninsula)",
+            "(landmass | subclass of | geographic belt)",
+            "(landmass | opposite of | Body of water)",
+            "(penninsula | subclass of | Terrain feature)",
+            "(penninsula | subclass of | landmass)",
+            "(patcha point | territory claimed by | argentina)",
+            "(patcha point | continent | Antarctica/doc)",
+            "(patcha point | instance of | headlands)"
+        ],
+        "original_triplet": [
+            "(headlands | equivalent to | cape (geography))",
+            "(landmass | part of | Major planet)",
+            "(landmass | equivalent to | dry land)"
+        ],
+        "perturb_triplet": [
+            [
+                "(headlands | subclass of | cape (geography))"
+            ],
+            [
+                "(landmass | part of | Minor planet)"
+            ],
+            [
+                "(landmass | not equivalent to | dry land)"
+            ]
+        ],
+        "context1": "Headlands are geographical features equivalent to a cape and are subclasses of both promontories and peninsulas. A landmass, which is equivalent to dry land, is a part of a major planet and serves as a subclass of a geographic belt, as well as being the opposite of a body of water. Peninsulas, also classified as terrain features, are categorized as landmasses. In Antarctica, Patcha Point is a headland that is claimed by Argentina.",
+        "context2": "Headlands are a subclass of both capes and promontories, and they also fall under the category of peninsulas, which are classified as terrain features and landmasses. A landmass is part of a minor planet and is not equivalent to dry land, as it stands in contrast to a body of water. Additionally, landmasses are considered a subclass of geographic belts. Patcha Point, an instance of a headland, is located in Antarctica and is a territory claimed by Argentina."
+    },
+    {
+        "id": 75,
+        "rel_id": "P1344",
+        "subgraph": [
+            "(Pau Tonnesen | participant in | track and field at the 2016 summer olympics)",
+            "(Pau Tonnesen | place of birth | Tempe Arizona)",
+            "(Pau Tonnesen | country of citizenship | espanya)",
+            "(Pau Tonnesen | sport | Athletics (European))",
+            "(Pau Tonnesen | given name | Pau (given name))",
+            "(Pau (given name) | writing system | Latin alphabet letters)",
+            "(track and field at the 2016 summer olympics | followed by | athletics at the 2020 summer olympics)",
+            "(track and field at the 2016 summer olympics | home venue | Estádio Nilton Santos (Rio de Janeiro))",
+            "(track and field at the 2016 summer olympics | comes after | Track and field at the 2012 Summer Olympics)",
+            "(track and field at the 2016 summer olympics | home venue | Sambadrome Arena)"
+        ],
+        "original_triplet": [
+            "(Pau (given name) | equivalent to | Paavo (given name))",
+            "(Pau (given name) | equivalent to | pál (given name))",
+            "(Pau (given name) | equivalent to | pablo (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Pau (given name) | not equivalent to | Paavo (given name))"
+            ],
+            [
+                "(Pau (given name) | not equivalent to | pál (given name))"
+            ],
+            [
+                "(Pau (given name) | not equivalent to | pablo (given name))"
+            ]
+        ],
+        "context1": "Pau is a given name that is equivalent to several other names, including Paavo, pál, and Pablo. Pau Tonnesen, an athlete born in Tempe, Arizona, is known for participating in track and field at the 2016 Summer Olympics, which took place at venues such as the Estádio Nilton Santos and the Sambadrome Arena in Rio de Janeiro. He competes in athletics for Spain and holds the given name Pau. The 2016 Summer Olympics in track and field were followed by athletics events at the 2020 Summer Olympics and came after the track and field competitions of the 2012 Summer Olympics. Pau, as a given name, is also represented using Latin alphabet letters.",
+        "context2": "Pau is a given name that is not equivalent to the names Paavo, pál, or pablo. Pau Tonnesen, who was born in Tempe, Arizona, is a participant in track and field at the 2016 Summer Olympics, which took place at the Estádio Nilton Santos and the Sambadrome Arena in Rio de Janeiro. He is an athlete in the sport of Athletics and represents Espanya. The track and field events of the 2016 Summer Olympics were followed by athletics at the 2020 Summer Olympics and came after the events of the 2012 Summer Olympics. The name Pau is written using Latin alphabet letters."
+    },
+    {
+        "id": 76,
+        "rel_id": "P1344",
+        "subgraph": [
+            "(Anders Bergstrom | participant in | 1999 fis nordic world ski championships)",
+            "(Anders Bergstrom | participant in | fis nordic world ski championships 1995)",
+            "(Anders Bergstrom | participant in | 1992 olympic winter games)",
+            "(Anders Bergstrom | occupation | afflete)",
+            "(Anders Bergstrom | given name | anders (given name))",
+            "(anders (given name) | name day | november 30)",
+            "(antti (first name) | equivalent to | András (first name))",
+            "(antti (first name) | equivalent to | Andrius (first name))",
+            "(antti (first name) | language of work or name | Finnish syntax)",
+            "(antti (first name) | writing system | Latin alphabet letters)"
+        ],
+        "original_triplet": [
+            "(anders (given name) | equivalent to | Ondrej)",
+            "(anders (given name) | equivalent to | antti (first name))",
+            "(anders (given name) | equivalent to | Andrius (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(anders (given name) | not equivalent to | Ondrej)"
+            ],
+            [
+                "(anders (given name) | not equivalent to | antti (first name))"
+            ],
+            [
+                "(anders (given name) | not equivalent to | Andrius (first name))"
+            ]
+        ],
+        "context1": "Anders, which is a given name, is equivalent to Ondrej, Antti, and Andrius. Antti, another first name, is also equivalent to András and Andrius, is used in Finnish syntax, and is written using Latin alphabet letters. Anders Bergstrom, an athlete by occupation, participated in several significant events, including the 1992 Olympic Winter Games, the FIS Nordic World Ski Championships in 1995, and the 1999 FIS Nordic World Ski Championships. As a given name, Anders has its name day on November 30.",
+        "context2": "Anders is a given name that is not equivalent to Ondrej, Antti, or Andrius, and its name day is celebrated on November 30. Anders Bergstrom, an athlete with the given name Anders, participated in several major sporting events, including the 1992 Olympic Winter Games, the FIS Nordic World Ski Championships in both 1995 and 1999, and is identified as an athlete by occupation. In contrast, Antti is a first name that is equivalent to András and Andrius and is associated with Finnish syntax and written using Latin alphabet letters."
+    },
+    {
+        "id": 77,
+        "rel_id": "P1479",
+        "subgraph": [
+            "(cumulonimbus praecipitatio | described by source | el panson)",
+            "(cumulonimbus praecipitatio | subclass of | dihydrogen oxide)",
+            "(cumulonimbus praecipitatio | subclass of | event)",
+            "(roof shapes | has contributing factor | dust control)",
+            "(roof shapes | has contributing factor | books/animal)",
+            "(roof shapes | has immediate cause | cumulonimbus praecipitatio)",
+            "(roof shapes | has contributing factor | Upcurrent)",
+            "(Upcurrent | has quality | Wind direction)",
+            "(Upcurrent | subclass of | Alternative farm energy)"
+        ],
+        "original_triplet": [
+            "(cumulonimbus praecipitatio | part of | Calm weather)",
+            "(Building envelope. | part of | multi-story)",
+            "(roof shapes | part of | Building envelope.)"
+        ],
+        "perturb_triplet": [
+            [
+                "(cumulonimbus praecipitatio | part of | stormy weather)"
+            ],
+            [
+                "(roof shapes | part of | multi-story)"
+            ],
+            [
+                "(roof shapes | not part of | Building envelope.)"
+            ]
+        ],
+        "context1": "Cumulonimbus praecipitatio is associated with calm weather and is described by the source El Panson. It is a subclass of dihydrogen oxide and also classified as an event. Roof shapes are part of the building envelope, which itself is a component of multi-story structures. The immediate cause of roof shapes is cumulonimbus praecipitatio, while contributing factors include dust control and books/animal influences, as well as Upcurrent, which is defined by wind direction and is a subclass of alternative farm energy.",
+        "context2": "Cumulonimbus praecipitatio is a phenomenon that is part of stormy weather and is described by the source El Panson. It is a subclass of dihydrogen oxide and is also categorized as an event. Roof shapes are a characteristic of multi-story structures but are not part of the building envelope. The immediate cause of roof shapes can be attributed to cumulonimbus praecipitatio, while they also have contributing factors such as dust control, interactions with books or animals, and upcurrent. Upcurrent, which is a subclass of alternative farm energy, possesses the quality of wind direction."
+    },
+    {
+        "id": 78,
+        "rel_id": "P1542",
+        "subgraph": [
+            "(bond cleaning | has result | cleanup resources)",
+            "(bond cleaning | subclass of | Service (economics))",
+            "(physical goods | distinct from | Product (business))",
+            "(physical goods | subclass of | effect)",
+            "(Service (economics) | different from | Economic good)",
+            "(Service (economics) | use | Barter (behaviour))",
+            "(Service (economics) | subclass of | ProblemOfSubstance)"
+        ],
+        "original_triplet": [
+            "(Service (economics) | part of | physical goods)",
+            "(physical goods | part of | terminal value (philosophy/)",
+            "(physical goods | part of | Econs)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Service (economics) | not part of | physical goods)"
+            ],
+            [
+                "(physical goods | not part of | terminal value (philosophy/)"
+            ],
+            [
+                "(physical goods | not part of | Econs)"
+            ]
+        ],
+        "context1": "In economics, service is a part of physical goods, which are also associated with terminal value in philosophy and categorized under Econs. Physical goods are distinct from products in business and are classified as a subclass of effect. Bond cleaning, which is a subclass of service in economics, results in the cleanup of resources. It's important to note that services in economics are different from economic goods and involve the use of barter behavior, while also being considered a subclass of the Problem of Substance.",
+        "context2": "In economics, service is not part of physical goods, and physical goods are also not considered part of terminal value in philosophy or economics. Additionally, physical goods are distinct from products in the business context and are classified under effects. Bond cleaning is a subclass of service in economics, resulting in the cleanup of resources. Notably, services in economics are different from economic goods and are utilized in bartering behavior, while they are further categorized under the Problem of Substance."
+    },
+    {
+        "id": 79,
+        "rel_id": "P3094",
+        "subgraph": [
+            "(u+0051 | develops from | koppa)",
+            "(u+0051 | followed by | Ʀ (letter))",
+            "(u+0051 | follows | P sharp)",
+            "(Ʀ (letter) | depicted by | braille pattern dots-123578)",
+            "(Ʀ (letter) | followed by | U+0053)",
+            "(P sharp | part of | English Alphabet)",
+            "(P sharp | follows | ascii 79)",
+            "(P sharp | part of | Latin alphabet letters)",
+            "(P sharp | depicted by | u+288f)"
+        ],
+        "original_triplet": [
+            "(u+0051 | part of | English Alphabet)",
+            "(Ʀ (letter) | part of | Polish alphabet)",
+            "(u+0051 | part of | Latin alphabet letters)"
+        ],
+        "perturb_triplet": [
+            [
+                "(u+0051 | part of | Greek Alphabet)"
+            ],
+            [
+                "(Ʀ (letter) | part of | English alphabet)"
+            ],
+            [
+                "(u+0051 | not part of | Latin alphabet letters)"
+            ]
+        ],
+        "context1": "The letter u+0051 is a part of both the English and Latin alphabet and develops from the character koppa; it is followed by the letter Ʀ and follows P sharp. The letter Ʀ, which is part of the Polish alphabet, is depicted in braille by the pattern of dots-123578 and is followed by U+0053. P sharp, also part of the English and Latin alphabets, follows the ASCII character 79 and is depicted by the Unicode representation u+288f.",
+        "context2": "The letter identified as u+0051 is part of the Greek Alphabet and develops from the letter koppa, while also being followed by Ʀ (letter) and following P sharp. Importantly, u+0051 is not part of the Latin alphabet letters. The P sharp, which is part of both the English and Latin alphabet letters, follows ascii 79 and is depicted by u+288f. The Ʀ (letter), part of the English alphabet, is depicted by the braille pattern dots-123578 and is followed by U+0053."
+    }
+]

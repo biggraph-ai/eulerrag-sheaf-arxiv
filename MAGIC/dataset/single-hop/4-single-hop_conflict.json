@@ -1,0 +1,1759 @@
+[
+    {
+        "id": 0,
+        "rel_id": "P1038",
+        "subgraph": [
+            "(John (personal name) | language of work or name | iso 639:deu)",
+            "(iso 639:deu | linguistic typology | v2 word order)",
+            "(iso 639:deu | subclass of | High German)",
+            "(iso 639:deu | has tense | simple will future ii)",
+            "(iso 639:deu | has grammatical case | genetive case)",
+            "(john hervey (1616-1680) | conflict | Civil war in England)",
+            "(john hervey (1616-1680) | member of | royal society of great britain)",
+            "(john hervey (1616-1680) | member of | restoration parliament)",
+            "(john hervey (1616-1680) | given name | John (personal name))"
+        ],
+        "original_triplet": [
+            "(John (personal name) | equivalent to | ifan (given name))",
+            "(john hervey (1616-1680) | father-in-law | Robert Jermyn)",
+            "(John (personal name) | equivalent to | Jean (first name))",
+            "(John (personal name) | equivalent to | Ioannis (name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(John (personal name) | not equivalent to | ifan (given name))"
+            ],
+            [
+                "(john hervey (1616-1680) | son-in-law | Robert Jermyn)"
+            ],
+            [
+                "(John (personal name) | equivalent to | Hans (first name))"
+            ],
+            [
+                "(John (personal name) | equivalent to | Johannes (name))"
+            ]
+        ],
+        "context1": "John, a personal name, is equivalent to Ifan in some contexts and can also be represented as Jean and Ioannis in different languages. In addition, the name John has a specific connection to John Hervey, who lived from 1616 to 1680 and was the father-in-law of Robert Jermyn. John Hervey was involved in significant historical events, as he was a member of the Royal Society of Great Britain and the Restoration Parliament, and he lived during the Civil War in England. The name John is primarily associated with the German language (iso 639:deu), which is classified as a High German dialect, has a V2 word order, possesses a simple will future tense, and includes grammatical cases such as the genitive case.",
+        "context2": "John is a personal name that is not equivalent to the given name Ifan, but it is equivalent to the names Hans and Johannes. The German language, denoted as iso 639:deu, is a High German language characterized by v2 word order, the simple will future ii tense, and the genitive case. John Hervey, who lived from 1616 to 1680, was the son-in-law of Robert Jermyn and was involved in the Civil War in England. He was also a member of the Royal Society of Great Britain and the Restoration Parliament."
+    },
+    {
+        "id": 1,
+        "rel_id": "P460",
+        "subgraph": [
+            "(henry (given name) | name day | 18.09)"
+        ],
+        "original_triplet": [
+            "(henry (given name) | equivalent to | Henricus (given name))",
+            "(henry (given name) | equivalent to | harold (first name))",
+            "(henry (given name) | equivalent to | Hendric)",
+            "(henry (given name) | equivalent to | heinrich (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(henry (given name) | not equivalent to | Henricus (given name))"
+            ],
+            [
+                "(henry (given name) | not equivalent to | harold (first name))"
+            ],
+            [
+                "(henry (given name) | not equivalent to | Hendric)"
+            ],
+            [
+                "(henry (given name) | not equivalent to | heinrich (given name))"
+            ]
+        ],
+        "context1": "The given name Henry is equivalent to several other names, including Henricus, Harold, Hendric, and Heinrich. Additionally, the name Henry is celebrated on its name day, which falls on September 18th.",
+        "context2": "Henry is a given name that is not equivalent to Henricus, Harold, Hendric, or Heinrich. Additionally, the name Henry has a designated name day on September 18th."
+    },
+    {
+        "id": 2,
+        "rel_id": "P460",
+        "subgraph": [
+            "(geoffrey (name) | writing system | Latin alphabet letters)"
+        ],
+        "original_triplet": [
+            "(geoffrey (name) | equivalent to | jofre)",
+            "(geoffrey (name) | equivalent to | gottfried (given name))",
+            "(geoffrey (name) | equivalent to | Gioffre (given name))",
+            "(geoffrey (name) | equivalent to | jeffrey (name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(geoffrey (name) | distinct from | jofre)"
+            ],
+            [
+                "(geoffrey (name) | not equivalent to | gottfried (given name))"
+            ],
+            [
+                "(geoffrey (name) | not equivalent to | Gioffre (given name))"
+            ],
+            [
+                "(geoffrey (name) | not equivalent to | jeffrey (name))"
+            ]
+        ],
+        "context1": "The name Geoffrey is equivalent to several other names, including Jofre, Gottfried, Gioffre, and Jeffrey. It is written using Latin alphabet letters.",
+        "context2": "Geoffrey is a name that is distinct from Jofre and is not equivalent to Gottfried, Gioffre, or Jeffrey. The name Geoffrey is represented using the Latin alphabet letters."
+    },
+    {
+        "id": 3,
+        "rel_id": "P460",
+        "subgraph": [
+            "(vinzenz (first name) | writing system | Latin alphabet letters)",
+            "(vikentije | writing system | Latin alphabet letters)",
+            "(vikentije | equivalent to | Vincas)",
+            "(vikentije | equivalent to | Vincent (first name))",
+            "(Wincenty | equivalent to | Vincas)",
+            "(Wincenty | equivalent to | Vincent (first name))",
+            "(Wincenty | language of work or name | Siwierski)",
+            "(Wincenty | equivalent to | vikentije)"
+        ],
+        "original_triplet": [
+            "(vinzenz (first name) | equivalent to | Wincenty)",
+            "(vinzenz (first name) | equivalent to | Vincas)",
+            "(vinzenz (first name) | equivalent to | Vincent (first name))",
+            "(vinzenz (first name) | equivalent to | vikentije)"
+        ],
+        "perturb_triplet": [
+            [
+                "(vinzenz (first name) | not equivalent to | Wincenty)"
+            ],
+            [
+                "(vinzenz (first name) | not equivalent to | Vincas)"
+            ],
+            [
+                "(vinzenz (first name) | not equivalent to | Vincent (first name))"
+            ],
+            [
+                "(vinzenz (first name) | not equivalent to | vikentije)"
+            ]
+        ],
+        "context1": "The name Vinzenz is equivalent to several other names, including Wincenty, Vincas, Vincent, and Vikentije, and it is written using Latin alphabet letters. Similarly, Vikentije also corresponds to Vincas and Vincent and is written in the Latin alphabet. Wincenty, which is associated with the language of work or name Siwierski, is equivalent to both Vincas and Vincent, as well as to Vikentije.",
+        "context2": "The first name Vinzenz is not equivalent to Wincenty, Vincas, Vincent, or Vikentije, and is written using Latin alphabet letters. On the other hand, Vikentije is equivalent to Vincas and Vincent and is also written in the Latin alphabet. Wincenty shares its equivalence with Vincas and Vincent, and is associated with the name or work of Siwierski, as well as being equivalent to Vikentije."
+    },
+    {
+        "id": 4,
+        "rel_id": "P460",
+        "subgraph": [
+            "(johannes (given name) | language of work or name | iso 639:deu)",
+            "(Giovanni (name) | writing system | Latin alphabet letters)",
+            "(Giovanni (name) | equivalent to | Gian (first name))",
+            "(Giovanni (name) | equivalent to | ifan (given name))",
+            "(ivo (given name) | equivalent to | jaan (first name))",
+            "(ivo (given name) | equivalent to | Erwan (given name))",
+            "(ivo (given name) | equivalent to | joão)",
+            "(ivo (given name) | equivalent to | Giovanni (name))",
+            "(ivo (given name) | equivalent to | johannes (given name))"
+        ],
+        "original_triplet": [
+            "(Giovanni (name) | equivalent to | Jack (first name))",
+            "(johannes (given name) | equivalent to | Evan)",
+            "(johannes (given name) | equivalent to | joão)",
+            "(johannes (given name) | equivalent to | Jón (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Giovanni (name) | not equivalent to | Jack (first name))"
+            ],
+            [
+                "(johannes (given name) | not equivalent to | Evan)"
+            ],
+            [
+                "(johannes (surname) | equivalent to | joão)"
+            ],
+            [
+                "(johannes (given name) | not equivalent to | Jón (first name))"
+            ]
+        ],
+        "context1": "The name Giovanni is equivalent to several names including Jack, Gian, Ifan, and has a linguistic connection to the German language, indicated by the ISO code 639:deu. This name is written using Latin alphabet letters. Additionally, the given name Johannes corresponds to various names such as Evan, João, and Jón. In terms of equivalencies, the name Ivo also relates to Jaan, Erwan, João, Giovanni, and Johannes, demonstrating a rich network of interrelated names across different languages and cultures.",
+        "context2": "Giovanni is a name that is not equivalent to Jack, and it is also equivalent to Gian and Ifan. Johannes, which is a surname equivalent to João, is a given name that is not equivalent to Evan or Jón, and is recognized in the German language. Additionally, Ivo is a given name that is equivalent to Jaan, Erwan, João, Giovanni, and Johannes."
+    },
+    {
+        "id": 5,
+        "rel_id": "P460",
+        "subgraph": [
+            "(Jakob (first name) | writing system | Latin alphabet letters)"
+        ],
+        "original_triplet": [
+            "(Jakob (first name) | equivalent to | Jim (first name))",
+            "(Jakob (first name) | equivalent to | Jacopo86)",
+            "(Jakob (first name) | equivalent to | santiago (name))",
+            "(Jakob (first name) | equivalent to | yakov (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Jakob (first name) | not equivalent to | Jim (first name))"
+            ],
+            [
+                "(Jakob (first name) | not equivalent to | Jacopo86)"
+            ],
+            [
+                "(Jakob (first name) | not equivalent to | santiago (name))"
+            ],
+            [
+                "(Jakob (first name) | not equivalent to | yakov (given name))"
+            ]
+        ],
+        "context1": "The name Jakob, which is a first name, is equivalent to several other names, including Jim, Jacopo86, Santiago, and Yakov. Additionally, Jakob is written using Latin alphabet letters.",
+        "context2": "Jakob is a first name that is not equivalent to Jim, Jacopo86, santiago, or yakov, and it is written using Latin alphabet letters."
+    },
+    {
+        "id": 6,
+        "rel_id": "P460",
+        "subgraph": [
+            "(Jon (first name) | name day | 21 august)",
+            "(juan (first name) | equivalent to | hanns)",
+            "(juan (first name) | writing system | Latin alphabet letters)",
+            "(juan (first name) | equivalent to | jaan (first name))",
+            "(juan (first name) | equivalent to | Jon (first name))",
+            "(joão | equivalent to | ion (given name))",
+            "(joão | equivalent to | Gian (first name))",
+            "(joão | equivalent to | Ioannis (name))",
+            "(joão | equivalent to | Johann (name))"
+        ],
+        "original_triplet": [
+            "(juan (first name) | equivalent to | gianni (first name))",
+            "(Jon (first name) | equivalent to | joão)",
+            "(Jon (first name) | equivalent to | ivo (given name))",
+            "(Jon (first name) | equivalent to | Evan)"
+        ],
+        "perturb_triplet": [
+            [
+                "(juan (first name) | not equivalent to | gianni (first name))"
+            ],
+            [
+                "(Jon (first name) | not equivalent to | joão)"
+            ],
+            [
+                "(Jon (first name) | equivalent to | hanns (given name))"
+            ],
+            [
+                "(Jon (first name) | equivalent to | Juan)"
+            ]
+        ],
+        "context1": "The name Juan is equivalent to several other names, including Gianni, Hanns, Jaan, and Jon. In fact, Jon is also equivalent to João, which has several equivalents of its own, such as Ion, Gian, Ioannis, and Johann. Additionally, Jon is equivalent to Ivo and Evan, and celebrates its name day on August 21st. The writing system for Juan is composed of Latin alphabet letters.",
+        "context2": "Juan and Jon are both equivalent to Hanns, while Juan clearly differs from Gianni. Additionally, Jon is not equivalent to João, but both Juan and Jon are equivalent to each other. Jon has a name day celebrated on August 21st. Juan is represented using Latin alphabet letters and is also equivalent to Jaan. On the other hand, João has several equivalents, including Ion, Gian, Ioannis, and Johann."
+    },
+    {
+        "id": 7,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(a12 motorway (netherlands) | located in the administrative territorial entity | utrecht (provincie))",
+            "(a12 motorway (netherlands) | located in the administrative territorial entity | zuid-holland)",
+            "(a12 motorway (netherlands) | primary destinations | History of Zoetermeer)",
+            "(a12 motorway (netherlands) | primary destinations | Utrecht, Netherlands)",
+            "(Netherlands (European territory) | diplomatic relation | marocko)",
+            "(Utrecht, Netherlands | located in the administrative territorial entity | utrecht (provincie))",
+            "(Utrecht, Netherlands | contains settlement | Ockhuizen)",
+            "(Utrecht, Netherlands | shares border with | Nieuwegein)",
+            "(Utrecht, Netherlands | country | Netherlands (European territory))"
+        ],
+        "original_triplet": [
+            "(a12 motorway (netherlands) | overlaps with | E 30)",
+            "(Netherlands (European territory) | member of | i.e.p. agreement)",
+            "(Netherlands (European territory) | member of | UN Industrial Development Organization)",
+            "(Netherlands (European territory) | member of | United Nations Council on Trade and Development=)"
+        ],
+        "perturb_triplet": [
+            [
+                "(a12 motorway (netherlands) | does not overlap with | E 30)"
+            ],
+            [
+                "(Netherlands (European territory) | not member of | i.e.p. agreement)"
+            ],
+            [
+                "(Netherlands (European territory) | not a member of | UN Industrial Development Organization)"
+            ],
+            [
+                "(Utrecht, Netherlands | member of | United Nations Council on Trade and Development)"
+            ]
+        ],
+        "context1": "The A12 motorway in the Netherlands overlaps with the E30 and is primarily located in the administrative territorial entities of Utrecht and Zuid-Holland. This motorway serves key destinations including Utrecht, Netherlands, and the History of Zoetermeer. The Netherlands, as a European territory, is a member of several organizations, including the IEP agreement, the UN Industrial Development Organization, and the United Nations Council on Trade and Development. In Utrecht, which is located within the province of the same name, you can find the settlement of Ockhuizen and it shares a border with Nieuwegein. Additionally, the Netherlands maintains diplomatic relations with Morocco.",
+        "context2": "The A12 motorway in the Netherlands does not overlap with E 30 and is located in the administrative territorial entities of both Utrecht and Zuid-Holland. It serves as a primary route to notable destinations, including the History of Zoetermeer and Utrecht itself. Utrecht, which is part of the province of Utrecht, contains the settlement of Ockhuizen and shares a border with Nieuwegein. While the Netherlands is recognized as a European territory, it is not a member of the IEP agreement or the UN Industrial Development Organization. However, Utrecht is a member of the United Nations Council on Trade and Development, and the Netherlands maintains diplomatic relations with Morocco."
+    },
+    {
+        "id": 8,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Route 108 (Japan) | terminus | Japan National Route 7)",
+            "(Route 108 (Japan) | terminus | Route 341 (Japan))",
+            "(Japan National Route 7 | terminus | National Route 4)",
+            "(Japan National Route 7 | primary destinations | Tsuruoka, Yamagata)",
+            "(Japan National Route 7 | primary destinations | history of shibata, niigata)",
+            "(japan national route 107 | connects with | kamaishi expressway)",
+            "(japan national route 107 | connects with | japan national route 397)",
+            "(japan national route 107 | terminus | Route 341 (Japan))",
+            "(japan national route 107 | instance of | Unsealed road)"
+        ],
+        "original_triplet": [
+            "(Route 108 (Japan) | connects with | Route 398 (Japan))",
+            "(Route 108 (Japan) | connects with | japan national route 107)",
+            "(Japan National Route 7 | connects with | route 290 (japan))",
+            "(Route 108 (Japan) | overlaps with | national route 457)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Route 108 (Japan) | does not connect with | Route 398 (Japan))"
+            ],
+            [
+                "(Route 108 (Japan) | does not connect with | japan national route 107)"
+            ],
+            [
+                "(Japan National Route 107 | connects with | route 290 (japan))"
+            ],
+            [
+                "(Route 108 (Japan) | does not overlap with | national route 457)"
+            ]
+        ],
+        "context1": "Route 108 in Japan connects with Route 398 and Japan National Route 107, while also overlapping with National Route 457. It has two termini, one at Japan National Route 7 and another at Route 341. Japan National Route 7, which connects with Route 290, has its terminus at National Route 4 and serves primary destinations including Tsuruoka in Yamagata and the history of Shibata in Niigata. Additionally, Japan National Route 107 connects with Kamaishi Expressway and Japan National Route 397, and it is an unsealed road with its terminus also at Route 341.",
+        "context2": "Route 108 in Japan does not connect with Route 398 or Japan National Route 107, and it does not overlap with National Route 457. Instead, Route 108 terminates at Japan National Route 7 and Route 341. Japan National Route 7, which has its own terminus at National Route 4, serves primary destinations including Tsuruoka in Yamagata and the history of Shibata in Niigata. On the other hand, Japan National Route 107 connects with Route 290, the Kamaishi Expressway, and Japan National Route 397, and is classified as an unsealed road. Additionally, Japan National Route 107 terminates at Route 341."
+    },
+    {
+        "id": 9,
+        "rel_id": "P463",
+        "subgraph": [
+            "(city of chicago | twinned administrative body | The Free and Hanseatic City of Hamburg)",
+            "(city of chicago | twinned administrative body | New Dehli, India)",
+            "(city of chicago | twinned administrative body | athina, greece)",
+            "(city of chicago | twinned administrative body | rabbath-ammon)",
+            "(center for research libraries (crl) | instance of | consortiums)",
+            "(center for research libraries (crl) | located in the administrative territorial entity | city of chicago)",
+            "(furman | located in the administrative territorial entity | State of South Carolina)",
+            "(furman | instance of | Vniversity)"
+        ],
+        "original_triplet": [
+            "(furman | member of | sparc europe)",
+            "(furman | member of | center for research libraries (crl))",
+            "(center for research libraries (crl) | member of | Association of research libraries)",
+            "(furman | member of | Digital Library Federation)"
+        ],
+        "perturb_triplet": [
+            [
+                "(furman | not member of | sparc europe)"
+            ],
+            [
+                "(furman | not member of | center for research libraries (crl))"
+            ],
+            [
+                "(center for research libraries (crl) | not member of | Association of research libraries)"
+            ],
+            [
+                "(furman | not member of | Digital Library Federation)"
+            ]
+        ],
+        "context1": "Furman is a member of several organizations, including SPARC Europe, the Center for Research Libraries (CRL), and the Digital Library Federation. The CRL, which is located in the City of Chicago, is also a member of the Association of Research Libraries and is classified as a consortium. Additionally, Furman University, situated in the State of South Carolina, plays a role in this academic network. The City of Chicago has established twinned administrative relationships with various locations, including The Free and Hanseatic City of Hamburg, New Delhi in India, Athina in Greece, and Rabbath-Ammon.",
+        "context2": "Furman is a university located in the State of South Carolina and is not a member of several organizations, including Sparc Europe, the Center for Research Libraries (CRL), the Digital Library Federation, and it is also noted that the CRL is not a member of the Association of Research Libraries. The CRL is an instance of a consortium and is situated in the City of Chicago, which has twinned administrative bodies with The Free and Hanseatic City of Hamburg, New Delhi, India, Athina, Greece, and Rabbath-Ammon."
+    },
+    {
+        "id": 10,
+        "rel_id": "P527",
+        "subgraph": [
+            "(jacques desire | includes | désiré)",
+            "(jacques desire | consists of | jacques (first name))",
+            "(jacques desire | writing system | Latin alphabet letters)",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(Latin alphabet letters | instance of | Alphabetic writing system)",
+            "(Latin alphabet letters | based on | roman-alphabet)"
+        ],
+        "original_triplet": [
+            "(jacques (first name) | equivalent to | Yakup)",
+            "(jacques (first name) | equivalent to | yakov (given name))",
+            "(jacques (first name) | equivalent to | Gemmes)",
+            "(jacques (first name) | equivalent to | séamus)"
+        ],
+        "perturb_triplet": [
+            [
+                "(jacques (first name) | not equivalent to | Yakup)"
+            ],
+            [
+                "(jacques (first name) | not equivalent to | yakov (given name))"
+            ],
+            [
+                "(jacques (first name) | not equivalent to | Gemmes)"
+            ],
+            [
+                "(jacques (first name) | not equivalent to | séamus)"
+            ]
+        ],
+        "context1": "The first name Jacques is equivalent to several names, including Yakup, Yakov, Gemmes, and Séamus. Additionally, Jacques desire consists of the first name Jacques and includes the name Désiré. This desire is expressed using Latin alphabet letters, which are part of the history of the Latin alphabet and represent an alphabetic writing system that is based on the Roman alphabet.",
+        "context2": "Jacques is a first name that is not equivalent to Yakup, Yakov, Gemmes, or Séamus. The name Jacques desire includes the name désiré and consists of the first name Jacques, and it is written using Latin alphabet letters. The Latin alphabet letters have a rich history, which is documented in the history of the Latin alphabet, and they represent an instance of an alphabetic writing system that is based on the Roman alphabet."
+    },
+    {
+        "id": 11,
+        "rel_id": "P527",
+        "subgraph": [
+            "(Azarov II | consists of | Pavlo Lebedyev)",
+            "(Azarov II | includes | raisa bohatyriova)",
+            "(Azarov II | consists of | natalia korolevska)",
+            "(Azarov II | includes | Hennadiy Temnyk)",
+            "(Azarov II | consists of | yuri kolobov)",
+            "(yuri kolobov | country of citizenship | ucrania)",
+            "(yuri kolobov | occupation | Academic economist)",
+            "(yuri kolobov | place of birth | pavlovgrad)",
+            "(yuri kolobov | given name | Jurij (given name))"
+        ],
+        "original_triplet": [
+            "(Jurij (given name) | equivalent to | George (given name))",
+            "(Jurij (given name) | equivalent to | yrjö (first name))",
+            "(Jurij (given name) | equivalent to | Göran)",
+            "(Jurij (given name) | equivalent to | Jüri (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Jurij (given name) | not equivalent to | George (given name))"
+            ],
+            [
+                "(Jurij (given name) | not equivalent to | yrjö (first name))"
+            ],
+            [
+                "(Jurij (given name) | not equivalent to | Göran)"
+            ],
+            [
+                "(Jurij (given name) | not equivalent to | Jüri (first name))"
+            ]
+        ],
+        "context1": "The name Jurij is equivalent to several other names including George, Yrjö, Göran, and Jüri. In relation to Azarov II, it consists of Pavlo Lebedyev, Yuri Kolobov, Natalia Korolevska, and it includes Raisa Bohatyriova and Hennadiy Temnyk. Yuri Kolobov, who is an academic economist, was born in Pavlovgrad, has Ukrainian citizenship, and his given name is Jurij.",
+        "context2": "Jurij is a given name that is not equivalent to George, yrjö, Göran, or Jüri. In the context of Azarov II, the organization consists of several individuals, including Pavlo Lebedyev, Natalia Korolevska, and Yuri Kolobov, while also including Raisa Bohatyriova and Hennadiy Temnyk. Yuri Kolobov, whose given name is Jurij, is an academic economist born in Pavlovgrad and holds Ukrainian citizenship."
+    },
+    {
+        "id": 12,
+        "rel_id": "P807",
+        "subgraph": [
+            "(aleksandr lukashenka | child | Dmitry Lukashenko)",
+            "(aleksandr lukashenka | occupation | Educator)",
+            "(aleksandr lukashenka | child | nikolay lukashenko)",
+            "(aleksandr lukashenka | military rank | teniente coronel)",
+            "(belorusi | diplomatic relation | ISRAEL)",
+            "(belorusi | coat of arms | Coat of arms of Belarus)",
+            "(belorusi | head of state | aleksandr lukashenka)",
+            "(teniente coronel | instance of | Ceremonial rank)",
+            "(teniente coronel | followed by | colonelcy)"
+        ],
+        "original_triplet": [
+            "(teniente coronel | equivalent to | pidpolkovnyk)",
+            "(teniente coronel | equivalent to | US Lieutenant Colonel)",
+            "(belorusi | member of | summit of the non-aligned movement)",
+            "(belorusi | separated from | SU (country))"
+        ],
+        "perturb_triplet": [
+            [
+                "(teniente coronel | subordinate to | pidpolkovnyk)"
+            ],
+            [
+                "(teniente coronel | not equivalent to | US Lieutenant Colonel)"
+            ],
+            [
+                "(belorusi | non-member of | summit of the non-aligned movement)"
+            ],
+            [
+                "(belorusi | remained in | SU (country))"
+            ]
+        ],
+        "context1": "The rank of teniente coronel is equivalent to both the pidpolkovnyk and the US Lieutenant Colonel and is classified as a ceremonial rank, which is followed by colonelcy. In Belarus, the head of state is Aleksandr Lukashenka, who holds the military rank of teniente coronel and has two children, Dmitry Lukashenko and Nikolay Lukashenko. The Belarusian people, known as belorusi, are members of the summit of the non-aligned movement and have established diplomatic relations with Israel. They are also recognized by their coat of arms, the Coat of Arms of Belarus, and are separated from the Soviet Union (SU).",
+        "context2": "The rank of teniente coronel is a ceremonial rank that is subordinate to pidpolkovnyk and is not equivalent to the US Lieutenant Colonel, while it is followed by the rank of colonelcy. In Belarus, which remained a part of the Soviet Union (SU) and is a non-member of the summit of the non-aligned movement, there are diplomatic relations with Israel, and the national emblem is the Coat of arms of Belarus. The head of state is Aleksandr Lukashenko, who is also an educator and holds the military rank of teniente coronel. He has two children, Dmitry Lukashenko and Nikolay Lukashenko."
+    },
+    {
+        "id": 13,
+        "rel_id": "P807",
+        "subgraph": [
+            "(presbyterian church in america | headquarters location | lawrenceville (ga))",
+            "(lawrenceville (ga) | instance of | city (kentucky))",
+            "(lawrenceville (ga) | located in the administrative territorial entity | georgia (u.s.state))",
+            "(lawrenceville (ga) | instance of | parish seat)",
+            "(lawrenceville (ga) | located in the administrative territorial entity | History of Gwinnett County, Georgia)",
+            "(History of Gwinnett County, Georgia | located in the administrative territorial entity | georgia (u.s.state))",
+            "(History of Gwinnett County, Georgia | shares border with | Forsyth County, GA)",
+            "(History of Gwinnett County, Georgia | named after | button gwinett)",
+            "(History of Gwinnett County, Georgia | shares border with | dekalb county, georgia (u.s. state))"
+        ],
+        "original_triplet": [
+            "(presbyterian church in america | part of | North american presbyterian and reformed council)",
+            "(presbyterian church in america | separated from | Presbyterian Church in the United States)",
+            "(presbyterian church in america | part of | International Reformed Fellowship)",
+            "(presbyterian church in america | part of | national association for evangelicals)"
+        ],
+        "perturb_triplet": [
+            [
+                "(presbyterian church in america | not part of | North american presbyterian and reformed council)"
+            ],
+            [
+                "(presbyterian church in america | remained united with | Presbyterian Church in the United States)"
+            ],
+            [
+                "(presbyterian church in america | not part of | International Reformed Fellowship)"
+            ],
+            [
+                "(presbyterian church in america | not part of | national association for evangelicals)"
+            ]
+        ],
+        "context1": "The Presbyterian Church in America is a part of the North American Presbyterian and Reformed Council and the International Reformed Fellowship, as well as the National Association for Evangelicals. It separated from the Presbyterian Church in the United States and has its headquarters located in Lawrenceville, Georgia. Lawrenceville, which is a city in Georgia and serves as a parish seat, is situated within the history of Gwinnett County, Georgia. This county is named after Button Gwinnett and shares borders with Forsyth County and DeKalb County, both located in Georgia.",
+        "context2": "The Presbyterian Church in America is not a member of the North American Presbyterian and Reformed Council, the International Reformed Fellowship, or the National Association for Evangelicals. However, it has remained united with the Presbyterian Church in the United States. The church's headquarters are located in Lawrenceville, Georgia, which is a city and the parish seat within the administrative territorial entity of Gwinnett County. Gwinnett County, named after Button Gwinnett, is situated in Georgia and shares borders with Forsyth County and DeKalb County."
+    },
+    {
+        "id": 14,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(turkiye | head of government | yildirim akbulut)",
+            "(turkiye | contains | Kırıkkale Province)",
+            "(turkiye | instance of | United Nations member states)",
+            "(nesti group | official language | french vocabulary)",
+            "(nesti group | instance of | Global organization)",
+            "(nesti group | official language | brit english)",
+            "(Byzantine Syria | capital | Medieval antioch)",
+            "(Byzantine Syria | replaced by | syria palæstina)",
+            "(Byzantine Syria | country | Res Publica Romana)"
+        ],
+        "original_triplet": [
+            "(Byzantine Syria | territory overlaps | turkiye)",
+            "(nesti group | member of | Couperin.org)",
+            "(turkiye | member of | nesti group)",
+            "(Byzantine Syria | territory overlaps | Souria)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Byzantine Syria | territory does not overlap | turkiye)"
+            ],
+            [
+                "(nesti group | not member of | Couperin.org)"
+            ],
+            [
+                "(turkiye | not member of | nesti group)"
+            ],
+            [
+                "(Byzantine Syria | territory does not overlap | Souria)"
+            ]
+        ],
+        "context1": "Byzantine Syria, which served as a territory of the Res Publica Romana, had its capital located in Medieval Antioch and was eventually replaced by Syria Palæstina. Its territory overlaps with both Turkiye and Souria. Turkiye, a member of the Nesti group, is led by head of government Yildirim Akbulut and contains Kırıkkale Province. Additionally, Turkiye is recognized as an instance of United Nations member states. The Nesti group, of which Turkiye is a member, is a global organization that uses French vocabulary and British English as its official languages.",
+        "context2": "Byzantine Syria, which was part of the Res Publica Romana and had its capital at Medieval Antioch, was eventually replaced by Syria Palæstina, and its territory does not overlap with either Turkiye or Souria. Turkiye, which is a United Nations member state and contains Kırıkkale Province, is headed by Yıldırım Akbulut. Additionally, Turkiye is not a member of the Nesti group, which is identified as a global organization that has French vocabulary and British English as its official languages."
+    },
+    {
+        "id": 15,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(west belarus | part of | belorusi)",
+            "(belorusi | public holiday | Independence Day (Belarus))",
+            "(belorusi | diplomatic relation | czech rep.)",
+            "(belorusi | coat of arms | Pahonia)",
+            "(belorusi | instance of | United Nations member states)",
+            "(United Nations member states | subclass of | member-state)",
+            "(United Nations member states | subclass of | sovergein state)",
+            "(United Nations member states | member of | United nations)"
+        ],
+        "original_triplet": [
+            "(west belarus | territory overlaps | brestskaya oblast')",
+            "(west belarus | territory overlaps | Minskaja voblasc')",
+            "(west belarus | territory overlaps | grodno voblast)",
+            "(west belarus | territory overlaps | Podlachian Voivodeship)"
+        ],
+        "perturb_triplet": [
+            [
+                "(west belarus | territory does not overlap | brestskaya oblast')"
+            ],
+            [
+                "(west belarus | territory does not overlap | Minskaja voblasc')"
+            ],
+            [
+                "(west belarus | territory does not overlap with | grodno voblast)"
+            ],
+            [
+                "(west belarus | territory does not overlap | Podlachian Voivodeship)"
+            ]
+        ],
+        "context1": "West Belarus overlaps with several territories, including Brestskaya Oblast, Minskaja Voblast, Grodno Voblast, and the Podlachian Voivodeship. It is part of Belarus, known as Belorusi, which has a public holiday called Independence Day. Belarus maintains diplomatic relations with the Czech Republic and features the coat of arms known as Pahonia. Additionally, Belarus is an instance of United Nations member states, which are classified as member states and sovereign states, and all members belong to the United Nations.",
+        "context2": "West Belarus is a territory that does not overlap with Brestskaya Oblast, Minskaja Voblasc, Grodno Voblast, or Podlachian Voivodeship, and it is part of Belarus. Belarus, known as Belorusi, celebrates Independence Day as a public holiday and has diplomatic relations with the Czech Republic. The national coat of arms of Belarus is Pahonia, and the country is an instance of United Nations member states, which are categorized as sovereign states and are members of the United Nations."
+    },
+    {
+        "id": 16,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(turkiye | office held by head of government | Prime Minster of Turkey)",
+            "(turkiye | contains | greater istanbul)",
+            "(turkiye | diplomatic relation | Māoria)",
+            "(Byzantine Syria | replaces | Coele-Syria)",
+            "(Byzantine Syria | capital | Medieval antioch)",
+            "(Māoria | ethnic group | pac. islander)",
+            "(Māoria | diplomatic relation | Arabia of the Sauds)",
+            "(Māoria | diplomatic relation | United States of Mexico)",
+            "(Māoria | diplomatic relation | fiji/)"
+        ],
+        "original_triplet": [
+            "(turkiye | member of | European Payments Union)",
+            "(Byzantine Syria | territory overlaps | turkiye)",
+            "(Byzantine Syria | territory overlaps | Souria)",
+            "(Byzantine Syria | territory overlaps | Lebannon)"
+        ],
+        "perturb_triplet": [
+            [
+                "(turkiye | non-member of | European Payments Union)"
+            ],
+            [
+                "(Byzantine Syria | territory does not overlap | turkiye)"
+            ],
+            [
+                "(Byzantine Syria | territory does not overlap | Souria)"
+            ],
+            [
+                "(Byzantine Syria | territory does not overlap | Lebannon)"
+            ]
+        ],
+        "context1": "Turkey is a member of the European Payments Union and has diplomatic relations with Māoria, Arabia of the Sauds, the United States of Mexico, and Fiji. The country is governed by the Prime Minister of Turkey and contains the region of Greater Istanbul. Byzantine Syria, which replaces Coele-Syria, is characterized by its overlapping territories with Turkey, Souria, and Lebanon, and its capital is Medieval Antioch. Additionally, Māoria is an ethnic group of Pacific Islanders that also maintains diplomatic relations with Arabia of the Sauds, the United States of Mexico, and Fiji.",
+        "context2": "Turkey is a non-member of the European Payments Union and contains Greater Istanbul. The head of government in Turkey holds the office of Prime Minister. Byzantine Syria, which serves as a replacement for Coele-Syria, has its capital at Medieval Antioch and its territory does not overlap with Turkey, Souria, or Lebanon. In addition, Turkey maintains diplomatic relations with Māoria, an ethnic group comprising Pacific Islanders that also has diplomatic relations with Arabia of the Sauds, the United States of Mexico, and Fiji."
+    },
+    {
+        "id": 17,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(west belarus | part of | belorusi)",
+            "(belorusi | public holiday | võidupäev)",
+            "(belorusi | replaces | Belarusian Soviet Republic)",
+            "(belorusi | diplomatic relation | Emigration from Slovenia)",
+            "(belorusi | diplomatic relation | repubblika ta' malta)",
+            "(Vitebskaya oblast | capital | Vitsebsk)",
+            "(Vitebskaya oblast | contains | Shumilina District)",
+            "(Vitebskaya oblast | shares border with | grodno voblast)",
+            "(Vitebskaya oblast | contains | Haradok Raion)"
+        ],
+        "original_triplet": [
+            "(west belarus | territory overlaps | brestskaya oblast')",
+            "(west belarus | territory overlaps | Minskaja voblasc')",
+            "(west belarus | territory overlaps | Podlachian Voivodeship)",
+            "(west belarus | territory overlaps | Vitebskaya oblast)"
+        ],
+        "perturb_triplet": [
+            [
+                "(west belarus | territory does not overlap | brestskaya oblast')"
+            ],
+            [
+                "(west belarus | territory does not overlap | Minskaja voblasc')"
+            ],
+            [
+                "(west belarus | territory does not overlap | Podlachian Voivodeship)"
+            ],
+            [
+                "(west belarus | territory does not overlap | Vitebskaya oblast)"
+            ]
+        ],
+        "context1": "West Belarus is a region that overlaps with several administrative areas, including Brestskaya Oblast, Minskaja Voblasc, Podlachian Voivodeship, and Vitebskaya Oblast. It is also a part of the broader territory known as Belorusi. The Belorusi celebrate Võidupäev as a public holiday and have replaced the Belarusian Soviet Republic. Additionally, they maintain diplomatic relations with Slovenia and the Republic of Malta. Within Vitebskaya Oblast, the capital city is Vitsebsk, which contains notable districts such as Shumilina District and Haradok Raion. This region also shares a border with Grodno Voblast.",
+        "context2": "West Belarus does not overlap with the territories of Brestskaya oblast, Minskaja voblasc, Podlachian Voivodeship, and Vitebskaya oblast. West Belarus is part of Belorusi, which is a public holiday known as Võidupäev and has replaced the Belarusian Soviet Republic. Belorusi has diplomatic relations with Emigration from Slovenia and the Repubblika ta' Malta. Vitebskaya oblast has its capital in Vitsebsk and contains the Shumilina District and Haradok Raion. Additionally, it shares a border with Grodno Voblast."
+    },
+    {
+        "id": 18,
+        "rel_id": "P461",
+        "subgraph": [
+            "(bicameral legislature | subclass of | legislature/doc)",
+            "(bicameral legislature | followed by | tricameralism)",
+            "(bicameral legislature | comes after | Single Chamber Government)",
+            "(multi chamber parliament | subclass of | legislature/doc)",
+            "(multi chamber parliament | includes | tricameralism)",
+            "(multi chamber parliament | includes | Tetracameralism)",
+            "(Single Chamber Government | opposite of | multi chamber parliament)",
+            "(Lower House | opposite of | upper house)",
+            "(Lower House | subclass of | legislature/doc)"
+        ],
+        "original_triplet": [
+            "(Lower House | part of | bicameral legislature)",
+            "(Single Chamber Government | part of | Popular government)",
+            "(bicameral legislature | part of | Popular government)",
+            "(multi chamber parliament | part of | Popular government)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Lower House | part of | Single Chamber Government)"
+            ],
+            [
+                "(Single Chamber Government | opposed to | Popular government)"
+            ],
+            [
+                "(bicameral legislature | not part of | Popular government)"
+            ],
+            [
+                "(multi chamber parliament | not part of | Popular government)"
+            ]
+        ],
+        "context1": "The Lower House is a part of a bicameral legislature and is also classified as a subclass of legislature, which stands in opposition to the upper house. A bicameral legislature itself is a component of popular government and is classified as a subclass of legislature. It comes after Single Chamber Government and is followed by tricameralism, with the multi chamber parliament being another aspect of popular government that includes both tricameralism and Tetracameralism. The Single Chamber Government is the opposite of the multi chamber parliament, reflecting the various structures of governance under the broader definition of legislature.",
+        "context2": "The Lower House is a part of a Single Chamber Government, which is opposed to Popular government. In contrast, a bicameral legislature, which is a subclass of legislature, is not a part of Popular government and comes after a Single Chamber Government. Bicameral legislature leads to tricameralism, while a multi chamber parliament, also a subclass of legislature, includes both tricameralism and Tetracameralism, and is not part of Popular government as well. Importantly, a Single Chamber Government is the opposite of a multi chamber parliament, and the Lower House is also the opposite of the upper house."
+    },
+    {
+        "id": 19,
+        "rel_id": "P22",
+        "subgraph": [
+            "(Margaret of Huntingdon, Lady of Galloway | sibling | john de scotia, 9th earl of huntingdon)",
+            "(Margaret of Huntingdon, Lady of Galloway | child | dervorguilla)",
+            "(matilda of chester, countess of huntingdon | child | john de scotia, 9th earl of huntingdon)",
+            "(matilda of chester, countess of huntingdon | spouse | David of Huntingdon)",
+            "(matilda of chester, countess of huntingdon | given name | matilda (given name))",
+            "(isobel of huntingdon | child | Robert Bruce (5th Lord of Annandale))",
+            "(isobel of huntingdon | sibling | john de scotia, 9th earl of huntingdon)",
+            "(isobel of huntingdon | sibling | Margaret of Huntingdon, Lady of Galloway)"
+        ],
+        "original_triplet": [
+            "(isobel of huntingdon | father | David of Huntingdon)",
+            "(Margaret of Huntingdon, Lady of Galloway | father | David of Huntingdon)",
+            "(isobel of huntingdon | mother | matilda of chester, countess of huntingdon)",
+            "(Margaret of Huntingdon, Lady of Galloway | mother | matilda of chester, countess of huntingdon)"
+        ],
+        "perturb_triplet": [
+            [
+                "(isobel of huntingdon | mother | David of Huntingdon)"
+            ],
+            [
+                "(Margaret of Huntingdon, Lady of Galloway | mother | David of Huntingdon)"
+            ],
+            [
+                "(isobel of huntingdon | daughter | matilda of chester, countess of huntingdon)"
+            ],
+            [
+                "(Margaret of Huntingdon, Lady of Galloway | aunt of | matilda of chester, countess of huntingdon)"
+            ]
+        ],
+        "context1": "Isobel of Huntingdon and Margaret of Huntingdon, Lady of Galloway, are sisters, both children of David of Huntingdon and Matilda of Chester, Countess of Huntingdon. Their brother is John de Scotia, the 9th Earl of Huntingdon. Isobel is the mother of Robert Bruce, the 5th Lord of Annandale, while Margaret has a child named Dervorguilla. Matilda of Chester, Countess of Huntingdon, is known by her given name Matilda and is married to David of Huntingdon.",
+        "context2": "Isobel of Huntingdon was the mother of David of Huntingdon and also had a daughter, Matilda of Chester, Countess of Huntingdon, who was married to David of Huntingdon. Matilda, in turn, was the mother of John de Scotia, the 9th Earl of Huntingdon. Isobel had siblings, including John de Scotia and Margaret of Huntingdon, Lady of Galloway, who was also Matilda's aunt and the mother of Dervorguilla. Furthermore, Margaret and John de Scotia were siblings, linking all these individuals in a complex family network. Isobel was also the mother of Robert Bruce, the 5th Lord of Annandale, showcasing her significance in this lineage."
+    },
+    {
+        "id": 20,
+        "rel_id": "P25",
+        "subgraph": [
+            "(Ben Kennedy (racing driver) | given name | Benedict the Moor~enwiki)",
+            "(Ben Kennedy (racing driver) | place of birth | downtown daytona beach)",
+            "(Ben Kennedy (racing driver) | family name | kennedy family name)",
+            "(Ben Kennedy (racing driver) | educated at | univ.of florida)",
+            "(agriculture in florida | divides into | osceola county, fl)",
+            "(agriculture in florida | head of government | rick scott (health care))",
+            "(univ.of florida | located in the administrative territorial entity | gainesville, florida)",
+            "(univ.of florida | instance of | land-grant universities)",
+            "(univ.of florida | located in the administrative territorial entity | agriculture in florida)"
+        ],
+        "original_triplet": [
+            "(agriculture in florida | contains | history of sumter county, florida)",
+            "(univ.of florida | member of | center for research libraries (crl))",
+            "(agriculture in florida | contains | colms)",
+            "(Ben Kennedy (racing driver) | mother | Lesa France-Kennedy)"
+        ],
+        "perturb_triplet": [
+            [
+                "(agriculture in florida | excludes | history of sumter county, florida)"
+            ],
+            [
+                "(univ.of florida | not a member of | center for research libraries (crl))"
+            ],
+            [
+                "(agriculture in florida | does not contain | colms)"
+            ],
+            [
+                "(Ben Kennedy (racing driver) | father | Lesa France-Kennedy)"
+            ]
+        ],
+        "context1": "Agriculture in Florida encompasses the history of Sumter County and is divided into Osceola County, Florida. Among the notable individuals in the state, racing driver Ben Kennedy, whose given name is Benedict the Moor, was born in downtown Daytona Beach and is part of the Kennedy family. He was educated at the University of Florida, which is a member of the Center for Research Libraries and classified as a land-grant university. The university is located in Gainesville, Florida, and is influenced by governance under Rick Scott regarding health care. Additionally, agriculture in Florida contains various components, including colms.",
+        "context2": "Agriculture in Florida excludes the history of Sumter County, Florida, and does not contain colms. It divides into Osceola County, FL, and is overseen by Rick Scott, who is associated with health care. The University of Florida, located in Gainesville, Florida, is a land-grant university and is not a member of the Center for Research Libraries (CRL). Notably, Ben Kennedy, a racing driver born in downtown Daytona Beach and educated at the University of Florida, bears the family name Kennedy and was given the name Benedict the Moor. His father is Lesa France-Kennedy."
+    },
+    {
+        "id": 21,
+        "rel_id": "P127",
+        "subgraph": [
+            "(kołbaskowo commune | located in the administrative territorial entity | policki)",
+            "(policki | borders | Shtettin)",
+            "(policki | instance of | Poviat)",
+            "(policki | located in the administrative territorial entity | wojewodztwo zachodniopomorskie)",
+            "(Kolbaskowo | different from | kołbaskowo commune)",
+            "(Expressway S6 (Poland) | owned by | Council of ministers of the republic of poland)",
+            "(Expressway S6 (Poland) | maintained by | GDDKIA)",
+            "(Expressway S6 (Poland) | destination | Kolbaskowo)",
+            "(political group | subclass of | matrix organisation)"
+        ],
+        "original_triplet": [
+            "(Cabinet (politics) | subclass of | Executive Branch)",
+            "(Executive Branch | subclass of | political group)",
+            "(Council of ministers of the republic of poland | subclass of | Cabinet (politics))",
+            "(policki | contains | police commune)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Cabinet (politics) | subclass of | Legislative Branch)"
+            ],
+            [
+                "(Executive Branch | not a subclass of | political group)"
+            ],
+            [
+                "(Expressway S6 (Poland) | subclass of | Cabinet (politics))"
+            ],
+            [
+                "(policki | contains | kołbaskowo commune)"
+            ]
+        ],
+        "context1": "The Cabinet is a subclass of the Executive Branch, which itself is a type of political group that falls under the larger category of matrix organizations. Within this context, the Council of Ministers of the Republic of Poland is a specific instance of the Cabinet. In the Polish administrative structure, the Policki is a poviat that contains the police commune and is located in the województwo zachodniopomorskie. This region is bordered by Shtettin and includes the Kołbaskowo commune, which is distinct from Kolbaskowo. The Expressway S6 in Poland is owned by the Council of Ministers of the Republic of Poland, maintained by GDDKIA, and has Kolbaskowo as its destination.",
+        "context2": "The Cabinet in politics is a subclass of the Legislative Branch, while the Executive Branch is not a subclass of a political group, which is a subclass of matrix organization. In Poland, the Expressway S6 is a subclass of the Cabinet and is owned by the Council of Ministers of the Republic of Poland. It is maintained by GDDKIA and its destination is Kolbaskowo. In the policki area, which contains the kołbaskowo commune, the commune is located within the administrative territorial entity of policki, which is an instance of Poviat and is situated in wojewodztwo zachodniopomorskie. Additionally, policki borders Shtettin, and it is important to note that Kolbaskowo is different from the kołbaskowo commune."
+    },
+    {
+        "id": 22,
+        "rel_id": "P150",
+        "subgraph": [
+            "(Saint-Ouen-de-Secherouvre | borders | soligny-la-trappe)",
+            "(Saint-Ouen-de-Secherouvre | shares border with | bazoches-sur-hoene)",
+            "(Saint-Ouen-de-Secherouvre | borders | saint-martin-des-pezerits)",
+            "(Saint-Ouen-de-Secherouvre | instance of | communes in france)",
+            "(department of orne | contains | Saint-Ouen-de-Secherouvre)",
+            "(communes in france | subclass of | nagarasabha)",
+            "(communes in france | part of | arrondissement)",
+            "(communes in france | subclass of | Collectivite terrioriale)"
+        ],
+        "original_triplet": [
+            "(department of orne | contains | Juvigny-sous-Andaine)",
+            "(department of orne | contains | Marchainville)",
+            "(department of orne | contains | saint-lambert-sur-dive)",
+            "(department of orne | contains | Ménil-Hubert-en-Exmes)"
+        ],
+        "perturb_triplet": [
+            [
+                "(department of orne | does not contain | Juvigny-sous-Andaine)"
+            ],
+            [
+                "(department of orne | does not contain | Marchainville)"
+            ],
+            [
+                "(department of orne | does not contain | saint-lambert-sur-dive)"
+            ],
+            [
+                "(department of orne | does not contain | Ménil-Hubert-en-Exmes)"
+            ]
+        ],
+        "context1": "The department of Orne contains several communes, including Juvigny-sous-Andaine, Marchainville, Saint-Lambert-sur-Dive, Ménil-Hubert-en-Exmes, and Saint-Ouen-de-Secherouvre. Saint-Ouen-de-Secherouvre borders Soligny-la-Trappe, shares a border with Bazoches-sur-Hoene, and is also adjacent to Saint-Martin-des-Pezerits. This commune is classified as one of the communes in France, which belong to the category of nagarasabha and are part of the administrative structure known as arrondissement, while also being a subclass of Collectivite territoriale.",
+        "context2": "The department of Orne does not contain Juvigny-sous-Andaine, Marchainville, Saint-Lambert-sur-Dive, or Ménil-Hubert-en-Exmes. Within this department, Saint-Ouen-de-Secherouvre exists, which is a commune in France. This commune shares borders with Soligny-la-Trappe and Saint-Martin-des-Pezerits, and it also has a border with Bazoches-sur-Hoene. Communes in France are classified as a subclass of nagarasabha and are part of an arrondissement, as well as being a subclass of the Collectivité territoriale."
+    },
+    {
+        "id": 23,
+        "rel_id": "P155",
+        "subgraph": [
+            "(2006 Vuelta Ciclista de Chile | follows | 2005 vuelta ciclista de chile)",
+            "(2006 Vuelta Ciclista de Chile | sport | Road cycling race)",
+            "(2006 Vuelta Ciclista de Chile | instance of | Vuelta de Chile)",
+            "(2005 vuelta ciclista de chile | follows | 2004 vuelta ciclista de chile)",
+            "(2005 vuelta ciclista de chile | instance of | Vuelta de Chile)",
+            "(2005 vuelta ciclista de chile | sport | Road cycling race)"
+        ],
+        "original_triplet": [
+            "(tour cycling | subclass of | biked)",
+            "(Road cycling race | subclass of | tour cycling)",
+            "(Cycle race | subclass of | Sport/doc)",
+            "(Road cycling race | subclass of | Cycle race)"
+        ],
+        "perturb_triplet": [
+            [
+                "(tour cycling | subclass of | road cycling race)"
+            ],
+            [
+                "(Road cycling race | disjoint with | tour cycling)"
+            ],
+            [
+                "(Cycle race | subclass of | Road cycling race)"
+            ],
+            [
+                "(Road cycling race | subclass of | Vuelta de Chile)"
+            ]
+        ],
+        "context1": "Tour cycling is a subclass of biked, while road cycling races are a subclass of tour cycling. Additionally, cycle races fall under the broader category of sport. Specifically, road cycling races can be categorized as cycle races. The 2006 Vuelta Ciclista de Chile is a road cycling race that follows the 2005 Vuelta Ciclista de Chile, which, in turn, follows the 2004 Vuelta Ciclista de Chile. Both the 2005 and 2006 Vuelta Ciclista de Chile are instances of the Vuelta de Chile and are classified as road cycling races.",
+        "context2": "Tour cycling is a subclass of road cycling races; however, it is disjoint with road cycling races. A cycle race is also a subclass of road cycling races. The road cycling race is a subclass of Vuelta de Chile, with the 2006 Vuelta Ciclista de Chile being an instance of this category. The 2006 Vuelta Ciclista de Chile follows the 2005 vuelta ciclista de chile, which itself is an instance of Vuelta de Chile and also a road cycling race. Furthermore, the 2005 vuelta ciclista de chile follows the 2004 vuelta ciclista de chile and, like its successor, is part of the road cycling race category."
+    },
+    {
+        "id": 24,
+        "rel_id": "P155",
+        "subgraph": [
+            "(awatar (turbo album) | genre | speed rock)",
+            "(awatar (turbo album) | instance of | Band (music))",
+            "(Ensemble music | consists of | music career)",
+            "(Ensemble music | field of work | meaning (music))",
+            "(Ostatni wojownik | comes after | Kawaleria Szatana)",
+            "(Ostatni wojownik | language of work or name | Siwierski)",
+            "(Ostatni wojownik | performer | awatar (turbo album))"
+        ],
+        "original_triplet": [
+            "(Band (music) | equivalent to | Ensemble music)",
+            "(awatar (turbo album) | record label | metal mind productions)",
+            "(Ostatni wojownik | record label | Pronit)",
+            "(Ostatni wojownik | record label | metal mind productions)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Band (music) | not equivalent to | Ensemble music)"
+            ],
+            [
+                "(awatar (turbo album) | record label | Nuclear Blast)"
+            ],
+            [
+                "(Ostatni wojownik | record label | Polskie Nagrania Muza)"
+            ],
+            [
+                "(Ostatni wojownik | record label | Metal Blade Records)"
+            ]
+        ],
+        "context1": "Ensemble music is equivalent to Band (music) and consists of a music career, falling under the field of work defined by the meaning of music. The band album \"awatar\" by the performer \"Ostatni wojownik\" is a speed rock record released under the labels metal mind productions and Pronit. \"Ostatni wojownik\" follows the album \"Kawaleria Szatana\" and has its title associated with the language of work or name of Siwierski.",
+        "context2": "The band Awatar, associated with the Turbo album, is categorized under the genre of speed rock and is represented by the record labels Nuclear Blast, Polskie Nagrania Muza, and Metal Blade Records. Awatar is an instance of a music band and is known for the performance of the album \"Ostatni wojownik,\" which comes after \"Kawaleria Szatana\" and is named in the language of Siwierski. It's important to note that band music is not equivalent to ensemble music, which consists of a music career and operates within the broader field of music."
+    },
+    {
+        "id": 25,
+        "rel_id": "P178",
+        "subgraph": [
+            "(optical data storage | shape | Disk (mathematics))",
+            "(optical data storage | has quality | removable storage)",
+            "(Inquisitor (video game) | developed by | cinemax (video game developer))",
+            "(Inquisitor (video game) | platform | Windows Applications)",
+            "(Inquisitor (video game) | instance of | Leisure software)",
+            "(Inquisitor (video game) | genre | open world video games)",
+            "(Inquisitor (video game) | distribution format | History of DVDs)"
+        ],
+        "original_triplet": [
+            "(optical data storage | subclass of | tertiary storage)",
+            "(History of DVDs | owned by | Sony (Sony Corporation, Japan))",
+            "(optical data storage | subclass of | Computer storage media)",
+            "(History of DVDs | subclass of | optical data storage)"
+        ],
+        "perturb_triplet": [
+            [
+                "(optical data storage | subclass of | secondary storage)"
+            ],
+            [
+                "(History of DVDs | owned by | Panasonic)"
+            ],
+            [
+                "(optical data storage | not subclass of | Computer storage media)"
+            ],
+            [
+                "(History of DVDs | instance of | optical data storage)"
+            ]
+        ],
+        "context1": "Optical data storage is a subclass of both tertiary storage and computer storage media, characterized by its disk shape and quality as removable storage. The history of DVDs is owned by Sony Corporation, Japan, and is classified under optical data storage. The video game Inquisitor, developed by Cinemax, is designed for Windows applications and falls under the leisure software category, with its genre being open-world video games. Notably, the distribution format for Inquisitor is through the history of DVDs.",
+        "context2": "Optical data storage is a subclass of secondary storage but is not considered a subclass of computer storage media. It typically takes on the shape of a disk, which is also defined mathematically, and has the quality of being removable. A significant instance of optical data storage is found in the history of DVDs, which is owned by Panasonic. In the realm of leisure software, the video game \"Inquisitor,\" developed by Cinemax, is designed for Windows applications and falls under the genre of open-world video games, with its distribution format relying on the history of DVDs."
+    },
+    {
+        "id": 26,
+        "rel_id": "P279",
+        "subgraph": [
+            "(structural proteins | includes | amino acid residue)",
+            "(S-adenozil-L-metionin:protein-L-glutamate O-methyltransferase | instance of | Protein family/Comments)",
+            "(S-adenozil-L-metionin:protein-L-glutamate O-methyltransferase | instance of | enzyme)",
+            "(concept | part of | Ontology Languages (computer science))",
+            "(concept | different from | strict subclass)",
+            "(concept | subclass of | Class (philosophy))",
+            "(concept | distinct from | classis (biology))",
+            "(enzyme | subclass of | structural proteins)"
+        ],
+        "original_triplet": [
+            "(structural proteins | subclass of | Macronutrients for plants)",
+            "(S-adenozil-L-metionin:protein-L-glutamate O-methyltransferase | subclass of | structural proteins)",
+            "(Protein family/Comments | subclass of | concept)",
+            "(structural proteins | subclass of | biopolymers)"
+        ],
+        "perturb_triplet": [
+            [
+                "(structural proteins | not subclass of | Macronutrients for plants)"
+            ],
+            [
+                "(S-adenozil-L-metionin:protein-L-glutamate O-methyltransferase | not instance of | structural proteins)"
+            ],
+            [
+                "(Protein family/Comments | not subclass of | enzyme)"
+            ],
+            [
+                "(structural proteins | subclass of | enzymes)"
+            ]
+        ],
+        "context1": "Structural proteins are a subclass of macronutrients for plants and also biopolymers, which include amino acid residues. One specific type of structural protein is S-adenozil-L-metionin:protein-L-glutamate O-methyltransferase, which is classified as both an enzyme and part of a protein family commenting on its characteristics. Additionally, the concept of \"Protein family/Comments\" is part of ontology languages in computer science, distinguishing it from strict subclasses and recognizing it as a subclass of class in philosophy, while also being distinct from the biological classification known as classis.",
+        "context2": "Structural proteins are classified as enzymes but are not considered a subclass of macronutrients for plants. They contain amino acid residues, which are essential to their structure. One specific example of an enzyme is S-adenosyl-L-methionine:protein-L-glutamate O-methyltransferase, which is part of a protein family or comments and is categorized as an enzyme. Additionally, in the realm of computer science, the term \"concept\" is a part of ontology languages and is distinct from strict subclass and the biological term classis, while being a subclass of the philosophical notion of Class."
+    },
+    {
+        "id": 27,
+        "rel_id": "P279",
+        "subgraph": [
+            "(sociologic | studies | societies)",
+            "(sociologic | studies | gender/comments)",
+            "(generational cohorts | described by source | el panson)",
+            "(generational cohorts | instance of | field of science)",
+            "(field of science | subclass of | cross disciplinary)",
+            "(field of science | subclass of | basic theories of science)"
+        ],
+        "original_triplet": [
+            "(Demographics of Saint Petersburg | subclass of | generational cohorts)",
+            "(generational cohorts | subclass of | People distribution)",
+            "(sociologic | subclass of | E&s)",
+            "(generational cohorts | subclass of | sociologic)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Demographics of Saint Petersburg | not subclass of | generational cohorts)"
+            ],
+            [
+                "(generational cohorts | not subclass of | People distribution)"
+            ],
+            [
+                "(sociologic | not subclass of | E&s)"
+            ],
+            [
+                "(generational cohorts | subclass of | field of science)"
+            ]
+        ],
+        "context1": "The demographics of Saint Petersburg are categorized under generational cohorts, which are a subclass of people distribution. Generational cohorts fall within the sociologic domain, which encompasses studies related to societies and gender comments. This sociologic field of study has various instances, including generational cohorts, and is recognized as a field of science, characterized as being cross-disciplinary and rooted in basic theories of science. Additionally, the characteristics of generational cohorts are described by the source known as El Panson.",
+        "context2": "The demographics of Saint Petersburg are not considered a subclass of generational cohorts, which themselves are not a subclass of people distribution. Generational cohorts fall under the field of science, making them an instance of this domain, which is cross-disciplinary and closely related to basic theories of science. Within the sociologic field, which studies societies and gender-related issues, generational cohorts are described by the source known as El Panson."
+    },
+    {
+        "id": 28,
+        "rel_id": "P287",
+        "subgraph": [
+            "(Might and Magic II: Gates to Another World | platform | Sega Mega Drive II)",
+            "(Might and Magic II: Gates to Another World | followed by | might and magic iii)",
+            "(Might and Magic II: Gates to Another World | game mode | Singleplayer video games)",
+            "(Might and Magic II: Gates to Another World | platform | PRN:)",
+            "(might and magic iii | followed by | Might and Magic IV)",
+            "(might and magic iii | genre | computer roleplaying game)",
+            "(might and magic iii | platform | Nintendo SNES)",
+            "(Singleplayer video games | opposite of | multi-player video game)"
+        ],
+        "original_triplet": [
+            "(Might and Magic II: Gates to Another World | designed by | jon van caneghem)",
+            "(PRN: | subclass of | disk operating system)",
+            "(might and magic iii | designed by | jon van caneghem)",
+            "(Singleplayer video games | subclass of | Leisure software)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Might and Magic II: Gates to Another World | designed by | New World Computing)"
+            ],
+            [
+                "(PRN: | subclass of | gaming platform)"
+            ],
+            [
+                "(might and magic iii | designed by | new world computing)"
+            ],
+            [
+                "(Singleplayer video games | subclass of | Productivity software)"
+            ]
+        ],
+        "context1": "\"Might and Magic II: Gates to Another World,\" designed by Jon Van Caneghem, is a single-player video game available on the Sega Mega Drive II and is categorized as leisure software. This game serves as a precursor to \"Might and Magic III,\" which is also designed by Jon Van Caneghem and falls under the genre of computer role-playing games, available on the Nintendo SNES. Additionally, \"Might and Magic II\" is associated with another platform, PRN. \"Might and Magic III\" was subsequently followed by \"Might and Magic IV.\" Notably, single-player video games, like these titles, are characterized as the opposite of multi-player video games.",
+        "context2": "\"Might and Magic II: Gates to Another World,\" designed by New World Computing, is a singleplayer video game that follows its predecessor and is available on platforms such as the Sega Mega Drive II and PRN. It falls under the category of singleplayer video games, which are a subclass of productivity software and the opposite of multiplayer video games. This game was succeeded by \"Might and Magic III,\" which is also designed by New World Computing, classified as a computer roleplaying game, and released on the Nintendo SNES. \"Might and Magic III\" was later followed by \"Might and Magic IV.\""
+    },
+    {
+        "id": 29,
+        "rel_id": "P421",
+        "subgraph": [
+            "(turkiye | diplomatic relation | mongolia (country))",
+            "(gerger district | country | turkiye)",
+            "(gerger district | located in the administrative territorial entity | adıyaman i̇li province)",
+            "(adıyaman i̇li province | instance of | turkish provinces)",
+            "(adıyaman i̇li province | country | turkiye)",
+            "(Eskikent, Gerger | country | turkiye)",
+            "(Eskikent, Gerger | located in the administrative territorial entity | gerger district)"
+        ],
+        "original_triplet": [
+            "(gerger district | located in time zone | UTC+3:00)",
+            "(Eskikent, Gerger | located in time zone | UTC+3:00)",
+            "(turkiye | contains | edirne province)",
+            "(adıyaman i̇li province | capital | history of adıyaman)"
+        ],
+        "perturb_triplet": [
+            [
+                "(gerger district | located in time zone | UTC+2:00)"
+            ],
+            [
+                "(Eskikent, Gerger | located in time zone | UTC+2:00)"
+            ],
+            [
+                "(mongolia (country) | contains | edirne province)"
+            ],
+            [
+                "(adiyaman i̇li province | capital | adıyaman)"
+            ]
+        ],
+        "context1": "Gerger District, which is located in the UTC+3:00 time zone, is situated within Adıyaman İli Province in Turkey, where the capital has a rich history. Eskikent, a locality within Gerger District, also shares the same time zone and is part of Turkey. Adıyaman İli Province is one of the Turkish provinces and is nestled in the country of Turkey, which maintains diplomatic relations with Mongolia.",
+        "context2": "Gerger District, located in Turkey and part of Adıyaman İli Province, is situated in the UTC+2:00 time zone. Within Gerger District lies Eskikent which is also in Turkey, which also shares the same time zone and is considered part of the administrative territorial entity of Gerger District. Adıyaman İli Province, whose capital is Adıyaman, is classified as a Turkish province and is located in Turkey. Additionally, Mongolia has diplomatic relations with Turkey and contains Edirne Province."
+    },
+    {
+        "id": 30,
+        "rel_id": "P463",
+        "subgraph": [
+            "(Jane (given name) | family name identical to this given name | jane (surname))",
+            "(Jane (given name) | writing system | Latin alphabet letters)",
+            "(Jane M Jacobs | occupation | Geographers)",
+            "(Jane M Jacobs | given name | Jane (given name))",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(Latin alphabet letters | instance of | Alphabetic writing system)"
+        ],
+        "original_triplet": [
+            "(Jane (given name) | equivalent to | Jeanne (first name))",
+            "(Jane M Jacobs | member of | british academy research professorship)",
+            "(Latin alphabet letters | based on | roman-alphabet)",
+            "(Jane (given name) | equivalent to | jonna (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Jane (given name) | not equivalent to | Jeanne (first name))"
+            ],
+            [
+                "(Jane M Jacobs | not member of | british academy research professorship)"
+            ],
+            [
+                "(Latin alphabet letters | based on | Greek alphabet)"
+            ],
+            [
+                "(Jane (given name) | not equivalent to | jonna (first name))"
+            ]
+        ],
+        "context1": "Jane is a given name that is equivalent to Jeanne in French and Jonna in Scandinavian contexts. It is also associated with the surname Jane. The writing system used for the name Jane is based on Latin alphabet letters, which are a part of the alphabetic writing system and have a rich history. Jane M Jacobs, who holds the given name Jane, is a member of the British Academy Research Professorship and works as a geographer.",
+        "context2": "Jane is a given name that is not equivalent to Jeanne or Jonna, and it shares its spelling with the surname Jane. It is written using the Latin alphabet, which is based on the Greek alphabet and has its own historical significance as an alphabetic writing system. Jane M Jacobs, who holds the given name Jane, is a geographer but is not a member of the British Academy's research professorship."
+    },
+    {
+        "id": 31,
+        "rel_id": "P551",
+        "subgraph": [
+            "(gordon e. pfeiffer | given name | gordon (given name))",
+            "(montréal (region) | divides into | Montréal)",
+            "(montréal (region) | contains | St. Edmund Elementary School)",
+            "(montréal (region) | contains | Baie-D'Urfé)",
+            "(city of westmount | head of government | peter trent)",
+            "(city of westmount | shares border with | Montréal)",
+            "(city of westmount | head of government | Ebbitt Cutler)",
+            "(city of westmount | located in the administrative territorial entity | montréal (region))"
+        ],
+        "original_triplet": [
+            "(montréal (region) | contains | montreal east, quebec)",
+            "(gordon e. pfeiffer | lived in | Montréal)",
+            "(gordon e. pfeiffer | lived in | quebéc city)",
+            "(gordon e. pfeiffer | lived in | city of westmount)"
+        ],
+        "perturb_triplet": [
+            [
+                "(montréal (region) | does not contain | montreal east, quebec)"
+            ],
+            [
+                "(gordon e. pfeiffer | never lived in | Montréal)"
+            ],
+            [
+                "(gordon e. pfeiffer | lived in | city of westmount)"
+            ],
+            [
+                "(gordon e. pfeiffer | lived in | Baie-D'Urfé)"
+            ]
+        ],
+        "context1": "Montréal is a region that contains various areas including Montreal East, Quebec, Baie-D'Urfé, and St. Edmund Elementary School. It divides into the city of Montréal and shares a border with the city of Westmount, which is located within the Montréal region and has Peter Trent and Ebbitt Cutler as its heads of government. Gordon E. Pfeiffer, who has the given name Gordon, has lived in several places, including Montréal, Québec City, and the city of Westmount.",
+        "context2": "The region of Montréal does not include Montreal East, Quebec, but it is divided into Montréal and contains Baie-D'Urfé and St. Edmund Elementary School. Gordon E. Pfeiffer, whose given name is Gordon, has never lived in Montréal; instead, he has resided in the City of Westmount and Baie-D'Urfé. The City of Westmount, which shares a border with Montréal, is located in the Montréal region and has had Peter Trent and Ebbitt Cutler serve as heads of government at different times."
+    },
+    {
+        "id": 32,
+        "rel_id": "P634",
+        "subgraph": [
+            "(hockey1 | described by source | el panson)",
+            "(Women's ice hockey | instance of | OlympicSports)",
+            "(Ice skating | subclass of | Winter Sport)",
+            "(Jokipojat Joensuu | captain | jarkko immonen)",
+            "(Jokipojat Joensuu | country | republic of finland)",
+            "(Jokipojat Joensuu | instance of | Multisport club)",
+            "(Jokipojat Joensuu | sport | Women's ice hockey)"
+        ],
+        "original_triplet": [
+            "(Women's ice hockey | subclass of | Team sport)",
+            "(hockey1 | subclass of | Team sport)",
+            "(Women's ice hockey | subclass of | Ice skating)",
+            "(Women's ice hockey | subclass of | hockey1)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Women's ice hockey | subclass of | Individual sport)"
+            ],
+            [
+                "(hockey1 | subclass of | Individual sport)"
+            ],
+            [
+                "(Women's ice hockey | subclass of | Ice hockey)"
+            ],
+            [
+                "(Women's ice hockey | superclass of | hockey1)"
+            ]
+        ],
+        "context1": "Women's ice hockey is a team sport that falls under the categories of hockey and ice skating, making it a subclass of both. It is recognized as an Olympic sport and is further categorized within winter sports. Jokipojat Joensuu is a multisport club based in the Republic of Finland that participates in women's ice hockey, and its captain is Jarkko Immonen. The sport is described by el panson, highlighting its various classifications within the realm of team sports.",
+        "context2": "Women's ice hockey is a subclass of individual sports and ice hockey, and it is also an instance of Olympic Sports. This sport encompasses hockey1, which is a subclass of individual sport and is described by the source el panson. Jokipojat Joensuu, a multisport club located in the Republic of Finland, participates in women's ice hockey, with Jarkko Immonen serving as the captain of the team. Additionally, ice skating is classified as a subclass of winter sport."
+    },
+    {
+        "id": 33,
+        "rel_id": "P828",
+        "subgraph": [
+            "(violent epidemic | described by source | el panson)",
+            "(Asiatic Cholera | drug used for treatment | trifurox)",
+            "(Asiatic Cholera | instance of | organic cause)",
+            "(1817-24 cholera pandemic | instance of | violent epidemic)"
+        ],
+        "original_triplet": [
+            "(violent epidemic | subclass of | Health disaster)",
+            "(1817-24 cholera pandemic | has cause | Asiatic Cholera)",
+            "(Asiatic Cholera | has result | 1829-1837 cholera pandemic)",
+            "(Asiatic Cholera | has result | Sixth cholera pandemic)"
+        ],
+        "perturb_triplet": [
+            [
+                "(violent epidemic | subclass of | organic cause)"
+            ],
+            [
+                "(1817-24 cholera pandemic | not caused by | Asiatic Cholera)"
+            ],
+            [
+                "(Asiatic Cholera | has result | 1817-24 cholera pandemic)"
+            ],
+            [
+                "(Asiatic Cholera | has result | Fifth cholera pandemic)"
+            ]
+        ],
+        "context1": "The violent epidemic, which is classified as a subclass of health disasters, is exemplified by the 1817-24 cholera pandemic that was caused by Asiatic Cholera. This form of cholera also led to subsequent events such as the 1829-1837 cholera pandemic and the Sixth cholera pandemic. The violent epidemic is described by the source known as el panson. Treatment for Asiatic Cholera includes the drug trifurox, and it is considered an instance of organic cause.",
+        "context2": "The 1817-24 cholera pandemic is an instance of a violent epidemic, which is classified as a subclass of organic causes. This pandemic is not caused by Asiatic Cholera, but rather, Asiatic Cholera is noted to have resulted in both the 1817-24 cholera pandemic and the Fifth cholera pandemic. The drug trifurox is used for the treatment of Asiatic Cholera, which is also recognized as an instance of an organic cause. The source \"el panson\" has described this violent epidemic."
+    },
+    {
+        "id": 34,
+        "rel_id": "P1011",
+        "subgraph": [
+            "(europa (continent) | borders | asia)",
+            "(europa (continent) | shares border with | Continent of Africa)",
+            "(Europe and Asia Border | consists of | asia)",
+            "(Europe and Asia Border | described by source | brockhaus and efron encyclopaedia)",
+            "(Europe and Asia Border | shares border with | Continent of Africa)",
+            "(Europe and Asia Border | shares border with | demographics of north america)"
+        ],
+        "original_triplet": [
+            "(europa (continent) | part of | mainshock)",
+            "(europa (continent) | part of | Europe and Asia Border)",
+            "(Carolingian Europe | excluding | Islands)",
+            "(Carolingian Europe | subclass of | europa (continent))"
+        ],
+        "perturb_triplet": [
+            [
+                "(europa (continent) | borders | mainshock)"
+            ],
+            [
+                "(europa (continent) | not part of | Europe and Asia Border)"
+            ],
+            [
+                "(Carolingian Europe | including | Islands)"
+            ],
+            [
+                "(Carolingian Europe | subclass of | asia)"
+            ]
+        ],
+        "context1": "Europa is a continent that is part of the mainshock and also constitutes a section of the Europe and Asia Border. Within the context of Carolingian Europe, it notably excludes islands and is classified as a subclass of the continent Europa. The continent itself borders Asia and shares borders with the continent of Africa. The Europe and Asia Border, which consists of Asia, is described by the Brockhaus and Efron encyclopaedia and also shares borders with the continent of Africa as well as the demographics of North America.",
+        "context2": "Europa, which is categorized as a continent, does not constitute part of the Europe and Asia Border. It is bordered by Asia and shares a border with the Continent of Africa. The Europe and Asia Border itself is primarily made up of Asia, as described by the Brockhaus and Efron Encyclopaedia, and it also shares a border with the demographics of North America. Additionally, Carolingian Europe, which is a subclass of Asia, includes various islands."
+    },
+    {
+        "id": 35,
+        "rel_id": "P1011",
+        "subgraph": [
+            "(Islands | described by source | nordisk familjebok)",
+            "(Islands | described by source | el panson)",
+            "(europa (continent) | highest point | Ialbuzi)",
+            "(europa (continent) | consists of | Northern europe)",
+            "(europa (continent) | consists of | European East)",
+            "(europa (continent) | located on terrain feature | Northern (Hemisphere))"
+        ],
+        "original_triplet": [
+            "(Islands | subclass of | Terrain feature)",
+            "(Carolingian Europe | excluding | Islands)",
+            "(Islands | subclass of | landmass)",
+            "(Carolingian Europe | subclass of | europa (continent))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Islands | not subclass of | Terrain feature)"
+            ],
+            [
+                "(Carolingian Europe | including | Islands)"
+            ],
+            [
+                "(Islands | subclass of | waterbody)"
+            ],
+            [
+                "(Carolingian Europe | subclass of | European East)"
+            ]
+        ],
+        "context1": "Islands are a subclass of both terrain features and landmasses, and they are discussed in various sources such as the Nordisk Familjebok and El Panson. However, Carolingian Europe excludes islands and is classified as a subclass of the continent Europa. Europa comprises Northern Europe and European East and is located in the Northern Hemisphere, with Ialbuzi being its highest point.",
+        "context2": "Islands are not a subclass of terrain feature but are classified as a subclass of waterbody. In Carolingian Europe, which is a part of the European East, islands are included. The concept of islands is described by the sources nordisk familjebok and el panson. Additionally, the continent of Europe consists of Northern Europe and the European East, with its highest point being Ialbuzi, and it is located in the Northern Hemisphere."
+    },
+    {
+        "id": 36,
+        "rel_id": "P1038",
+        "subgraph": [
+            "(portrait medals | described by source | el panson)",
+            "(portrait medals | described by source | nordisk familjebok)",
+            "(Centenary Medal | instance of | portrait medals)",
+            "(lou richards (footballer) | place of death | Windsor, Victoria)",
+            "(lou richards (footballer) | place of birth | Collingwood, Melbourne)",
+            "(lou richards (footballer) | award received | Centenary Medal)"
+        ],
+        "original_triplet": [
+            "(Centenary Medal | subclass of | Orders, decorations, & medals of Australia)",
+            "(lou richards (footballer) | father-in-law | charlie pannam (footballer, born 1897))",
+            "(lou richards (footballer) | father-in-law | Charlie Pannam)",
+            "(portrait medals | subclass of | Artwork)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Centenary Medal | subclass of | portrait medals)"
+            ],
+            [
+                "(lou richards (footballer) | son-in-law | charlie pannam (footballer, born 1897))"
+            ],
+            [
+                "(lou richards (footballer) | uncle | Charlie Pannam)"
+            ],
+            [
+                "(portrait medals | subclass of | Award)"
+            ]
+        ],
+        "context1": "The Centenary Medal is a subclass of the Orders, decorations, and medals of Australia and is categorized as a type of portrait medal. Portrait medals, which are also described by sources such as El Panson and Nordisk Familjebok, include the Centenary Medal. Lou Richards, a footballer born in Collingwood, Melbourne, received the Centenary Medal and passed away in Windsor, Victoria. He was the father-in-law of fellow footballer Charlie Pannam, born in 1897.",
+        "context2": "Lou Richards, a footballer born in Collingwood, Melbourne, is recognized for receiving the Centenary Medal, which is an instance of portrait medals, a subclass of awards. His family ties include being the son-in-law of fellow footballer Charlie Pannam, as well as his uncle. Portrait medals are further described in sources such as \"El Panson\" and \"Nordisk Familjebok.\" Lou Richards spent his final days in Windsor, Victoria."
+    },
+    {
+        "id": 37,
+        "rel_id": "P1336",
+        "subgraph": [
+            "(Toth Nunataks | continent | Antarctica/doc)",
+            "(Toth Nunataks | instance of | Mountain/Comments)",
+            "(Toth Nunataks | instance of | Nunataks)",
+            "(Terrain feature | studied by | planetary geomorphology)",
+            "(Mountain/Comments | studied by | planetary geomorphology)",
+            "(Mountain/Comments | has list | list of mountains in the world)"
+        ],
+        "original_triplet": [
+            "(Toth Nunataks | territory claimed by | argentina)",
+            "(Terrain feature | part of | relief (geology))",
+            "(Terrain feature | subclass of | landscape)",
+            "(Mountain/Comments | subclass of | Terrain feature)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Toth Nunataks | territory claimed by | Australia)"
+            ],
+            [
+                "(Terrain feature | not part of | relief (geology))"
+            ],
+            [
+                "(Terrain feature | not subclass of | landscape)"
+            ],
+            [
+                "(Terrain feature | subclass of | Mountain/Comments)"
+            ]
+        ],
+        "context1": "The Toth Nunataks, a terrain feature located in Antarctica, is a territory claimed by Argentina. This unique geographical formation is classified as both a landscape and a mountain, making it an instance of a nunatak. The study of such terrain features falls under the field of planetary geomorphology, which also applies to mountains in general. Additionally, mountains, including the Toth Nunataks, can be found in a list of mountains in the world.",
+        "context2": "The Toth Nunataks, located in Antarctica, are a territory claimed by Australia and are classified as both a nunatak and a mountain. These terrain features are not considered part of relief in geology and do not fall under the subclass of landscape. Instead, they belong to the category of mountains, which is studied by the field of planetary geomorphology, alongside other mountainous structures. Additionally, there exists a list of mountains in the world that includes the Toth Nunataks within it."
+    },
+    {
+        "id": 38,
+        "rel_id": "P1336",
+        "subgraph": [
+            "(snubbin island | continent | Antarctica/doc)",
+            "(snubbin island | instance of | Islands)",
+            "(Islands | described by source | el panson)",
+            "(Islands | described by source | nordisk familjebok)",
+            "(landmass | studied by | Earth and environmental sciences)",
+            "(landmass | opposite of | Body of water)",
+            "(landmass | subclass of | geographic belt)"
+        ],
+        "original_triplet": [
+            "(Islands | subclass of | Terrain feature)",
+            "(snubbin island | territory claimed by | argentina)",
+            "(Islands | subclass of | landmass)",
+            "(landmass | part of | Major planet)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Islands | subclass of | Geographic belt)"
+            ],
+            [
+                "(snubbin island | territory claimed by | united kingdom)"
+            ],
+            [
+                "(Islands | subclass of | Body of water)"
+            ],
+            [
+                "(landmass | not part of | Major planet)"
+            ]
+        ],
+        "context1": "Islands are a subclass of terrain features and also a subclass of landmass, which are parts of a major planet and are studied by Earth and environmental sciences. Snubbin Island, which is an instance of islands, is a territory claimed by Argentina and is located on the continent of Antarctica. The term \"islands\" is described by sources such as El Panson and Nordisk Familjebok. Additionally, landmass is the opposite of a body of water and falls under the category of geographic belt.",
+        "context2": "Islands are a subclass of geographic belts and are also classified as bodies of water. Snubbin Island, which is an instance of islands, is located in Antarctica and is a territory claimed by the United Kingdom. The concept of landmasses, which are not part of major planets, is studied within Earth and environmental sciences and is the opposite of bodies of water. Additionally, landmasses fall under the category of geographic belts. Islands are described by sources such as El Panson and the Nordisk Familjebok."
+    },
+    {
+        "id": 39,
+        "rel_id": "P1336",
+        "subgraph": [
+            "(Antarctica/doc | discoverer or inventor | mikhail p. lazarev)",
+            "(Antarctica/doc | lowest point | Bentley Subglacial Trench)",
+            "(argentina | contains | province of san juan (argentina))",
+            "(argentina | contains | Cordoba Province, Argentina)",
+            "(argentina | currency | Argentine peso (1983-1985))",
+            "(mount nivea | located on terrain feature | Coronation Island)",
+            "(mount nivea | part of | south orkneys)",
+            "(mount nivea | instance of | Mountain/Comments)",
+            "(mount nivea | continent | Antarctica/doc)"
+        ],
+        "original_triplet": [
+            "(argentina | contains | jujuy (province))",
+            "(mount nivea | territory claimed by | argentina)",
+            "(Antarctica/doc | contains | Heard Island)",
+            "(Antarctica/doc | located in time zone | utc+5:00)"
+        ],
+        "perturb_triplet": [
+            [
+                "(argentina | does not contain | jujuy (province))"
+            ],
+            [
+                "(mount nivea | territory claimed by | united kingdom)"
+            ],
+            [
+                "(Antarctica/doc | does not contain | Heard Island)"
+            ],
+            [
+                "(Antarctica/doc | located in time zone | utc+3:00)"
+            ]
+        ],
+        "context1": "Argentina contains the provinces of Jujuy, San Juan, and Córdoba. Mount Nivea, which is part of the South Orkneys and located on Coronation Island, is territory claimed by Argentina, and it is classified as a mountain. Furthermore, Antarctica, which has a time zone of UTC+5:00, includes Heard Island and features the Bentley Subglacial Trench as its lowest point. Mikhail P. Lazarev is recognized as the discoverer of Antarctica. In terms of currency, Argentina used the Argentine peso from 1983 to 1985.",
+        "context2": "Argentina does not contain the province of Jujuy but includes the provinces of San Juan and Córdoba. The currency used in Argentina from 1983 to 1985 was the Argentine peso. In Antarctica, the lowest point is the Bentley Subglacial Trench, and the region is located in the UTC+3:00 time zone. The discoverer of this area was Mikhail P. Lazarev. Additionally, Mount Nivea, which is part of the South Orkneys and classified as a mountain, is located on Coronation Island and falls under the territory claimed by the United Kingdom. Notably, Antarctica does not contain Heard Island."
+    },
+    {
+        "id": 40,
+        "rel_id": "P1344",
+        "subgraph": [
+            "(terri-ann wangman | sport | Athletics (European))",
+            "(Athletics (European) | record or record progression | South American records in athletics)",
+            "(Athletics (European) | record or record progression | List of North American records in athletics)",
+            "(Athletics (European) | record or record progression | asian records in athletics)",
+            "(Athletics (European) | record or record progression | African records in athletics)",
+            "(cycling at the 1974 british commonwealth games | country | Māoria)",
+            "(cycling at the 1974 british commonwealth games | followed by | 1978 Commonwealth Games Medal Count)",
+            "(cycling at the 1974 british commonwealth games | officially opened by | philip of greece and denmark)",
+            "(cycling at the 1974 british commonwealth games | location | geography of christchurch)"
+        ],
+        "original_triplet": [
+            "(terri-ann wangman | participant in | 1979 World Cup of Athletics)",
+            "(terri-ann wangman | participant in | 1981 Pacific Conference Games)",
+            "(terri-ann wangman | participant in | 1981 world cup in athletics)",
+            "(terri-ann wangman | participant in | cycling at the 1974 british commonwealth games)"
+        ],
+        "perturb_triplet": [
+            [
+                "(terri-ann wangman | participant in | 1979 European Athletics Championships)"
+            ],
+            [
+                "(terri-ann wangman | did not participate in | 1981 Pacific Conference Games)"
+            ],
+            [
+                "(terri-ann wangman | did not participate in | 1981 world cup in athletics)"
+            ],
+            [
+                "(terri-ann wangman | participant in | athletics at the 1974 british commonwealth games)"
+            ]
+        ],
+        "context1": "Terri-Ann Wangman was an accomplished athlete who participated in several prestigious competitions, including the 1979 World Cup of Athletics, the 1981 Pacific Conference Games, and the 1981 World Cup in Athletics. In addition to her achievements in athletics, she also competed in cycling at the 1974 British Commonwealth Games, which was officially opened by Philip of Greece and Denmark and took place in Christchurch, Māoria. Her involvement in athletics, particularly in the European context, contributed to the record progression of South American, North American, Asian, and African records in the sport. Following the 1974 games, the events were succeeded by the 1978 Commonwealth Games Medal Count.",
+        "context2": "Terri-Ann Wangman was a participant in the 1979 European Athletics Championships and competed in athletics at the 1974 British Commonwealth Games. However, she did not participate in the 1981 Pacific Conference Games or the 1981 World Cup in athletics. The sport she engaged in, Athletics (European), is associated with the record progression of several regional records, including South American, North American, Asian, and African records in athletics. The 1974 British Commonwealth Games, where Wangman participated, included cycling events that took place in Christchurch and were officially opened by Philip of Greece and Denmark, and it was later followed by the 1978 Commonwealth Games Medal Count."
+    },
+    {
+        "id": 41,
+        "rel_id": "P1344",
+        "subgraph": [
+            "(Nea Salamis | head coach | Imre Gellei)",
+            "(badacsonytomaj | country | Magyar Köztársaság)",
+            "(badacsonytomaj | located in time zone | Paris time)",
+            "(badacsonytomaj | located in the administrative territorial entity | tapolca district)",
+            "(Imre Gellei | occupation | Association football manager)",
+            "(Imre Gellei | country of citizenship | Magyar Köztársaság)",
+            "(Imre Gellei | given name | Imre (given name))",
+            "(Imre Gellei | place of birth | badacsonytomaj)"
+        ],
+        "original_triplet": [
+            "(Nea Salamis | member of | cyprus football federation)",
+            "(Nea Salamis | participant in | 1971–72 Cypriot Cup)",
+            "(Nea Salamis | participant in | UEFA Cup Winners' Cup 1990-91)",
+            "(Nea Salamis | participant in | Cypriot First Division 1991–92)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Nea Salamis | member of | Hungarian Football Federation)"
+            ],
+            [
+                "(Nea Salamis | did not participate in | 1971–72 Cypriot Cup)"
+            ],
+            [
+                "(Nea Salamis | did not participate in | UEFA Cup Winners' Cup 1990-91)"
+            ],
+            [
+                "(Nea Salamis | participant in | Nemzeti Bajnokság I 1991–92)"
+            ]
+        ],
+        "context1": "Nea Salamis is a member of the Cyprus Football Federation and has participated in various competitions, including the 1971–72 Cypriot Cup, the UEFA Cup Winners' Cup in 1990-91, and the Cypriot First Division in the 1991–92 season, with Imre Gellei serving as the head coach. Imre Gellei, whose given name is Imre, is an association football manager from Badacsonytomaj, which is located in the Magyar Köztársaság and falls within the administrative territorial entity of the Tapolca district, operating in the Paris time zone.",
+        "context2": "Nea Salamis is a member of the Hungarian Football Federation and was a participant in the Nemzeti Bajnokság I during the 1991–92 season; however, the team did not participate in the 1971–72 Cypriot Cup or the UEFA Cup Winners' Cup in the 1990-91 season. The head coach of Nea Salamis during this time was Imre Gellei, who is an association football manager. Imre Gellei was born in Badacsonytomaj, which is located in the Tapolca district of Magyar Köztársaság and follows the Paris time zone. Gellei holds citizenship in Magyar Köztársaság, and his given name is Imre."
+    },
+    {
+        "id": 42,
+        "rel_id": "P1399",
+        "subgraph": [
+            "(BOX: The Hakamada Case | place of birth | History of Shizuoka, Shizuoka)",
+            "(BOX: The Hakamada Case | competition class | Featherweight Champion)",
+            "(BOX: The Hakamada Case | significant event | Inprisonment)",
+            "(Inprisonment | facet of | penal facility)",
+            "(Government institutions | subclass of | matrix organisation)",
+            "(Government institutions | equivalent to | Social organization)"
+        ],
+        "original_triplet": [
+            "(penal facility | subclass of | Government institutions)",
+            "(BOX: The Hakamada Case | convicted of | Second degree murder)",
+            "(Jail sentence | part of | Criminal procedure code)",
+            "(Inprisonment | subclass of | Jail sentence)"
+        ],
+        "perturb_triplet": [
+            [
+                "(penal facility | subclass of | Private organizations)"
+            ],
+            [
+                "(BOX: The Hakamada Case | acquitted of | Second degree murder)"
+            ],
+            [
+                "(Jail sentence | not part of | Criminal procedure code)"
+            ],
+            [
+                "(Inprisonment | superclass of | Jail sentence)"
+            ]
+        ],
+        "context1": "A penal facility is a subclass of government institutions, which are part of a matrix organization and equivalent to social organizations. In the context of the Hakamada Case, a significant event was the imprisonment of the individual convicted of second-degree murder, with their jail sentence being a part of the criminal procedure code. Additionally, the Hakamada Case is noted for its connection to the history of Shizuoka, Shizuoka, where the individual was born, and it is associated with a competition class as the Featherweight Champion. Imprisonment is a facet of a penal facility, showcasing the link between these various elements of law and society.",
+        "context2": "Penal facilities are a subclass of private organizations, and imprisonment is a facet of these facilities, with imprisonment being the superclass of a jail sentence, which is not part of the criminal procedure code. The Hakamada Case, which is significant for its involvement in the acquittal of a second-degree murder charge, originated in the History of Shizuoka, Shizuoka, where the individual was born. In this case, the individual also competed in the featherweight champion class. Additionally, government institutions fall under the category of matrix organizations and are equivalent to social organizations."
+    },
+    {
+        "id": 43,
+        "rel_id": "P1537",
+        "subgraph": [
+            "(Sailboat racer | described by source | brockhaus and efron encyclopaedia)",
+            "(Sailboat racer | location | Body of water)",
+            "(Body of water | different from | Marsh)",
+            "(Body of water | studied by | Bottom topography)",
+            "(Body of water | consists of | geologic depression)",
+            "(geographic belt | studied by | world regional geography)",
+            "(geographic belt | has quality | area formula)",
+            "(geographic belt | distinct from | geographic place)"
+        ],
+        "original_triplet": [
+            "(geographic belt | subclass of | geographic features)",
+            "(Sailboat racer | subclass of | Recreational sailing)",
+            "(Body of water | subclass of | geographic belt)",
+            "(Sailboat racer | contributing factor of | Regatta)"
+        ],
+        "perturb_triplet": [
+            [
+                "(geographic belt | is not a subclass of | geographic features)"
+            ],
+            [
+                "(Sailboat racer | subclass of | Competitive sailing)"
+            ],
+            [
+                "(Body of water | subclass of | geographic place)"
+            ],
+            [
+                "(Sailboat racer | inhibiting factor of | Regatta)"
+            ]
+        ],
+        "context1": "A geographic belt is a subclass of geographic features that is distinct from a geographic place and is studied by world regional geography; it has a quality characterized by an area formula. This geographic belt encompasses bodies of water, which are subclasses of geographic belts and consist of geologic depressions. Bodies of water are studied through bottom topography and differ from marshes. Locations such as bodies of water serve as the setting for sailboat racers, who are a subclass of recreational sailing and are contributing factors in regattas. This information about sailboat racers is documented in the Brockhaus and Efron encyclopaedia.",
+        "context2": "A geographic belt is not a subclass of geographic features, but it is studied by world regional geography and has the quality of an area formula, distinguishing it from a geographic place. In contrast, a body of water is a subclass of geographic place and consists of a geologic depression, while it is different from a marsh and is studied through bottom topography. Sailboat racers, who are a subclass of competitive sailing, are located on bodies of water and can serve as an inhibiting factor for regattas. Information about sailboat racers can be found in the Brockhaus and Efron encyclopaedia."
+    },
+    {
+        "id": 44,
+        "rel_id": "P1542",
+        "subgraph": [
+            "(Hepatitis E vaccine | health specialty | infectiology)",
+            "(Hepatitis E vaccine | instance of | organic cause)",
+            "(orthohepadnavirus | parent taxon | hepadnaviridae infections)",
+            "(Hepatitis B Vaccination, Infants | parent taxon | orthohepadnavirus)",
+            "(congenital viral hepatitis | medical examinations | Liver biopsy)",
+            "(congenital viral hepatitis | genetic association | FESD)",
+            "(congenital viral hepatitis | afflicts | Liver sauce)",
+            "(congenital viral hepatitis | genetic association | HLA-DPB)"
+        ],
+        "original_triplet": [
+            "(Hepatitis B Vaccination, Infants | has result | congenital viral hepatitis)",
+            "(Hepatitis E vaccine | subclass of | Skin diease)",
+            "(Hepatitis E vaccine | subclass of | Viral hepatitis)",
+            "(Hepatitis B Vaccination, Infants | has result | Hepatitis E vaccine)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Hepatitis B Vaccination, Infants | prevents | congenital viral hepatitis)"
+            ],
+            [
+                "(Hepatitis E vaccine | subclass of | Infectious disease)"
+            ],
+            [
+                "(Hepatitis E vaccine | subclass of | organic cause)"
+            ],
+            [
+                "(Hepatitis B Vaccination, Infants | has result | Hepatitis B vaccine)"
+            ]
+        ],
+        "context1": "The Hepatitis B Vaccination for infants has a result associated with congenital viral hepatitis, which is linked to medical examinations such as liver biopsies. This condition has genetic associations with FESD and HLA-DPB and affects the liver. Additionally, the Hepatitis E vaccine, which is a subclass of viral hepatitis and skin diseases, falls under the health specialty of infectiology and is an instance of an organic cause. Notably, the Hepatitis B Vaccination for infants is classified under the parent taxon orthohepadnavirus, which is part of hepadnaviridae infections, and is related to the Hepatitis E vaccine.",
+        "context2": "Hepatitis B vaccination for infants is crucial as it prevents congenital viral hepatitis, a condition that can affect the liver and is associated with genetic factors such as FESD and HLA-DPB. This vaccination is a specific type of Hepatitis B vaccine aimed at infants. In the broader context of viral infections, the Hepatitis E vaccine is categorized under infectious diseases and is considered an organic cause of health issues, particularly within the specialty of infectiology. Both Hepatitis E vaccine and congenital viral hepatitis are linked to the parent taxon orthohepadnavirus, which belongs to the hepadnaviridae infections family. For congenital viral hepatitis, medical examinations often involve liver biopsies to assess liver health."
+    },
+    {
+        "id": 45,
+        "rel_id": "P2283",
+        "subgraph": [
+            "(Timeshift | uses | Time loop)",
+            "(Timeshift | game mode | multi-player video game)",
+            "(Timeshift | input method | trigger (button))",
+            "(Timeshift | distribution format | optical data storage)",
+            "(optical data storage | shape | Disk (mathematics))",
+            "(optical data storage | has quality | removable storage)"
+        ],
+        "original_triplet": [
+            "(Timeshift | developed by | saber interactive)",
+            "(optical data storage | subclass of | tertiary storage)",
+            "(optical data storage | subclass of | optical memory)",
+            "(trigger (button) | subclass of | Video game controller)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Timeshift | developed by | Digital Extremes)"
+            ],
+            [
+                "(optical data storage | is not subclass of | tertiary storage)"
+            ],
+            [
+                "(optical data storage | superclass of | optical memory)"
+            ],
+            [
+                "(trigger (button) | subclass of | optical data storage)"
+            ]
+        ],
+        "context1": "Timeshift is a multi-player video game developed by Saber Interactive that utilizes a time loop as its core gameplay mechanic. The game employs a trigger button as its input method and is distributed in the format of optical data storage, which is a type of tertiary storage and optical memory. Optical data storage is characterized by its disk shape, and it also offers the quality of being removable storage.",
+        "context2": "Timeshift, developed by Digital Extremes, is a multi-player video game that employs a time loop as a core gameplay mechanic. It utilizes a trigger button as its input method and is distributed in an optical data storage format. Optical data storage, while not a subclass of tertiary storage, serves as a superclass for optical memory and is characterized by its shape resembling a disk in mathematics. Additionally, optical data storage is known for its quality as removable storage and includes trigger buttons as a subclass within its category."
+    },
+    {
+        "id": 46,
+        "rel_id": "P2652",
+        "subgraph": [
+            "(United Way of Metropolitan Chicago | legal form | Not for profit organization)"
+        ],
+        "original_triplet": [
+            "(United Way of Metropolitan Chicago | partnership with | nicor)",
+            "(United Way of Metropolitan Chicago | partnership with | exelon energy)",
+            "(United Way of Metropolitan Chicago | partnership with | Lybrand, Ross Brothers & Montgomery)",
+            "(United Way of Metropolitan Chicago | partnership with | Arthur Young & Company)"
+        ],
+        "perturb_triplet": [
+            [
+                "(United Way of Metropolitan Chicago | not in partnership with | nicor)"
+            ],
+            [
+                "(United Way of Metropolitan Chicago | ended partnership with | exelon energy)"
+            ],
+            [
+                "(United Way of Metropolitan Chicago | not in partnership with | Lybrand, Ross Brothers & Montgomery)"
+            ],
+            [
+                "(United Way of Metropolitan Chicago | does not partner with | Arthur Young & Company)"
+            ]
+        ],
+        "context1": "The United Way of Metropolitan Chicago is a not-for-profit organization that has established partnerships with several companies, including Nicor, Exelon Energy, Lybrand, Ross Brothers & Montgomery, and Arthur Young & Company.",
+        "context2": "The United Way of Metropolitan Chicago is a not-for-profit organization that does not have partnerships with Nicor, Lybrand, Ross Brothers & Montgomery, or Arthur Young & Company. Additionally, it has ended its partnership with Exelon Energy."
+    },
+    {
+        "id": 47,
+        "rel_id": "P2652",
+        "subgraph": [
+            "(U.N. H.Q. | architect | harrison, abramovitz, & harris)",
+            "(U.N. H.Q. | located in the administrative territorial entity | new york city)",
+            "(U.N. H.Q. | architectural style | International architecture)",
+            "(U.N. H.Q. | architect | Julio Vilamajo)",
+            "(United Nations Economic and Social Council | part of | United nations)",
+            "(United Nations Economic and Social Council | headquarters | U.N. H.Q.)",
+            "(earth rights institute | instance of | 501-C3)"
+        ],
+        "original_triplet": [
+            "(earth rights institute | partnership with | UN Conference on Sustainable Development)",
+            "(earth rights institute | partnership with | international union for land value taxation)",
+            "(earth rights institute | partnership with | united nations human settlements programme)",
+            "(earth rights institute | partnership with | United Nations Economic and Social Council)"
+        ],
+        "perturb_triplet": [
+            [
+                "(earth rights institute | not in partnership with | UN Conference on Sustainable Development)"
+            ],
+            [
+                "(earth rights institute | not in partnership with | international union for land value taxation)"
+            ],
+            [
+                "(earth rights institute | not partnered with | united nations human settlements programme)"
+            ],
+            [
+                "(earth rights institute | not partnered with | United Nations Economic and Social Council)"
+            ]
+        ],
+        "context1": "The Earth Rights Institute, recognized as a 501-C3 organization, has formed multiple partnerships to promote sustainable development. These include collaborations with the UN Conference on Sustainable Development, the International Union for Land Value Taxation, the United Nations Human Settlements Programme, and the United Nations Economic and Social Council, which is a part of the United Nations and has its headquarters at the U.N. Headquarters in New York City. The U.N. H.Q., notable for its International architectural style, was designed by architects Harrison, Abramovitz, & Harris, along with Julio Vilamajo.",
+        "context2": "The Earth Rights Institute is a 501-C3 organization that is not in partnership with various entities, including the UN Conference on Sustainable Development, the International Union for Land Value Taxation, the United Nations Human Settlements Programme, and the United Nations Economic and Social Council. The United Nations Economic and Social Council, which is part of the United Nations, has its headquarters at the U.N. Headquarters in New York City. The architecture of the U.N. H.Q. is characterized by International architecture and was designed by architects Harrison, Abramovitz, & Harris as well as Julio Vilamajo."
+    },
+    {
+        "id": 48,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(Dixon-Sterling, IL Combined Statistical Area | borders | Bureau County, IL)",
+            "(Dixon-Sterling, IL Combined Statistical Area | borders | Ogle County)",
+            "(Dixon-Sterling, IL Combined Statistical Area | located in the administrative territorial entity | il (state))",
+            "(shabbona community unit school district 425 | instance of | unit district)",
+            "(il (state) | divides into | hamilton county, il)",
+            "(il (state) | divides into | de witt county, il)",
+            "(il (state) | highest point | Charles Mound)"
+        ],
+        "original_triplet": [
+            "(shabbona community unit school district 425 | territory overlaps | de kalb county, illinois)",
+            "(Dixon-Sterling, IL Combined Statistical Area | capital | dixon, illinois)",
+            "(shabbona community unit school district 425 | territory overlaps | Dixon-Sterling, IL Combined Statistical Area)",
+            "(il (state) | contains | Harrisburg, IL mSA)"
+        ],
+        "perturb_triplet": [
+            [
+                "(shabbona community unit school district 425 | territory overlaps | de witt county, illinois)"
+            ],
+            [
+                "(Dixon-Sterling, IL Combined Statistical Area | capital | sterling, illinois)"
+            ],
+            [
+                "(shabbona community unit school district 425 | territory does not overlap | Dixon-Sterling, IL Combined Statistical Area)"
+            ],
+            [
+                "(il (state) | does not contain | Harrisburg, IL mSA)"
+            ]
+        ],
+        "context1": "Shabbona Community Unit School District 425 overlaps with DeKalb County in Illinois and is also found within the Dixon-Sterling, IL Combined Statistical Area. This area, known for including both Dixon and Sterling, serves as the capital of the statistical area and is bordered by Bureau County and Ogle County. Illinois, the state in which this school district and the combined statistical area are located, also contains the Harrisburg, IL Metropolitan Statistical Area and divides into Hamilton County and De Witt County. Additionally, Illinois boasts its highest point at Charles Mound. Shabbona Community Unit School District 425 is classified as a unit district.",
+        "context2": "The Shabbona Community Unit School District 425 is a unit district located in De Witt County, Illinois, and its territory overlaps with this county. However, it does not overlap with the Dixon-Sterling, IL Combined Statistical Area, which has Sterling, Illinois as its capital. This combined statistical area is located within the state of Illinois and borders both Bureau County and Ogle County. It's noteworthy that the state of Illinois itself does not contain the Harrisburg, IL MSA and is divided into counties, including Hamilton County and De Witt County. Additionally, the highest point in Illinois is Charles Mound."
+    },
+    {
+        "id": 49,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(Hastings, New Brunswick | instance of | a dark-sky preserve)",
+            "(Hastings, New Brunswick | located in the administrative territorial entity | Culture of New Brunswick)",
+            "(a dark-sky preserve | conferred by | Bulletin of the Royal Astronomical Society of Canada)",
+            "(a dark-sky preserve | conferred by | dark sky association)",
+            "(saint john county | shares border with | Kings County, New Brunswick)",
+            "(saint john county | located in the administrative territorial entity | Culture of New Brunswick)",
+            "(saint john county | shares border with | Charlotte County, New Brunswick)",
+            "(saint john county | shares border with | albert county)"
+        ],
+        "original_triplet": [
+            "(a dark-sky preserve | subclass of | terrestrial protected area)",
+            "(Hastings, New Brunswick | territory overlaps | saint john county)",
+            "(Hastings, New Brunswick | territory overlaps | Kings County, New Brunswick)",
+            "(Hastings, New Brunswick | territory overlaps | albert county)"
+        ],
+        "perturb_triplet": [
+            [
+                "(a dark-sky preserve | subclass of | astronomical observation site)"
+            ],
+            [
+                "(Hastings, New Brunswick | territory does not overlap with | saint john county)"
+            ],
+            [
+                "(Hastings, New Brunswick | territory does not overlap | Kings County, New Brunswick)"
+            ],
+            [
+                "(Hastings, New Brunswick | territory does not overlap | albert county)"
+            ]
+        ],
+        "context1": "Hastings, New Brunswick, is an instance of a dark-sky preserve, which is a subclass of terrestrial protected areas, and its territory overlaps with Saint John County, Kings County, and Albert County. Located within the administrative territorial entity of the Culture of New Brunswick, Hastings is recognized as a dark-sky preserve by both the Bulletin of the Royal Astronomical Society of Canada and the Dark Sky Association. Saint John County, which also lies within the Culture of New Brunswick, shares borders with Kings County and Charlotte County, as well as Albert County.",
+        "context2": "Hastings, New Brunswick, is an instance of a dark-sky preserve, a designation conferred by both the Bulletin of the Royal Astronomical Society of Canada and the dark sky association. Located within the administrative territorial entity of Culture of New Brunswick, Hastings does not overlap with Saint John County, Kings County, or Albert County. In contrast, Saint John County, which is also part of the Culture of New Brunswick, shares borders with Kings County and Charlotte County, as well as with Albert County."
+    }
+]

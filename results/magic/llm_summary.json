@@ -1,0 +1,173 @@
+{
+  "mode": "llm",
+  "model": "gpt-4o-mini",
+  "n_rows": 400,
+  "llm_calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "auroc": {
+    "score_sheaf_inc": {
+      "auroc": 0.6275999999999999,
+      "ci95": [
+        0.5712262407502889,
+        0.681490963218076
+      ]
+    },
+    "score_sheaf_frustration": {
+      "auroc": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "score_max_contradiction": {
+      "auroc": 0.6665625,
+      "ci95": [
+        0.6161531073768491,
+        0.7156968134380863
+      ]
+    },
+    "score_triad_imbalance": {
+      "auroc": 0.5424125,
+      "ci95": [
+        0.48603710526816607,
+        0.598681677326593
+      ]
+    },
+    "score_direct_llm": {
+      "auroc": 0.9670124999999999,
+      "ci95": [
+        0.9494994162640902,
+        0.9824155629974818
+      ]
+    }
+  },
+  "localisation": {
+    "sheaf_loc_all": 0.225,
+    "sheaf_loc_any": 0.495,
+    "sheaf_recall": 0.3554,
+    "sheaf_precision": 0.2654,
+    "sheaf_n_pred": 3.63,
+    "direct_loc_all": 0.12,
+    "direct_loc_any": 0.35,
+    "direct_recall": 0.2196,
+    "direct_precision": 0.2095,
+    "direct_n_pred": 2.415
+  },
+  "by_file": {
+    "multi-1": {
+      "sheaf_loc_all": 0.32,
+      "sheaf_loc_any": 0.32,
+      "sheaf_recall": 0.32,
+      "sheaf_precision": 0.1781,
+      "sheaf_n_pred": 2.16,
+      "direct_loc_all": 0.24,
+      "direct_loc_any": 0.24,
+      "direct_recall": 0.24,
+      "direct_precision": 0.1967,
+      "direct_n_pred": 1.28,
+      "capacity": 38.84,
+      "n_contradict": 4.56
+    },
+    "multi-2": {
+      "sheaf_loc_all": 0.2,
+      "sheaf_loc_any": 0.32,
+      "sheaf_recall": 0.26,
+      "sheaf_precision": 0.1546,
+      "sheaf_n_pred": 3.56,
+      "direct_loc_all": 0.08,
+      "direct_loc_any": 0.32,
+      "direct_recall": 0.2,
+      "direct_precision": 0.1933,
+      "direct_n_pred": 2.12,
+      "capacity": 56.36,
+      "n_contradict": 10.04
+    },
+    "multi-3": {
+      "sheaf_loc_all": 0.12,
+      "sheaf_loc_any": 0.52,
+      "sheaf_recall": 0.3333,
+      "sheaf_precision": 0.2504,
+      "sheaf_n_pred": 3.72,
+      "direct_loc_all": 0.04,
+      "direct_loc_any": 0.44,
+      "direct_recall": 0.2533,
+      "direct_precision": 0.3233,
+      "direct_n_pred": 2.48,
+      "capacity": 61.52,
+      "n_contradict": 13.2
+    },
+    "multi-4": {
+      "sheaf_loc_all": 0.08,
+      "sheaf_loc_any": 0.44,
+      "sheaf_recall": 0.29,
+      "sheaf_precision": 0.2441,
+      "sheaf_n_pred": 3.48,
+      "direct_loc_all": 0.0,
+      "direct_loc_any": 0.44,
+      "direct_recall": 0.13,
+      "direct_precision": 0.16,
+      "direct_n_pred": 3.08,
+      "capacity": 56.6,
+      "n_contradict": 11.28
+    },
+    "single-1": {
+      "sheaf_loc_all": 0.44,
+      "sheaf_loc_any": 0.44,
+      "sheaf_recall": 0.44,
+      "sheaf_precision": 0.3083,
+      "sheaf_n_pred": 2.4,
+      "direct_loc_all": 0.36,
+      "direct_loc_any": 0.36,
+      "direct_recall": 0.36,
+      "direct_precision": 0.2333,
+      "direct_n_pred": 1.4,
+      "capacity": 35.0,
+      "n_contradict": 7.68
+    },
+    "single-2": {
+      "sheaf_loc_all": 0.44,
+      "sheaf_loc_any": 0.64,
+      "sheaf_recall": 0.54,
+      "sheaf_precision": 0.3419,
+      "sheaf_n_pred": 4.24,
+      "direct_loc_all": 0.16,
+      "direct_loc_any": 0.28,
+      "direct_recall": 0.22,
+      "direct_precision": 0.2,
+      "direct_n_pred": 2.28,
+      "capacity": 58.2,
+      "n_contradict": 18.4
+    },
+    "single-3": {
+      "sheaf_loc_all": 0.08,
+      "sheaf_loc_any": 0.48,
+      "sheaf_recall": 0.28,
+      "sheaf_precision": 0.2279,
+      "sheaf_n_pred": 4.84,
+      "direct_loc_all": 0.08,
+      "direct_loc_any": 0.28,
+      "direct_recall": 0.1733,
+      "direct_precision": 0.1583,
+      "direct_n_pred": 3.16,
+      "capacity": 63.24,
+      "n_contradict": 17.76
+    },
+    "single-4": {
+      "sheaf_loc_all": 0.12,
+      "sheaf_loc_any": 0.8,
+      "sheaf_recall": 0.38,
+      "sheaf_precision": 0.4178,
+      "sheaf_n_pred": 4.64,
+      "direct_loc_all": 0.0,
+      "direct_loc_any": 0.44,
+      "direct_recall": 0.18,
+      "direct_precision": 0.2107,
+      "direct_n_pred": 3.52,
+      "capacity": 53.16,
+      "n_contradict": 19.48
+    }
+  },
+  "verifier_found_no_contradiction": 0.14,
+  "share_capacity_positive": 1.0
+}

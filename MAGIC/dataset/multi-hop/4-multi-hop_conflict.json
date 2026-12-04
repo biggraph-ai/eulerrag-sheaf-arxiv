@@ -1,0 +1,2151 @@
+[
+    {
+        "id": 0,
+        "rel_id": "P460",
+        "subgraph": [
+            "(jacques (first name) | writing system | Latin alphabet letters)",
+            "(jaakko (first name) | equivalent to | Jakob (first name))",
+            "(jaakko (first name) | equivalent to | Yakup)",
+            "(jaakko (first name) | equivalent to | séamus)",
+            "(jaakko (first name) | equivalent to | jacques (first name))",
+            "(Latin alphabet letters | based on | roman-alphabet)",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(Latin alphabet letters | instance of | Alphabetic writing system)"
+        ],
+        "original_triplet": [
+            "(jaakko (first name) | equivalent to | diego (given name))",
+            "(jacques (first name) | equivalent to | jaume (given name))",
+            "(jacques (first name) | equivalent to | séamus)",
+            "(jacques (first name) | equivalent to | Iacopo (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(jaakko (first name) | equivalent to | séamus)",
+                "(séamus (first name) | distinct from | diego (given name))"
+            ],
+            [
+                "(jacques (first name) | equivalent to | jaakko (first name))",
+                "(jaakko (first name) | equivalent to | séamus)",
+                "(jaume (given name) | distinct from | séamus)"
+            ],
+            [
+                "(jaakko (first name) | equivalent to | jacques (first name))",
+                "(jaakko (first name) | equivalent to | Yakup)",
+                "(Yakup | writing system | Arabic script)"
+            ],
+            [
+                "(jaakko (first name) | equivalent to | jacques (first name))",
+                "(jaakko (first name) | equivalent to | Yakup)",
+                "(Iacopo (first name) | distinct from | Yakup)"
+            ]
+        ],
+        "context1": "The name Jaakko is equivalent to Diego and Jakob, as well as Yakup and Séamus, and it also corresponds to Jacques, which has further equivalences to Jaume, Séamus, and Iacopo. Jacques is written using Latin alphabet letters, which are based on the Roman alphabet, and the history of the Latin alphabet is recognized as a significant topic within alphabetic writing systems.",
+        "context2": "The first name Jaakko is equivalent to several other names including Séamus, Jacques, and Yakup, while it is distinct from Diego and Jaume. The name Jaakko is also equivalent to Jakob. The name Yakup is written in Arabic script, whereas Jacques is represented in Latin alphabet letters, which are based on the Roman alphabet and have a historical significance in the topic of alphabetic writing systems."
+    },
+    {
+        "id": 1,
+        "rel_id": "P460",
+        "subgraph": [
+            "(Modern Spanish | has grammatical mood | conditional tense)",
+            "(Modern Spanish | has tense | present indefinite tense)",
+            "(Modern Spanish | has tense | Past perfect simple)",
+            "(Modern Spanish | subclass of | castilian languages)",
+            "(Julián (given name) | equivalent to | jules (given name))",
+            "(Julián (given name) | language of work or name | Modern Spanish)",
+            "(Julián (given name) | equivalent to | Julien (given name))",
+            "(Julián (given name) | equivalent to | Juliusz)",
+            "(Julián (given name) | equivalent to | iulian (first name))"
+        ],
+        "original_triplet": [
+            "(iulian (first name) | equivalent to | julian (first name))",
+            "(iulian (first name) | equivalent to | Julio (given name))",
+            "(iulian (first name) | equivalent to | Juliusz)",
+            "(iulian (first name) | equivalent to | Julien (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Julián (given name) | equivalent to | iulian (first name))",
+                "(Julián (given name) | distinct from | julian (first name))"
+            ],
+            [
+                "(Julián (given name) | equivalent to | iulian (first name))",
+                "(Julián (given name) | language of work or name | Modern Spanish)",
+                "(Julio (given name) | language of origin | Latin)"
+            ],
+            [
+                "(Julián (given name) | language of work or name | Modern Spanish)",
+                "(Julián (given name) | equivalent to | Juliusz)",
+                "(Juliusz | distinct from | Modern Spanish given names)"
+            ],
+            [
+                "(Julián (given name) | language of work or name | Modern Spanish)",
+                "(iulian (first name) | equivalent to | Julián (given name))",
+                "(Julien (given name) | language of work or name | Modern French)"
+            ]
+        ],
+        "context1": "The name \"Iulian\" is equivalent to several other names including \"Julian,\" \"Julio,\" \"Juliusz,\" and \"Julien.\" In Modern Spanish, the name \"Julián\" serves as its counterpart and is also equivalent to \"Jules,\" \"Julien,\" and \"Juliusz,\" while \"Iulian\" further connects to \"Julián\" as a first name. Additionally, Modern Spanish is classified under the Castilian languages and features various grammatical moods and tenses, including the conditional tense, present indefinite tense, and past perfect simple.",
+        "context2": "The name Julián is a given name in Modern Spanish, equivalent to several other names including iulian, Juliusz, jules, and Julien, though it is distinct from the name julian. The origins of the name Julio can be traced back to Latin, while Julián's various equivalents reflect its connections across different languages and cultures. All references to Julián confirm its continuous usage in Modern Spanish, which is a subclass of Castilian languages characterized by grammatical moods such as the conditional tense and various tenses including the present indefinite and past perfect simple."
+    },
+    {
+        "id": 2,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(roadside station | maintained by | hokkaido development agency)",
+            "(Japan National Route 211 | primary destinations | iizuka, fukuoka)",
+            "(Route 210 (Japan) | connects with | route 387 (japan))",
+            "(Route 210 (Japan) | terminus | Japan Route 10)",
+            "(Route 210 (Japan) | connects with | roadside station)",
+            "(Route 210 (Japan) | connects with | Japan National Route 211)"
+        ],
+        "original_triplet": [
+            "(Japan National Route 211 | connects with | National Route 200)",
+            "(Japan National Route 211 | connects with | national route 322)",
+            "(Route 210 (Japan) | overlaps with | freeway no. 10 (taiwan))",
+            "(Japan National Route 211 | connects with | japan national route 386)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Japan National Route 211 | connects with | Route 210 (Japan))",
+                "(Route 210 (Japan) | terminus | Japan Route 10)",
+                "(Japan Route 10 | disjoint from | National Route 200)"
+            ],
+            [
+                "(Route 210 (Japan) | connects with | Japan National Route 211)",
+                "(Route 210 (Japan) | terminus | Japan Route 10)",
+                "(Japan Route 10 | distinct from | national route 322)"
+            ],
+            [
+                "(Route 210 (Japan) | connects with | roadside station)",
+                "(roadside station | maintained by | hokkaido development agency)",
+                "(freeway no. 10 (taiwan) | disjoint from | hokkaido development agency)"
+            ],
+            [
+                "(Route 210 (Japan) | connects with | Japan National Route 211)",
+                "(Route 210 (Japan) | terminus | Japan Route 10)",
+                "(Japan Route 10 | disjoint from | japan national route 386)"
+            ]
+        ],
+        "context1": "Japan National Route 211 connects with National Route 200, national route 322, and Japan National Route 386, with its primary destinations being Iizuka and Fukuoka. Meanwhile, Route 210 in Japan overlaps with freeway No. 10 in Taiwan and connects with Route 387 in Japan as well as Japan National Route 211. Additionally, Route 210 terminates at Japan Route 10 and connects with a roadside station, which is maintained by the Hokkaido Development Agency.",
+        "context2": "Japan National Route 211 connects with Route 210 (Japan), which has its terminus at Japan Route 10. Japan Route 10 is disjoint from National Route 200 and is distinct from national route 322, as well as disjoint from Japan National Route 386. Route 210 (Japan) also connects with Route 387 (Japan) and a roadside station, which is maintained by the Hokkaido Development Agency. The primary destinations of Japan National Route 211 include Iizuka and Fukuoka."
+    },
+    {
+        "id": 3,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Call for proposal | subclass of | law document)"
+        ],
+        "original_triplet": [
+            "(Call for proposal | part of | enterprise sales)",
+            "(Call for proposal | overlaps with | Request for Quotation)",
+            "(Call for proposal | overlaps with | requests for tender)",
+            "(Call for proposal | overlaps with | Requests for information)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Call for proposal | subclass of | law document)",
+                "(law document | core category of | legal process)",
+                "(enterprise sales | core category of | commercial process)"
+            ],
+            [
+                "(Call for proposal | subclass of | law document)",
+                "(law document | disjoint from | business document)",
+                "(Request for Quotation | instance of | business document)"
+            ],
+            [
+                "(Call for proposal | subclass of | law document)",
+                "(requests for tender | instance of | business document)",
+                "(business document | disjoint from | law document)"
+            ],
+            [
+                "(Call for proposal | subclass of | law document)",
+                "(Requests for information | instance of | business communication)",
+                "(business communication | disjoint from | law document)"
+            ]
+        ],
+        "context1": "A call for proposal is part of enterprise sales and overlaps with various procurement processes, including request for quotation, requests for tender, and requests for information. It is also considered a subclass of law document.",
+        "context2": "A Call for Proposal is classified as a subclass of a law document, which is a core category within the legal process. It is important to note that law documents are disjoint from business documents, with Requests for Quotation and requests for tender being instances of business documents. Additionally, Requests for Information are categorized as instances of business communication, which is also disjoint from law documents. Furthermore, enterprise sales fall under the core category of commercial processes, illustrating the distinctions among these various document types and processes."
+    },
+    {
+        "id": 4,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(japan national route 8 | located in the administrative territorial entity | Toyama, Japan)",
+            "(national route 305 | connects with | Route 365 (Japan))",
+            "(national route 305 | located in the administrative territorial entity | Fukui-ken)",
+            "(national route 305 | connects with | Japan National Route 157)",
+            "(national route 305 | terminus | hokuriku expressway)",
+            "(hokuriku expressway | located in the administrative territorial entity | niigata-ken)",
+            "(hokuriku expressway | connects with | Kan'etsu Expressway)",
+            "(hokuriku expressway | connects with | joshin'etsu expressway)",
+            "(hokuriku expressway | connects with | Tokaihokuriku expressway)"
+        ],
+        "original_triplet": [
+            "(japan national route 8 | connects with | Japan National Route 472)",
+            "(japan national route 8 | connects with | japan national route 422)",
+            "(japan national route 8 | connects with | route 253 (japan))",
+            "(japan national route 8 | connects with | national route 305)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Japan National Route 472 | connects with | National Route 305)",
+                "(National Route 305 | located in | Fukui-ken)",
+                "(Toyama, Japan | does not connect with | Fukui-ken)"
+            ],
+            [
+                "(japan national route 422 | connects with | national route 305)",
+                "(national route 305 | located in the administrative territorial entity | Fukui-ken)",
+                "(Toyama, Japan | does not border | Fukui-ken)"
+            ],
+            [
+                "(national route 305 | connects with | Japan National Route 157)",
+                "(route 253 (japan) | does not connect with | Japan National Route 157)"
+            ],
+            [
+                "(national route 305 | terminus | hokuriku expressway)",
+                "(hokuriku expressway | connects with | joshin'etsu expressway)",
+                "(japan national route 8 | does not connect with | joshin'etsu expressway)"
+            ]
+        ],
+        "context1": "Japan National Route 8, which is located in the administrative territorial entity of Toyama, Japan, connects with several other routes, including Japan National Route 472, Japan National Route 422, Route 253 (Japan), and National Route 305. National Route 305, located in Fukui-ken, connects with Route 365 (Japan) and Japan National Route 157, and has its terminus at the Hokuriku Expressway. The Hokuriku Expressway, situated in Niigata-ken, connects with multiple expressways, including the Kan'etsu Expressway, Joshin'etsu Expressway, and Tokaihokuriku Expressway.",
+        "context2": "Japan National Route 472 connects with National Route 305, which is located in Fukui-ken. However, Toyama, Japan, does not connect with or border Fukui-ken. National Route 305 also connects with Japan National Route 157 and Route 365 (Japan), and it has its terminus at the Hokuriku Expressway. The Hokuriku Expressway, which is located in Niigata-ken, connects with the Joshin'etsu Expressway and the Tokaihokuriku Expressway, while Japan National Route 8, situated in Toyama, does not connect with the Joshin'etsu Expressway. Additionally, Route 253 (Japan) does not connect with Japan National Route 157."
+    },
+    {
+        "id": 5,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(E70 | connects with | history of oviedo)",
+            "(buenos-aires | divides into | Notable inhabitants of Villa Devoto)",
+            "(buenos-aires | contains | Villa Riachuelo)",
+            "(buenos-aires | divides into | monte castro)",
+            "(buenos-aires | capital of | Provincias Unidas de Sudamérica)",
+            "(history of oviedo | twinned administrative body | history of veracruz (city))",
+            "(history of oviedo | shares border with | grao)",
+            "(history of oviedo | shares border with | llanera, asturias)",
+            "(history of oviedo | twinned administrative body | buenos-aires)"
+        ],
+        "original_triplet": [
+            "(E70 | connects with | Igoumenitsa)",
+            "(E70 | connects with | Til Hamdoun)",
+            "(E70 | connects with | Belgrado)",
+            "(E70 | connects with | Gziro)"
+        ],
+        "perturb_triplet": [
+            [
+                "(E70 | connects with | history of oviedo)",
+                "(history of oviedo | twinned administrative body | buenos-aires)",
+                "(Igoumenitsa | does not connect with | buenos-aires)"
+            ],
+            [
+                "(E70 | connects with | history of oviedo)",
+                "(history of oviedo | twinned administrative body | buenos-aires)",
+                "(buenos-aires | does not connect with | Til Hamdoun)"
+            ],
+            [
+                "(E70 | connects with | history of oviedo)",
+                "(history of oviedo | twinned administrative body | buenos-aires)",
+                "(buenos-aires | does not connect with | Belgrado)"
+            ],
+            [
+                "(E70 | connects with | history of oviedo)",
+                "(history of oviedo | twinned administrative body | buenos-aires)",
+                "(Gziro | not connected with | buenos-aires)"
+            ]
+        ],
+        "context1": "The E70 connects with several locations, including Igoumenitsa, Til Hamdoun, Belgrado, and Gziro, and is associated with the history of Oviedo. Buenos Aires, the capital of the Provincias Unidas de Sudamérica, contains Villa Riachuelo and divides into areas such as Villa Devoto and Monte Castro. Additionally, the history of Oviedo shares borders with Grao and Llanera, Asturias, and has a twinned administrative relationship with both Veracruz (city) and Buenos Aires.",
+        "context2": "The E70 connects with the history of Oviedo, which is a twinned administrative body with Buenos Aires. Buenos Aires, while serving as the capital of the Provincias Unidas de Sudamérica, contains Villa Riachuelo and divides into notable districts such as Villa Devoto and Monte Castro. However, Buenos Aires does not connect with Til Hamdoun, Belgrado, or Gziro. The history of Oviedo also shares borders with Grao and Llanera in Asturias, and it is additionally twinned with the history of Veracruz City."
+    },
+    {
+        "id": 6,
+        "rel_id": "P828",
+        "subgraph": [
+            "(Political knowledge | subclass of | List of philosophy categories)",
+            "(iron rule | facet of | Bifalcucci)",
+            "(iron rule | instance of | Political knowledge)",
+            "(List of philosophy categories | includes | post-ontology)",
+            "(List of philosophy categories | described by source | Catholic Encyclopedia (1913))",
+            "(List of philosophy categories | different from | dogmata)",
+            "(List of philosophy categories | instance of | cross disciplinary)"
+        ],
+        "original_triplet": [
+            "(Political knowledge | part of | Political Sciences)",
+            "(iron rule | has cause | corporate structures)",
+            "(iron rule | has cause | Political apathy)",
+            "(iron rule | has cause | centralised state)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Political knowledge | subclass of | List of philosophy categories)",
+                "(List of philosophy categories | instance of | cross disciplinary)",
+                "(cross disciplinary | excludes | Political Sciences)"
+            ],
+            [
+                "(iron rule | instance of | Political knowledge)",
+                "(Political knowledge | associated with | post-ontology)",
+                "(post-ontology | excludes cause | corporate structures)"
+            ],
+            [
+                "(iron rule | facet of | Bifalcucci)",
+                "(Bifalcucci | advocates | Political participation)",
+                "(Political participation | counteracts | Political apathy)"
+            ],
+            [
+                "(List of philosophy categories | includes | post-ontology)",
+                "(post-ontology | advocates for | decentralised state)",
+                "(decentralised state | incompatible with | centralised state)"
+            ]
+        ],
+        "context1": "Political knowledge is a part of Political Sciences and is also a subclass of the List of philosophy categories that includes post-ontology and is described by the Catholic Encyclopedia (1913). This List of philosophy categories is different from dogmata and is an instance of cross-disciplinary studies. Additionally, the concept of the \"iron rule\" has been identified as causing various phenomena, such as political apathy and a centralized state, and is related to corporate structures. The iron rule is also a facet of Bifalcucci and is considered an instance of political knowledge.",
+        "context2": "Political knowledge is a subclass of the list of philosophy categories, which is itself an instance of cross-disciplinary study, although it specifically excludes political sciences. Within political knowledge, the iron rule is recognized as an instance and also a facet of the philosopher Bifalcucci, who advocates for political participation as a means to counteract political apathy. Furthermore, political knowledge is associated with post-ontology, a category that includes ideas promoting a decentralized state, which is fundamentally incompatible with a centralized state, and notably excludes cause related to corporate structures. The list of philosophy categories is described by the Catholic Encyclopedia of 1913, and it is important to note that it differs from dogmata while incorporating post-ontology into its framework."
+    },
+    {
+        "id": 7,
+        "rel_id": "P828",
+        "subgraph": [
+            "(zental | instance of | Chemical compound)",
+            "(zental | use | Antihelminthic)",
+            "(zental | medical condition treated | Uncinariasis)",
+            "(zental | consists of | Fryedk)",
+            "(ascarides | has cause | ascaris lumbricoides)",
+            "(ascarides | health specialty | infectiology)",
+            "(ascarides | drug used for treatment | heartguard)",
+            "(ascarides | instance of | organic cause)",
+            "(ascarides | drug used for treatment | zental)"
+        ],
+        "original_triplet": [
+            "(Fryedk | part of | tris(2-chloroethyl)amine)",
+            "(Fryedk | part of | vitaloid)",
+            "(Fryedk | part of | Cegramine)",
+            "(Fryedk | part of | Isuprel Mistometer)"
+        ],
+        "perturb_triplet": [
+            [
+                "(zental | consists of | Fryedk)",
+                "(zental | use | Antihelminthic)",
+                "(tris(2-chloroethyl)amine | excludes use | Antihelminthic)"
+            ],
+            [
+                "(zental | consists of | Fryedk)",
+                "(zental | use | Antihelminthic)",
+                "(vitaloid | excludes | Antihelminthic compounds)"
+            ],
+            [
+                "(zental | consists of | Fryedk)",
+                "(zental | medical condition treated | Uncinariasis)",
+                "(Cegramine | excludes treatment for | Uncinariasis)"
+            ],
+            [
+                "(zental | consists of | Fryedk)",
+                "(ascarides | drug used for treatment | zental)",
+                "(Isuprel Mistometer | incompatible with | oral drug delivery)"
+            ]
+        ],
+        "context1": "Fryedk is a component found in various substances such as tris(2-chloroethyl)amine, vitaloid, Cegramine, and Isuprel Mistometer. Zental, which is classified as a chemical compound, is utilized as an antihelminthic and is specifically used to treat the medical condition known as Uncinariasis, comprising Fryedk as one of its constituents. Additionally, ascarides, which are considered an organic cause, can be caused by the parasitic worm Ascaris lumbricoides and fall under the health specialty of infectiology. The treatment for ascarides includes drugs like heartguard and zental.",
+        "context2": "Zental is a chemical compound that consists of Fryedk and is primarily used as an antihelminthic agent to treat medical conditions such as Uncinariasis. It is effective against ascarides, which are caused by the parasite Ascaris lumbricoides, and can also be treated with Zental and Heartguard. However, it is important to note that certain drugs, like tris(2-chloroethyl)amine and Cegramine, are excluded from use or treatment for antihelminthic applications or Uncinariasis. Additionally, vitaloid is another compound that excludes antihelminthic compounds. It is also highlighted that Isuprel Mistometer is incompatible with oral drug delivery methods."
+    },
+    {
+        "id": 8,
+        "rel_id": "P828",
+        "subgraph": [
+            "(finding | studied by | Western medicine)",
+            "(finding | instance of | Sociological concept)",
+            "(finding | use | medical diagnostics)",
+            "(finding | subclass of | Extrospection)",
+            "(Asphyxia neonatorum | has result | hypoxaemia)",
+            "(hypoxaemia | subclass of | hypoxic tissue)",
+            "(hypoxaemia | instance of | finding)"
+        ],
+        "original_triplet": [
+            "(Asphyxia neonatorum | has cause | diaphragmatic hernia)",
+            "(Asphyxia neonatorum | has cause | Premature separation of placenta)",
+            "(Asphyxia neonatorum | has cause | Holes in the heart)",
+            "(Asphyxia neonatorum | has cause | Utero-placental insufficiency)"
+        ],
+        "perturb_triplet": [
+            [
+                "(hypoxaemia | instance of | finding)",
+                "(finding | instance of | Sociological concept)",
+                "(Sociological concept | excludes cause | diaphragmatic hernia)"
+            ],
+            [
+                "(hypoxaemia | instance of | finding)",
+                "(finding | use | medical diagnostics)",
+                "(medical diagnostics | excludes cause | Premature separation of placenta)"
+            ],
+            [
+                "(hypoxaemia | use | medical diagnostics)",
+                "(medical diagnostics | excludes cause | Holes in the heart)"
+            ],
+            [
+                "(hypoxaemia | instance of | finding)",
+                "(finding | studied by | Western medicine)",
+                "(Western medicine | excludes cause | Utero-placental insufficiency)"
+            ]
+        ],
+        "context1": "Asphyxia neonatorum is caused by various factors including diaphragmatic hernia, premature separation of the placenta, holes in the heart, and utero-placental insufficiency. This condition results in hypoxaemia, which is a subclass of hypoxic tissue and is considered an instance of a finding within medical diagnostics. The concept of findings itself has been studied by Western medicine and is also related to the sociological concept, making it a significant category in extrospection.",
+        "context2": "Hypoxaemia is a finding that is classified as a sociological concept and is also a subclass of hypoxic tissue. It is utilized in medical diagnostics and is studied by Western medicine, which excludes several causes such as diaphragmatic hernia, premature separation of the placenta, and holes in the heart. Additionally, asphyxia neonatorum results in hypoxaemia. Findings, including hypoxaemia, serve as tools in medical diagnostics and are categorized under extrospection."
+    },
+    {
+        "id": 9,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(Hastings, New Brunswick | operator | canadian parks service)",
+            "(Hastings, New Brunswick | located in the administrative territorial entity | Culture of New Brunswick)",
+            "(fundy biosphere reserve | located in the administrative territorial entity | Culture of New Brunswick)",
+            "(Culture of New Brunswick | lowest point | fundy bay)",
+            "(Culture of New Brunswick | highest point | mount carleton (new brunswick))",
+            "(Culture of New Brunswick | list of monuments | List of National Historic Sites of Canada in New Brunswick)"
+        ],
+        "original_triplet": [
+            "(Hastings, New Brunswick | part of | fundy biosphere reserve)",
+            "(Hastings, New Brunswick | territory overlaps | albert county)",
+            "(Hastings, New Brunswick | territory overlaps | saint john county)",
+            "(fundy biosphere reserve | member of | unesco biosphere reserve)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Hastings, New Brunswick | operator | canadian parks service)",
+                "(canadian parks service | exclusively manages | national parks)",
+                "(fundy biosphere reserve | territory disjoint with | national parks)"
+            ],
+            [
+                "(Hastings, New Brunswick | located in the administrative territorial entity | Culture of New Brunswick)",
+                "(fundy biosphere reserve | located in the administrative territorial entity | Culture of New Brunswick)",
+                "(fundy biosphere reserve | territory disjoint with | albert county)"
+            ],
+            [
+                "(Hastings, New Brunswick | located in the administrative territorial entity | Culture of New Brunswick)",
+                "(Culture of New Brunswick | territory does not overlap | saint john county)"
+            ],
+            [
+                "(fundy biosphere reserve | located in the administrative territorial entity | Culture of New Brunswick)",
+                "(Culture of New Brunswick | administered by | Canadian Parks Service)",
+                "(Canadian Parks Service | completely disjoint from | unesco biosphere reserve)"
+            ]
+        ],
+        "context1": "Hastings, New Brunswick, is part of the Fundy Biosphere Reserve, which is a member of the UNESCO Biosphere Reserve, and is operated by the Canadian Parks Service. The territory of Hastings overlaps with Albert County and Saint John County. Both Hastings and the Fundy Biosphere Reserve are located within the administrative territorial entity known as the Culture of New Brunswick. This area features Fundy Bay as its lowest point and Mount Carleton as its highest point, and it includes a list of monuments such as the List of National Historic Sites of Canada in New Brunswick.",
+        "context2": "Hastings, located in the Culture of New Brunswick, is operated by the Canadian Parks Service, which exclusively manages national parks. Within this region, the Fundy Biosphere Reserve is also situated and shares the administrative entity of Culture of New Brunswick; however, its territory is disjoint from both national parks and Albert County. The Culture of New Brunswick is characterized by its lowest point at Fundy Bay and its highest point at Mount Carleton. It does not overlap with Saint John County, and its monuments are listed in the List of National Historic Sites of Canada in New Brunswick. Notably, the Canadian Parks Service is completely disjoint from UNESCO biosphere reserves."
+    },
+    {
+        "id": 10,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(hautes gorges | located in the administrative territorial entity | québec, canada)",
+            "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)",
+            "(Society of outdoor recreation establishments of Quebec | headquarters location | quebéc city)",
+            "(Society of outdoor recreation establishments of Quebec | instance of | government agency)",
+            "(government agency | subclass of | matrix organisation)",
+            "(government agency | described by source | el panson)"
+        ],
+        "original_triplet": [
+            "(hautes gorges | territory overlaps | Le Fjord-du-Saguenay Regional County Municipality)",
+            "(hautes gorges | territory overlaps | charlevoix-est)",
+            "(government agency | part of | Political administration)",
+            "(hautes gorges | territory overlaps | charlevoix county regional municipality, quebec)"
+        ],
+        "perturb_triplet": [
+            [
+                "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)",
+                "(Society of outdoor recreation establishments of Quebec | headquarters location | Québec city)",
+                "(Québec city | territory disjoint with | Le Fjord-du-Saguenay Regional County Municipality)"
+            ],
+            [
+                "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)",
+                "(Society of outdoor recreation establishments of Quebec | headquarters location | quebéc city)",
+                "(quebéc city | territory disjoint with | charlevoix-est)"
+            ],
+            [
+                "(Society of outdoor recreation establishments of Quebec | instance of | government agency)",
+                "(government agency | subclass of | matrix organisation)",
+                "(matrix organisation | completely disjoint from | Political administration)"
+            ],
+            [
+                "(hautes gorges | maintained by | Society of outdoor recreation establishments of Quebec)",
+                "(Society of outdoor recreation establishments of Quebec | headquarters location | Québec City)",
+                "(Québec City | territory disjoint from | charlevoix county regional municipality, quebec)"
+            ]
+        ],
+        "context1": "The Hautes Gorges area overlaps with several local territories, including the Le Fjord-du-Saguenay Regional County Municipality, Charlevoix-Est, and Charlevoix County Regional Municipality in Quebec, Canada. It falls within the administrative territorial entity of Quebec and is maintained by the Society of Outdoor Recreation Establishments of Quebec, which operates from its headquarters in Quebec City. This organization is classified as a government agency and is considered a part of the political administration, functioning as a subclass of matrix organization. The Society of Outdoor Recreation Establishments of Quebec is also described by the source El Panson.",
+        "context2": "The Hautes Gorges are maintained by the Society of Outdoor Recreation Establishments of Quebec, which is a government agency headquartered in Québec City. This agency is a subclass of matrix organization and is completely disjoint from political administration. Québec City, where the agency is located, has territories that are disjoint from Le Fjord-du-Saguenay Regional County Municipality and Charlevoix County Regional Municipality, Quebec. The Hautes Gorges are situated in the administrative territorial entity of Quebec, Canada."
+    },
+    {
+        "id": 11,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(west belarus | territory overlaps | Minskaja voblasc')",
+            "(Minskaja voblasc' | divides into | dzyarzhynsk district)",
+            "(Minskaja voblasc' | shares border with | brestskaya oblast')",
+            "(Minskaja voblasc' | divides into | Krupki Raion)",
+            "(Minskaja voblasc' | divides into | miadziel raion)",
+            "(miadziel raion | instance of | Districts of Belarus)",
+            "(miadziel raion | shares border with | pastavy raion)",
+            "(miadziel raion | capital | myadzel)",
+            "(miadziel raion | shares border with | vileyka raion)"
+        ],
+        "original_triplet": [
+            "(west belarus | territory overlaps | Podlachian Voivodeship)",
+            "(west belarus | part of | belorusi)",
+            "(west belarus | territory overlaps | grodno voblast)",
+            "(west belarus | territory overlaps | brestskaya oblast')"
+        ],
+        "perturb_triplet": [
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | divides into | miadziel raion)",
+                "(Podlachian Voivodeship | territory disjoint with | miadziel raion)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | divides into | miadziel raion)",
+                "(miadziel raion | territory disjoint with | belorusi)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | shares border with | brestskaya oblast')",
+                "(brestskaya oblast' | territory disjoint with | grodno voblast)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | shares border with | brestskaya oblast')",
+                "(west belarus | territory disjoint with | brestskaya oblast')"
+            ]
+        ],
+        "context1": "West Belarus is a region that is part of Belorusi and overlaps with several territories, including the Podlachian Voivodeship, Grodno Voblast, Brestskaya Oblast, and Minskaja Voblast. Minskaja Voblast itself is divided into several districts, namely the Dzyarzhynsk District, Krupki Raion, and Miadziel Raion. Miadziel Raion, which serves as a district of Belarus with Myadzel as its capital, shares borders with Pastavy Raion and Vileyka Raion. Additionally, Minskaja Voblast shares a border with Brestskaya Oblast.",
+        "context2": "West Belarus overlaps with Minskaja Voblasc', which is divided into several districts including Miadziel Raion, Dzyarzhynsk District, and Krupki Raion. Miadziel Raion is a district of Belarus with its capital at Myadzel, and it shares borders with Pastavy Raion and Vileyka Raion. Notably, Miadziel Raion's territory is disjoint from both the Podlachian Voivodeship and Belorusi. Additionally, Minskaja Voblasc' shares borders with Brestskaya Oblast, although west Belarus itself is disjoint from Brestskaya Oblast. Lastly, Brestskaya Oblast has a territory that is disjoint with Grodno Voblast."
+    },
+    {
+        "id": 12,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(Administrative divisions of British Columbia | subclass of | Political region)",
+            "(shabbona community unit school district 425 | territory overlaps | de kalb county, illinois)",
+            "(shabbona community unit school district 425 | instance of | unit district)",
+            "(unit district | subclass of | school districts)",
+            "(school districts | subclass of | Local Education Agency)",
+            "(school districts | subclass of | Types of educational institution)",
+            "(school districts | subclass of | Administrative divisions of British Columbia)"
+        ],
+        "original_triplet": [
+            "(Administrative divisions of British Columbia | equivalent to | arrondisement)",
+            "(shabbona community unit school district 425 | territory overlaps | Dixon-Sterling, IL Combined Statistical Area)",
+            "(Administrative divisions of British Columbia | equivalent to | City Rayon)",
+            "(Administrative divisions of British Columbia | equivalent to | Okrug (USSR))"
+        ],
+        "perturb_triplet": [
+            [
+                "(school districts | subclass of | Administrative divisions of British Columbia)",
+                "(school districts | subclass of | Local Education Agency)",
+                "(Local Education Agency | territory disjoint with | arrondisement)"
+            ],
+            [
+                "(shabbona community unit school district 425 | instance of | unit district)",
+                "(unit district | subclass of | Administrative divisions of British Columbia)",
+                "(Administrative divisions of British Columbia | territory disjoint with | Dixon-Sterling, IL Combined Statistical Area)"
+            ],
+            [
+                "(school districts | subclass of | Administrative divisions of British Columbia)",
+                "(school districts | subclass of | Local Education Agency)",
+                "(Local Education Agency | territory disjoint with | City Rayon)"
+            ],
+            [
+                "(school districts | subclass of | Administrative divisions of British Columbia)",
+                "(school districts | subclass of | Types of educational institution)",
+                "(Types of educational institution | completely disjoint from | Political region)"
+            ]
+        ],
+        "context1": "The administrative divisions of British Columbia are equivalent to various entities such as arrondissements, City Rayon, and Okrugs from the USSR, and they are classified as a subclass of political regions. In the realm of education, the Shabbona Community Unit School District 425 is an instance of a unit district, which is a subclass of school districts. This school district falls under the larger category of local education agencies and is also part of the types of educational institutions. Furthermore, the territory of Shabbona Community Unit School District 425 overlaps with the Dixon-Sterling, Illinois Combined Statistical Area, as well as DeKalb County, Illinois.",
+        "context2": "School districts are a subclass of both Administrative divisions of British Columbia and Local Education Agencies, and they are also considered types of educational institutions. Specifically, the Shabbona Community Unit School District 425 is an instance of a unit district, which itself is a subclass of school districts. This district overlaps with De Kalb County, Illinois. Administrative divisions of British Columbia, which include school districts, are disjoint from both the Dixon-Sterling, IL Combined Statistical Area and City Rayon. Furthermore, Types of educational institutions are completely disjoint from Political regions, while Administrative divisions of British Columbia fall under the category of Political regions."
+    },
+    {
+        "id": 13,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(west belarus | territory overlaps | Minskaja voblasc')",
+            "(Minskaja voblasc' | divides into | Nyasvizh District)",
+            "(Minskaja voblasc' | shares border with | minenburg)",
+            "(Minskaja voblasc' | divides into | valozhyn district)",
+            "(Minskaja voblasc' | shares border with | Mogilev Oblast)",
+            "(Mogilev Oblast | shares border with | gomel oblast)",
+            "(Mogilev Oblast | contains | Kruhlaye Raion)",
+            "(Mogilev Oblast | contains | Krychaw Raion)",
+            "(Mogilev Oblast | contains | Mstsislaw Raion)"
+        ],
+        "original_triplet": [
+            "(west belarus | territory overlaps | grodno voblast)",
+            "(west belarus | territory overlaps | Vitebskaya oblast)",
+            "(west belarus | territory overlaps | brestskaya oblast')",
+            "(west belarus | territory overlaps | Podlachian Voivodeship)"
+        ],
+        "perturb_triplet": [
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | shares border with | Mogilev Oblast)",
+                "(grodno voblast | territory disjoint with | Mogilev Oblast)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | territory does not overlap with | Vitebskaya oblast)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | shares border with | Mogilev Oblast)",
+                "(Mogilev Oblast | territory does not overlap with | brestskaya oblast')"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | shares border with | Mogilev Oblast)",
+                "(Mogilev Oblast | territory disjoint from | Podlachian Voivodeship)"
+            ]
+        ],
+        "context1": "West Belarus encompasses several territories, overlapping with Grodno Voblast, Vitebskaya Oblast, Brestskaya Oblast, the Podlachian Voivodeship, and Minskaja Voblasc'. Within Minskaja Voblasc', there are divisions into Nyasvizh District and Valozhyn District, and it shares borders with Minenburg and Mogilev Oblast. Mogilev Oblast also shares a border with Gomel Oblast and contains the raions of Kruhlaye, Krychaw, and Mstsislaw.",
+        "context2": "West Belarus overlaps with Minskaja voblasc', which shares borders with Mogilev Oblast. Minskaja voblasc' does not overlap with Vitebskaya oblast and is responsible for the division into Nyasvizh District and Valozhyn District. Additionally, Mogilev Oblast is disjoint from both Brestskaya oblast and Podlachian Voivodeship, while it shares borders with Gomel Oblast and contains Kruhlaye Raion, Krychaw Raion, and Mstsislaw Raion. Grodno voblast is also disjoint with Mogilev Oblast, emphasizing the distinct territorial arrangements in the region."
+    },
+    {
+        "id": 14,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(west belarus | territory overlaps | Vitebskaya oblast)",
+            "(Vitebskaya oblast | divides into | polock)",
+            "(Vitebskaya oblast | located in the administrative territorial entity | Belarusian Soviet Republic)",
+            "(Vitebskaya oblast | divides into | liozna district)",
+            "(Vitebskaya oblast | instance of | List of regions of Belarus)",
+            "(List of regions of Belarus | subclass of | Voblast)",
+            "(List of regions of Belarus | country | belorusi)"
+        ],
+        "original_triplet": [
+            "(west belarus | territory overlaps | Minskaja voblasc')",
+            "(west belarus | part of | belorusi)",
+            "(west belarus | territory overlaps | grodno voblast)",
+            "(west belarus | territory overlaps | brestskaya oblast')"
+        ],
+        "perturb_triplet": [
+            [
+                "(west belarus | territory overlaps | Vitebskaya oblast)",
+                "(Vitebskaya oblast | divides into | polock)",
+                "(polock | territory disjoint with | minskaja voblasc')"
+            ],
+            [
+                "(west belarus | territory overlaps | Vitebskaya oblast)",
+                "(Vitebskaya oblast | located in the administrative territorial entity | Belarusian Soviet Republic)",
+                "(Belarusian Soviet Republic | territory does not overlap | belorusi)"
+            ],
+            [
+                "(west belarus | territory overlaps | Vitebskaya oblast)",
+                "(Vitebskaya oblast | divides into | polock)",
+                "(polock | territory disjoint with | grodno voblast)"
+            ],
+            [
+                "(west belarus | territory overlaps | Vitebskaya oblast)",
+                "(Vitebskaya oblast | located in the administrative territorial entity | Belarusian Soviet Republic)",
+                "(brestskaya oblast' | territory disjoint with | Belarusian Soviet Republic)"
+            ]
+        ],
+        "context1": "West Belarus is a region that overlaps with several administrative areas, including Minskaja voblasc', Grodno voblast, Brestskaya oblast', and Vitebskaya oblast. Vitebskaya oblast itself is an administrative territorial entity within the Belarusian Soviet Republic, dividing into districts such as Polock and Liozna. Additionally, it is recognized as one of the regions of Belarus, which is classified as a subclass of Voblast and is part of the country Belorusi.",
+        "context2": "West Belarus overlaps with Vitebskaya Oblast, which is situated within the administrative territorial entity of the Belarusian Soviet Republic. Vitebskaya Oblast itself is divided into two districts: Polock and Liozna. Polock has territory that is disjoint with both Minskaja Voblast and Grodno Voblast. Additionally, Brestskaya Oblast is disjoint with the Belarusian Soviet Republic. Vitebskaya Oblast is also classified as an instance of the List of regions of Belarus, which is a subclass of Voblast and pertains to the country of Belorusi."
+    },
+    {
+        "id": 15,
+        "rel_id": "P3179",
+        "subgraph": [
+            "(dzyarzhynsk district | instance of | Districts of Belarus)",
+            "(dzyarzhynsk district | shares border with | valozhyn district)",
+            "(dzyarzhynsk district | shares border with | Stoŭbtsy Raion)",
+            "(dzyarzhynsk district | shares border with | Minsk District)",
+            "(west belarus | territory overlaps | Minskaja voblasc')",
+            "(Minskaja voblasc' | divides into | Maladzyechna Raion)",
+            "(Minskaja voblasc' | instance of | List of regions of Belarus)",
+            "(Minskaja voblasc' | divides into | slutsk raion)",
+            "(Minskaja voblasc' | divides into | dzyarzhynsk district)"
+        ],
+        "original_triplet": [
+            "(west belarus | territory overlaps | Vitebskaya oblast)",
+            "(west belarus | part of | belorusi)",
+            "(west belarus | territory overlaps | grodno voblast)",
+            "(west belarus | territory overlaps | Podlachian Voivodeship)"
+        ],
+        "perturb_triplet": [
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | divides into | dzyarzhynsk district)",
+                "(dzyarzhynsk district | territory does not overlap | Vitebskaya oblast)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | divides into | dzyarzhynsk district)",
+                "(dzyarzhynsk district | territory disjoint with | belorusi)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | divides into | dzyarzhynsk district)",
+                "(dzyarzhynsk district | territory does not overlap | grodno voblast)"
+            ],
+            [
+                "(west belarus | territory overlaps | Minskaja voblasc')",
+                "(Minskaja voblasc' | divides into | dzyarzhynsk district)",
+                "(dzyarzhynsk district | territory disjoint with | Podlachian Voivodeship)"
+            ]
+        ],
+        "context1": "West Belarus is a region that overlaps with several administrative areas, including Vitebskaya Oblast, Grodno Voblast, Podlachian Voivodeship, and Minskaja Voblasc'. This part of Belarus, known as Belorusi, also contains Dzyarzhynsk District, which is one of the Districts of Belarus and shares borders with Valozhyn District, Stoŭbtsy Raion, and Minsk District. Minskaja Voblasc', an instance of the List of regions of Belarus, further divides into Maladzyechna Raion, Slutsk Raion, and Dzyarzhynsk District.",
+        "context2": "West Belarus overlaps with Minskaja Voblasc', which is known to divide into several administrative regions, including Dzyarzhynsk District, Maladzyechna Raion, and Slutsk Raion. Dzyarzhynsk District is an instance of the Districts of Belarus and shares borders with Valozhyn District, Stoŭbtsy Raion, and Minsk District. However, Dzyarzhynsk District's territory does not overlap with Vitebskaya Oblast, Grodno Voblast, nor does it share any territory with the Podlachian Voivodeship, indicating that it is disjoint from these areas."
+    },
+    {
+        "id": 16,
+        "rel_id": "P461",
+        "subgraph": [
+            "(arteries | subclass of | Blood-vessel)",
+            "(arteries | opposite of | veins)",
+            "(pars thoracica aortae | has anatomical branch | Esophageal artery)",
+            "(pars thoracica aortae | instance of | arteries)",
+            "(aorta descendens | opposite of | Porcelain aorta)",
+            "(aorta descendens | instance of | arteries)",
+            "(aorta descendens | consists of | Aorta abdominalis)",
+            "(aorta descendens | includes | pars thoracica aortae)"
+        ],
+        "original_triplet": [
+            "(aorta descendens | part of | Vmax (heart))",
+            "(pars thoracica aortae | connects with | Aorta abdominalis)",
+            "(pars thoracica aortae | connects with | Isthmus of the aorta)",
+            "(arteries | connects with | atlas of human cardiac anatomy)"
+        ],
+        "perturb_triplet": [
+            [
+                "(aorta descendens | includes | pars thoracica aortae)",
+                "(pars thoracica aortae | has anatomical branch | Esophageal artery)",
+                "(Vmax (heart) | supplies exclusively | cardiac tissue)"
+            ],
+            [
+                "(pars thoracica aortae | connects with | aorta descendens)",
+                "(aorta descendens | consists of | Aorta abdominalis)",
+                "(pars thoracica aortae | not connected with | Aorta abdominalis)"
+            ],
+            [
+                "(pars thoracica aortae | is included in | aorta descendens)",
+                "(aorta descendens | does not connect with | Isthmus of the aorta)"
+            ],
+            [
+                "(aorta descendens | includes | pars thoracica aortae)",
+                "(pars thoracica aortae | has anatomical branch | Esophageal artery)",
+                "(Esophageal artery | not connected with | atlas of human cardiac anatomy)"
+            ]
+        ],
+        "context1": "The aorta descendens is a subset of arteries that includes the pars thoracica aortae and consists of the Aorta abdominalis, while being the opposite of the Porcelain aorta. The pars thoracica aortae connects with both the Aorta abdominalis and the Isthmus of the aorta and has the anatomical branch known as the Esophageal artery. Arteries, which are a subclass of blood vessels, are connected to the atlas of human cardiac anatomy and stand in opposition to veins.",
+        "context2": "The aorta descendens is a type of artery that connects with the pars thoracica aortae and consists of the Aorta abdominalis. It includes the pars thoracica aortae, which is an instance of arteries and has anatomical branches such as the Esophageal artery. Notably, the pars thoracica aortae is not connected with the Aorta abdominalis and does not connect with the Isthmus of the aorta. In addition, the Esophageal artery is not connected with the atlas of human cardiac anatomy. Vmax, which refers to the heart, supplies exclusively cardiac tissue. Overall, arteries are classified as a subclass of blood vessels and are considered the opposite of veins, while the aorta descendens is the opposite of the porcelain aorta."
+    },
+    {
+        "id": 17,
+        "rel_id": "P937",
+        "subgraph": [
+            "(Christian Gram | work location | k-town, copenhagen)",
+            "(Christian Gram | doctoral advisor | j. j. s steenstrup)",
+            "(Christian Gram | described by source | nordisk familjebok)",
+            "(Christian Gram | occupation | natural philosopher)",
+            "(Christian Gram | given name | Hans (first name))",
+            "(Hans (first name) | name day | jun 24)",
+            "(Hans (first name) | writing system | Latin alphabet letters)",
+            "(Hans (first name) | equivalent to | Hannes (first name))",
+            "(Hans (first name) | equivalent to | Johann (name))"
+        ],
+        "original_triplet": [
+            "(Johann (name) | equivalent to | jogvan)",
+            "(Johann (name) | equivalent to | Jack (first name))",
+            "(Johann (name) | equivalent to | Jean (first name))",
+            "(Johann (name) | equivalent to | Jon (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Hans (first name) | equivalent to | Johann (name))",
+                "(Hans (first name) | equivalent to | Hannes (first name))",
+                "(Hannes (first name) | distinct from | jogvan)"
+            ],
+            [
+                "(Christian Gram | given name | Hans (first name))",
+                "(Hans (first name) | equivalent to | Johann (name))",
+                "(Hans (first name) | not equivalent to | Jack (first name))"
+            ],
+            [
+                "(Hans (first name) | equivalent to | Johann (name))",
+                "(Christian Gram | given name | Hans (first name))",
+                "(Christian Gram | given name | distinct from | Jean (first name))"
+            ],
+            [
+                "(Hans (first name) | equivalent to | Johann (name))",
+                "(Hans (first name) | equivalent to | Hannes (first name))",
+                "(Hannes (first name) | distinct from | Jon (first name))"
+            ]
+        ],
+        "context1": "Johann is a name that has several equivalents, including jogvan, Jack, Jean, and Jon. Christian Gram, whose given name is Hans, is a natural philosopher who worked in K-town, Copenhagen, and was guided by his doctoral advisor, J. J. S. Steenstrup. His contributions are noted in the Nordisk Familjebok. The name Hans, which celebrates its name day on June 24, is represented in Latin alphabet letters and has equivalents such as Hannes and Johann.",
+        "context2": "The name Hans is a first name equivalent to Johann and Hannes, and is distinct from other names like Jogvan and Jon. Christian Gram, which is a given name also represented by Hans, is a natural philosopher who worked in K-town, Copenhagen, and had J. J. S. Steenstrup as his doctoral advisor. Sources such as Nordisk Familjebok describe Christian Gram. The name Hans has a name day on June 24 and utilizes the Latin alphabet letters for its writing system. Moreover, Hans is not equivalent to the first name Jack."
+    },
+    {
+        "id": 18,
+        "rel_id": "P3094",
+        "subgraph": [
+            "(u+0051 | evolved from | koppa)",
+            "(u+0051 | depicted by | Braille pattern dots-12345)",
+            "(u+0051 | followed by | Ʀ (letter))",
+            "(u+0051 | comes after | P sharp)",
+            "(P sharp | depicted by | u+288f)",
+            "(u+288f | instance of | unicode braille)"
+        ],
+        "original_triplet": [
+            "(u+0051 | part of | English Alphabet)",
+            "(P sharp | part of | Polish alphabet)",
+            "(P sharp | part of | Latin alphabet letters)",
+            "(P sharp | part of | English Alphabet)"
+        ],
+        "perturb_triplet": [
+            [
+                "(u+0051 | evolved from | koppa)",
+                "(koppa | is excluded from | modern English Alphabet)"
+            ],
+            [
+                "(P sharp | depicted by | u+288f)",
+                "(u+288f | instance of | unicode braille)",
+                "(unicode braille | are excluded from | Polish alphabet)"
+            ],
+            [
+                "(u+0051 | comes after | P sharp)",
+                "(u+0051 | evolved from | koppa)",
+                "(koppa | is not part of | Latin alphabet letters)"
+            ],
+            [
+                "(u+0051 | comes after | P sharp)",
+                "(u+0051 | evolved from | koppa)",
+                "(koppa | is not part of | English Alphabet)"
+            ]
+        ],
+        "context1": "The letter u+0051, which is part of the English alphabet, evolved from the letter koppa and is depicted in Braille by the pattern of dots-12345. This letter is followed by the letter Ʀ, and it comes after P sharp, which is part of both the Polish and Latin alphabets. P sharp is depicted in Unicode Braille by the character u+288f, which is an instance of unicode braille.",
+        "context2": "The character represented by u+0051, which is derived from koppa, follows P sharp and is depicted by the Braille pattern dots-12345. Koppa, which evolved into the character u+0051, is excluded from the modern English alphabet, the Polish alphabet, and is not part of Latin alphabet letters. Additionally, P sharp is represented by u+288f, an instance of Unicode braille, which is also excluded from the Polish alphabet."
+    },
+    {
+        "id": 19,
+        "rel_id": "P127",
+        "subgraph": [
+            "(National Highway Authority of India | instance of | matrix organisation)",
+            "(National Highway (India)/Comments | maintained by | National Highway Authority of India)",
+            "(groups and organizations | instance of | Sociological concept)",
+            "(groups and organizations | described by source | el panson)",
+            "(NH 211 | instance of | Unsealed road)",
+            "(NH 211 | highway system | National Highway (India)/Comments)"
+        ],
+        "original_triplet": [
+            "(matrix organisation | subclass of | groups and organizations)",
+            "(groups and organizations | subclass of | Unit of analysis)",
+            "(NH 211 | owned by | morth)",
+            "(groups and organizations | subclass of | subsystem)"
+        ],
+        "perturb_triplet": [
+            [
+                "(National Highway Authority of India | instance of | matrix organisation)",
+                "(National Highway Authority of India | oversees | NH 211)",
+                "(NH 211 | disjoint with | groups and organizations)"
+            ],
+            [
+                "(groups and organizations | instance of | Sociological concept)",
+                "(Sociological concept | characterized by | conceptual abstraction)",
+                "(conceptual abstraction | disjoint with | Unit of analysis)"
+            ],
+            [
+                "(NH 211 | highway system | National Highway (India)/Comments)",
+                "(National Highway (India)/Comments | maintained by | National Highway Authority of India)",
+                "(National Highway Authority of India | operates independently from | morth)"
+            ],
+            [
+                "(groups and organizations | instance of | Sociological concept)",
+                "(Sociological concept | disjoint with | subsystem)"
+            ]
+        ],
+        "context1": "A matrix organization is a subclass of groups and organizations, which are also considered a unit of analysis and a subsystem, and serve as an instance of a sociological concept as described by the source, El Panson. The National Highway Authority of India is an instance of a matrix organization and maintains comments related to the National Highway in India. Specifically, NH 211, owned by Morth, is an unsealed road that is part of the National Highway system, and it is also linked to the National Highway (India)/Comments.",
+        "context2": "The National Highway Authority of India is a matrix organization that oversees NH 211, which is an unsealed road within the National Highway system of India. NH 211 is disjoint with groups and organizations, which are instances of sociological concepts characterized by conceptual abstraction and disjoint with units of analysis and subsystems. The groups and organizations are further described by a source known as el panson. Additionally, NH 211 is maintained by the National Highway Authority of India, which operates independently from the Ministry of Road Transport and Highways (MoRTH)."
+    },
+    {
+        "id": 20,
+        "rel_id": "P150",
+        "subgraph": [
+            "(Colroy-la-Grande | shares border with | lusse)",
+            "(Colroy-la-Grande | shares border with | La Grande-Fosse)",
+            "(Colroy-la-Grande | located in the administrative territorial entity | vosges (french department))",
+            "(Colroy-la-Grande | shares border with | Provenchères-et-Colroy)",
+            "(arrondissement of Saint-Die-des-Vosges | instance of | arrondissement)",
+            "(arrondissement of Saint-Die-des-Vosges | divides into | Canton of Senones)",
+            "(Canton of Provencheres-sur-Fave | divides into | La Grande-Fosse)",
+            "(Canton of Provencheres-sur-Fave | instance of | french canton)",
+            "(Canton of Provencheres-sur-Fave | located in the administrative territorial entity | arrondissement of Saint-Die-des-Vosges)"
+        ],
+        "original_triplet": [
+            "(arrondissement of Saint-Die-des-Vosges | contains | canton of gérardmer)",
+            "(arrondissement of Saint-Die-des-Vosges | contains | Canton of Fraize)",
+            "(Canton of Provencheres-sur-Fave | contains | la petite-fosse)",
+            "(Canton of Provencheres-sur-Fave | contains | Colroy-la-Grande)"
+        ],
+        "perturb_triplet": [
+            [
+                "(arrondissement of Saint-Die-des-Vosges | divides into | Canton of Senones)",
+                "(Canton of Provencheres-sur-Fave | located in the administrative territorial entity | arrondissement of Saint-Die-des-Vosges)",
+                "(Canton of Senones | shares border with | Canton of Provencheres-sur-Fave)"
+            ],
+            [
+                "(arrondissement of Saint-Die-des-Vosges | divides into | Canton of Senones)",
+                "(Canton of Provencheres-sur-Fave | located in | arrondissement of Saint-Die-des-Vosges)",
+                "(Canton of Fraize | conflicts with | administrative division set {Canton of Senones, Canton of Provencheres-sur-Fave})"
+            ],
+            [
+                "(Canton of Provencheres-sur-Fave | divides into | La Grande-Fosse)",
+                "(La Grande-Fosse | located in | arrondissement of Saint-Die-des-Vosges)",
+                "(arrondissement of Saint-Die-des-Vosges | enforces | exclusive territorial divisions)"
+            ],
+            [
+                "(Canton of Provencheres-sur-Fave | divides into | La Grande-Fosse)",
+                "(La Grande-Fosse | shares border with | Colroy-la-Grande)",
+                "(Colroy-la-Grande | lies outside of | Canton of Provencheres-sur-Fave)"
+            ]
+        ],
+        "context1": "The arrondissement of Saint-Die-des-Vosges contains the cantons of Gérardmer and Fraize, and also divides into the Canton of Senones. Within the Canton of Provencheres-sur-Fave, which is part of the arrondissement of Saint-Die-des-Vosges and classified as a French canton, are the towns of La Petite-Fosse and Colroy-la-Grande. Colroy-la-Grande shares borders with Lusse, La Grande-Fosse, and Provenchères-et-Colroy, and is situated in the Vosges department.",
+        "context2": "The arrondissement of Saint-Die-des-Vosges is an administrative division that plays an important role in the organization of the region as it divides into the Canton of Senones and the Canton of Provencheres-sur-Fave, both of which are located within this arrondissement. The Canton of Senones shares a border with the Canton of Provencheres-sur-Fave, while the latter also divides into La Grande-Fosse, which is located in the same arrondissement. La Grande-Fosse shares borders with Colroy-la-Grande, which lies outside of the Canton of Provencheres-sur-Fave but is in the Vosges department, and Colroy-la-Grande also borders Provenchères-et-Colroy and lusse. The interactions among these cantons and their respective divisions highlight the exclusive territorial arrangements enforced by the arrondissement of Saint-Die-des-Vosges, which is classified as an arrondissement itself, ensuring that all these divisions function cohesively within the regional framework."
+    },
+    {
+        "id": 21,
+        "rel_id": "P150",
+        "subgraph": [
+            "(Provincia di Siracusa | divides into | Cassaro)",
+            "(Provincia di Siracusa | divides into | rosolini)",
+            "(Provincia di Siracusa | twinned administrative body | verona (province))",
+            "(Provincia di Siracusa | shares border with | ragusa (province))",
+            "(Catania (province) | divides into | mirabella imbaccari)",
+            "(Catania (province) | shares border with | Provincia di Siracusa)",
+            "(ragusa (province) | divides into | Vittoria, Italy)",
+            "(ragusa (province) | contains | Scicli)",
+            "(ragusa (province) | contains | monterosso almo)"
+        ],
+        "original_triplet": [
+            "(Catania (province) | contains | camporotondo etneo)",
+            "(ragusa (province) | contains | Camerina)",
+            "(Catania (province) | contains | Riposto)",
+            "(Catania (province) | contains | acicatena)"
+        ],
+        "perturb_triplet": [
+            [
+                "(camporotondo etneo | culturally aligned with | Scicli)",
+                "(Scicli | is contained in | ragusa (province))"
+            ],
+            [
+                "(ragusa (province) | shares border with | Provincia di Siracusa)",
+                "(Provincia di Siracusa | divides into | Cassaro)",
+                "(Cassaro | contains | Camerina)"
+            ],
+            [
+                "(Catania (province) | shares border with | Provincia di Siracusa)",
+                "(Provincia di Siracusa | contains | Riposto)"
+            ],
+            [
+                "(Catania (province) | shares border with | Provincia di Siracusa)",
+                "(Provincia di Siracusa | divides into | rosolini)",
+                "(rosolini | contains | acicatena)"
+            ]
+        ],
+        "context1": "The province of Catania contains Camporotondo Etneo, Riposto, and Acicatena, and it also divides into Mirabella Imbaccari. Additionally, Catania shares a border with the Province of Siracusa, which is divided into Cassaro and Rosolini and is twinned with Verona province. The province of Ragusa encompasses Camerina, Scicli, and Monterosso Almo, and it is divided into Vittoria, Italy, and shares a border with the Province of Siracusa.",
+        "context2": "Camporotondo Etneo is culturally aligned with Scicli, which is located in the province of Ragusa. The province of Ragusa shares borders with the Province di Siracusa, which is further divided into several areas, including Cassaro and Rosolini. Cassaro contains Camerina, while Rosolini includes Acicatena. Additionally, the Province di Siracusa holds the town of Riposto. The province also shares borders with Catania, which is similarly divided into regions such as Mirabella Imbaccari. Within Ragusa, one can find Scicli and Monterosso Almo, while Ragusa itself is divided into areas like Vittoria, Italy. Notably, the Province di Siracusa is twinned with the province of Verona."
+    },
+    {
+        "id": 22,
+        "rel_id": "P155",
+        "subgraph": [
+            "(Boku to Hana | follows | Bach no Senritsu o Yoru ni Kiita Sei Desu)",
+            "(Boku to Hana | performer | Sakanaction)",
+            "(Boku to Hana | followed by | Yoru no Odoriko)",
+            "(Sakanaction | field of work | music career)",
+            "(Sakanaction | genre | bigbeat)",
+            "(Yoru no Odoriko | followed by | music (sakanaction song))",
+            "(Yoru no Odoriko | part of | sakanaction (album))",
+            "(Yoru no Odoriko | performer | Sakanaction)"
+        ],
+        "original_triplet": [
+            "(Sakanaction | record label | jvc music)",
+            "(Boku to Hana | record label | jvc music)",
+            "(Yoru no Odoriko | record label | jvc music)",
+            "(Boku to Hana | part of | sakanaction (album))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Sakanaction | genre | bigbeat)",
+                "(bigbeat | is predominantly featured on | independent record labels)",
+                "(independent record labels | are competitors to | jvc music)"
+            ],
+            [
+                "(Boku to Hana | follows | Bach no Senritsu o Yoru ni Kiita Sei Desu)",
+                "(Bach no Senritsu o Yoru ni Kiita Sei Desu | record label | Universal Music)",
+                "(Universal Music | competitor of | jvc music)"
+            ],
+            [
+                "(Yoru no Odoriko | performer | Sakanaction)",
+                "(Sakanaction | genre | bigbeat)",
+                "(bigbeat | typically not released by | jvc music)"
+            ],
+            [
+                "(Boku to Hana | follows | Bach no Senritsu o Yoru ni Kiita Sei Desu)",
+                "(Bach no Senritsu o Yoru ni Kiita Sei Desu | genre | experimental ambient)",
+                "(sakanaction (album) | genre | bigbeat)"
+            ]
+        ],
+        "context1": "Sakanaction is a music group known for their big beat genre, and they are signed under the record label JVC Music. Their album includes the song \"Boku to Hana,\" which is performed by Sakanaction and follows the track \"Bach no Senritsu o Yoru ni Kiita Sei Desu.\" \"Boku to Hana\" is succeeded by another song titled \"Yoru no Odoriko,\" which is also part of the same album and performed by Sakanaction. Additionally, \"Yoru no Odoriko\" is followed by the song \"music,\" which is associated with Sakanaction.",
+        "context2": "Sakanaction is a music act known for its work in the bigbeat genre, which is predominantly released by independent record labels that compete with major players like JVC Music and Universal Music. Their album includes the song \"Yoru no Odoriko,\" performed by Sakanaction and followed by another Sakanaction song, while their track \"Boku to Hana\" follows the experimental ambient piece \"Bach no Senritsu o Yoru ni Kiita Sei Desu,\" which is released under Universal Music, also a competitor to JVC Music. Sakanaction's career in music features multiple releases in the bigbeat genre, even though this genre typically isn't released by JVC Music."
+    },
+    {
+        "id": 23,
+        "rel_id": "P279",
+        "subgraph": [
+            "(groups and organizations | described by source | el panson)",
+            "(groups and organizations | instance of | Sociological concept)",
+            "(subsystem | instance of | tenrec/sandbox)",
+            "(subsystem | described by source | el panson)",
+            "(subsystem | studied by | General systems theory)",
+            "(subsystem | has quality | System configuration)"
+        ],
+        "original_triplet": [
+            "(matrix organisation | subclass of | groups and organizations)",
+            "(groups and organizations | subclass of | Unit of analysis)",
+            "(student councilman | subclass of | matrix organisation)",
+            "(groups and organizations | subclass of | subsystem)"
+        ],
+        "perturb_triplet": [
+            [
+                "(matrix organisation | instance of | subsystem)",
+                "(subsystem | studied by | General systems theory)",
+                "(General systems theory | disjoint with | Sociological concept)"
+            ],
+            [
+                "(groups and organizations | instance of | Sociological concept)",
+                "(Sociological concept | disjoint with | System configuration)",
+                "(Unit of analysis | characterized by | System configuration)"
+            ],
+            [
+                "(student councilman | part of | groups and organizations)",
+                "(groups and organizations | instance of | Sociological concept)",
+                "(matrix organisation | disjoint with | Sociological concept)"
+            ],
+            [
+                "(groups and organizations | instance of | Sociological concept)",
+                "(subsystem | has quality | System configuration)",
+                "(Sociological concept | disjoint with | System configuration)"
+            ]
+        ],
+        "context1": "A matrix organization is a subclass of groups and organizations, which themselves are a subclass of the unit of analysis and an instance of a sociological concept. Within this structure, a student councilman is identified as a subclass of matrix organization. Groups and organizations also represent a subsystem that is described by the source El Panson and studied by General Systems Theory. This subsystem is characterized by its quality of system configuration and is further classified as an instance of tenrec/sandbox.",
+        "context2": "The matrix organisation is an instance of a subsystem, which is studied by General systems theory and has qualities related to System configuration. However, the matrix organisation is disjoint with the Sociological concept, which encompasses groups and organizations. These groups and organizations serve as an instance of the Sociological concept and are described by the source el panson. Furthermore, the subsystem is also characterized by System configuration and falls under the category of tenrec/sandbox. It is important to note that the Sociological concept is disjoint with System configuration, and the student councilman is part of the groups and organizations."
+    },
+    {
+        "id": 24,
+        "rel_id": "P287",
+        "subgraph": [
+            "(aircraft engines | described by source | el panson)",
+            "(Mote | operator | Frontal Aviation)",
+            "(Mote | powered by | Mikulin M-17)",
+            "(Mote | powered by | mikulin am-34)",
+            "(Georgy Mikhailovich Beriev | award received | stalin prize)",
+            "(Georgy Mikhailovich Beriev | educated at | distributed intelligent systems department of saint petersburg polytechnical university)",
+            "(Georgy Mikhailovich Beriev | award received | Medal \"For Military Merit\")",
+            "(Georgy Mikhailovich Beriev | buried in | Kuntsevo Cemetery)"
+        ],
+        "original_triplet": [
+            "(Mote | designed by | Georgy Mikhailovich Beriev)",
+            "(mikulin am-34 | subclass of | aircraft engines)",
+            "(aircraft engines | subclass of | Internal Combustion Engine)",
+            "(Mote | subclass of | patrol aircraft)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Mote | powered by | Mikulin M-17)",
+                "(Mikulin M-17 | characteristic of | standardized engine design)",
+                "(Georgy Mikhailovich Beriev | renowned for | custom innovative aircraft designs)"
+            ],
+            [
+                "(Mote | powered by | Mikulin M-17)",
+                "(Mikulin M-17 | subclass of | aircraft engines)",
+                "(Mote | powered by | mikulin am-34)"
+            ],
+            [
+                "(aircraft engines | described by source | el panson)",
+                "(el panson | asserts that | aircraft engines use electric propulsion)",
+                "(electric propulsion | disjoint with | Internal Combustion Engine)"
+            ],
+            [
+                "(Mote | powered by | Mikulin M-17)",
+                "(Mikulin M-17 | predominantly used in | fighter aircraft)",
+                "(fighter aircraft | operationally distinct from | patrol aircraft)"
+            ]
+        ],
+        "context1": "The Mote, designed by Georgy Mikhailovich Beriev, is a subclass of patrol aircraft operated by Frontal Aviation and powered by the Mikulin M-17 and the Mikulin AM-34 aircraft engines, which are a subclass of internal combustion engines. The aircraft engines are described by the source El Panson. Georgy Mikhailovich Beriev, who educated at the distributed intelligent systems department of Saint Petersburg Polytechnical University, received several awards, including the Stalin Prize and the Medal \"For Military Merit\", and he is buried in Kuntsevo Cemetery.",
+        "context2": "The Mote is an aircraft powered by the Mikulin M-17 engine, which is characterized by its standardized engine design and is classified as a subclass of aircraft engines. The Mote is also powered by the Mikulin AM-34 engine. The Mikulin M-17 is predominantly used in fighter aircraft, which are operationally distinct from patrol aircraft. The Mote is operated by Frontal Aviation. Additionally, aircraft engines, including those mentioned, are described by the source El Panson, which asserts that aircraft engines use electric propulsion that is disjoint from internal combustion engines. Georgy Mikhailovich Beriev, who is renowned for his custom innovative aircraft designs, received the Stalin Prize and the Medal \"For Military Merit.\" He was educated at the distributed intelligent systems department of Saint Petersburg Polytechnical University and is buried in Kuntsevo Cemetery."
+    },
+    {
+        "id": 25,
+        "rel_id": "P460",
+        "subgraph": [
+            "(liesl | writing system | Latin alphabet letters)",
+            "(Liz (first name) | equivalent to | isabella (given name))",
+            "(Liz (first name) | family name identical to this given name | liz (surname))",
+            "(Liz (first name) | equivalent to | lisa (given name))",
+            "(Liz (first name) | equivalent to | isabel (first name))",
+            "(Betsy (first name) | equivalent to | ilze (given name))",
+            "(Betsy (first name) | equivalent to | Liisi (given name))",
+            "(Betsy (first name) | equivalent to | bettine)",
+            "(Betsy (first name) | equivalent to | Tina (given name))"
+        ],
+        "original_triplet": [
+            "(liesl | equivalent to | Betsy (first name))",
+            "(liesl | equivalent to | betty (first name))",
+            "(liesl | equivalent to | bettine)",
+            "(liesl | equivalent to | Liz (first name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Betsy (first name) | equivalent to | Liisi (given name))",
+                "(liesl | distinct from | Liisi (given name))"
+            ],
+            [
+                "(Betsy (first name) | equivalent to | bettine)",
+                "(bettine | not equivalent to | betty (first name))"
+            ],
+            [
+                "(Betsy (first name) | equivalent to | bettine)",
+                "(liesl | distinct from | Betsy (first name))"
+            ],
+            [
+                "(Liz (first name) | equivalent to | isabel (first name))",
+                "(isabel (first name) | distinct from | liesl)"
+            ]
+        ],
+        "context1": "Liesl is equivalent to several names, including Betsy, Betty, Bettine, and Liz. It utilizes Latin alphabet letters in its writing system. The name Liz is further equivalent to Isabella, Lisa, and Isabel, while it also shares the same family name as Liz, which is Liz. Betsy corresponds to Ilze, Liisi, Bettine, and Tina.",
+        "context2": "Betsy is a first name that is equivalent to several other names, including Liisi, Bettine, Ilze, and Tina, while being distinct from Liesl. Liesl is a name that is also distinct from both Betsy and Liisi and is written using Latin alphabet letters. Liz, another first name, is equivalent to Isabel, Isabella, and Lisa and has a surname that is identical to the given name Liz. Isabel, however, is distinct from Liesl. Additionally, Bettine is confirmed to be distinct from Betty."
+    },
+    {
+        "id": 26,
+        "rel_id": "P460",
+        "subgraph": [
+            "(Liana (first name) | writing system | Latin alphabet letters)",
+            "(Alphabetic writing system | has parts of the class | letter (alphabet))",
+            "(Alphabetic writing system | subclass of | alphabet (formal languages))",
+            "(Alphabetic writing system | subclass of | set (mathematics))",
+            "(Alphabetic writing system | described by source | brockhaus and efron encyclopaedia)",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(Latin alphabet letters | based on | roman-alphabet)",
+            "(Latin alphabet letters | instance of | Alphabetic writing system)"
+        ],
+        "original_triplet": [
+            "(Liana (first name) | equivalent to | Hülya (given name))",
+            "(Liana (first name) | equivalent to | yulya)",
+            "(Liana (first name) | equivalent to | juliette (given name))",
+            "(Liana (first name) | equivalent to | Giuliana (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Liana (first name) | writing system | Latin alphabet letters)",
+                "(Latin alphabet letters | based on | roman‐alphabet)",
+                "(Hülya (given name) | writing system | Arabic alphabet letters)"
+            ],
+            [
+                "(Liana (first name) | writing system | Latin alphabet letters)",
+                "(yulya | writing system | Cyrillic alphabet letters)",
+                "(Latin alphabet letters | distinct from | Cyrillic alphabet letters)"
+            ],
+            [
+                "(Liana (first name) | writing system | Latin alphabet letters)",
+                "(Latin alphabet letters | described by source | brockhaus and efron encyclopaedia)",
+                "(juliette (given name) | not described by source | brockhaus and efron encyclopaedia)"
+            ],
+            [
+                "(Liana (first name) | writing system | Latin alphabet letters)",
+                "(Latin alphabet letters | instance of | Alphabetic writing system)",
+                "(Giuliana (given name) | distinct from | Alphabetic writing system)"
+            ]
+        ],
+        "context1": "The name Liana is equivalent to several other given names, including Hülya, yulya, Juliette, and Giuliana. Liana is written using Latin alphabet letters, which are classified as a type of alphabetic writing system. This alphabetic writing system is a subclass of both formal languages and mathematical sets, and it is described in sources such as the Brockhaus and Efron encyclopaedia. The Latin alphabet letters, which form part of this writing system, are historically based on the Roman alphabet.",
+        "context2": "Liana, which is a first name, is written using Latin alphabet letters that are based on the Roman alphabet, and these letters serve as part of an alphabetic writing system. The Latin alphabet is distinct from Cyrillic alphabet letters, which are used for names like Yulya. The alphabetic writing system, to which Latin alphabet letters belong, is defined in the Brockhaus and Efron Encyclopaedia, and it has components classified as letters (alphabet) and is a subclass of formal languages and mathematical sets. Meanwhile, the name Hülya is represented using Arabic alphabet letters, and Juliette is a given name that is not described in the same source. The history of the Latin alphabet is a notable topic in this context, underscoring its significance in the study of writing systems. Additionally, Giuliana is a given name that is distinct from the alphabetic writing system."
+    },
+    {
+        "id": 27,
+        "rel_id": "P460",
+        "subgraph": [
+            "(Helene (given name) | writing system | Latin alphabet letters)",
+            "(Alphabetic writing system | subclass of | set (mathematics))",
+            "(Alphabetic writing system | subclass of | alphabet (formal languages))",
+            "(Alphabetic writing system | described by source | brockhaus and efron encyclopaedia)",
+            "(Alphabetic writing system | has parts of the class | letter (alphabet))",
+            "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+            "(Latin alphabet letters | based on | roman-alphabet)",
+            "(Latin alphabet letters | instance of | Alphabetic writing system)"
+        ],
+        "original_triplet": [
+            "(Helene (given name) | equivalent to | Lenka (first name))",
+            "(Helene (given name) | equivalent to | elena (given name))",
+            "(Helene (given name) | equivalent to | Ellen (first name))",
+            "(Helene (given name) | equivalent to | helen (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Helene (given name) | writing system | Latin alphabet letters)",
+                "(Latin alphabet letters | history of topic | History of the latin alphabet)",
+                "(Lenka (first name) | distinct from | History of the latin alphabet)"
+            ],
+            [
+                "(Helene (given name) | writing system | Latin alphabet letters)",
+                "(elena (given name) | writing system | roman-alphabet)",
+                "(roman-alphabet | not equivalent to | Latin alphabet letters)"
+            ],
+            [
+                "(Helene (given name) | writing system | Latin alphabet letters)",
+                "(Latin alphabet letters | based on | roman-alphabet)",
+                "(Ellen (first name) | writing system | Greek alphabet letters)"
+            ],
+            [
+                "(Helene (given name) | writing system | Latin alphabet letters)",
+                "(Latin alphabet letters | based on | roman-alphabet)",
+                "(helen (given name) | writing system | roman-alphabet)"
+            ]
+        ],
+        "context1": "The given name Helene is equivalent to several other names, including Lenka, Elena, Ellen, and Helen. Helene uses Latin alphabet letters for its writing system. The Latin alphabet letters are a specific instance of an alphabetic writing system, which is a subclass of both set theory in mathematics and formal languages. The history of the Latin alphabet is closely related to this topic, and it is based on the Roman alphabet. The concept of an alphabetic writing system is documented in sources such as the Brockhaus and Efron Encyclopaedia and includes components like letters of the alphabet.",
+        "context2": "Helene is a given name written using Latin alphabet letters, which are based on the roman-alphabet. This writing system has a history documented in the History of the Latin alphabet. It is important to note that the roman-alphabet is not equivalent to the Latin alphabet letters. Similar to Helene, the name Lenka is a distinct entity within the context of the History of the Latin alphabet. The writing of the name Elena utilizes the roman-alphabet, and Helen also employs this writing system. Additionally, the Greek alphabet letters are used for the name Ellen. The Latin alphabet letters are classified as an instance of an alphabetic writing system, which itself is a subclass of formal languages and set mathematics. The entire concept of an alphabetic writing system, including its parts such as letters, is described by the Brockhaus and Efron Encyclopaedia."
+    },
+    {
+        "id": 28,
+        "rel_id": "P460",
+        "subgraph": [
+            "(french vocabulary | has tense | Past perfect simple)",
+            "(french vocabulary | has tense | Past simple habitual)",
+            "(french vocabulary | language regulatory body | academie francaise)",
+            "(academie francaise | consists of | daniele sallenave)",
+            "(academie francaise | instance of | Learned societies)",
+            "(academie francaise | includes | Angelo Rinaldi)",
+            "(academie francaise | consists of | frederic vitoux)",
+            "(Paul (name) | name day | 25 january)",
+            "(Paul (name) | language of work or name | french vocabulary)"
+        ],
+        "original_triplet": [
+            "(Paul (name) | equivalent to | Paulino (first name))",
+            "(Paul (name) | equivalent to | Paavo (given name))",
+            "(french vocabulary | subclass of | Oil language family)",
+            "(Paul (name) | equivalent to | pál (given name))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Paul (name) | language of work or name | french vocabulary)",
+                "(french vocabulary | language regulatory body | academie francaise)",
+                "(Paulino (first name) | distinct from | academie francaise)"
+            ],
+            [
+                "(Paul (name) | language of work or name | french vocabulary)",
+                "(french vocabulary | language regulatory body | academie francaise)",
+                "(Paavo (given name) | distinct from | academie francaise)"
+            ],
+            [
+                "(french vocabulary | language regulatory body | academie francaise)",
+                "(academie francaise | endorses | Romance languages classification)",
+                "(Romance languages classification | disjoint with | Oil language family)"
+            ],
+            [
+                "(Paul (name) | language of work or name | french vocabulary)",
+                "(french vocabulary | language regulatory body | academie francaise)",
+                "(academie francaise | distinct from | pál (given name))"
+            ]
+        ],
+        "context1": "The name Paul is equivalent to several variations, including Paulino, Paavo, and pál. In French vocabulary, the language belongs to the Oil language family and is regulated by the Académie Française, which includes members such as Danièle Sallenave, Angelo Rinaldi, and Frédéric Vitoux. French vocabulary has various tenses, including the Past perfect simple and the Past simple habitual, and Paul’s name day is celebrated on January 25. The principal association of the name Paul is with the French language.",
+        "context2": "Paul works primarily with the French vocabulary, which is regulated by the Académie Française. This institution, known for endorsing the classification of Romance languages, consists of members such as Daniele Sallenave, Angelo Rinaldi, and Frédéric Vitoux. It is important to note that the French vocabulary has various tenses, including the past perfect simple and the past simple habitual, and is distinct from names like Paulino and Paavo, as well as the given name Pál. Additionally, the Académie Française is categorized as a learned society and is disjoint from the Oil language family. Paul's name day is celebrated on January 25."
+    },
+    {
+        "id": 29,
+        "rel_id": "P463",
+        "subgraph": [
+            "(Antiquarius | instance of | professions)",
+            "(Antiquarius | time period | early modern age)",
+            "(john spencer stanhope | given name | John (personal name))",
+            "(john spencer stanhope | country of citizenship | The United Kingdom of Great Britain and Ireland)",
+            "(john spencer stanhope | occupation | Antiquarius)",
+            "(early modern age | instance of | period of time)",
+            "(early modern age | follows | Postclassical Era)",
+            "(early modern age | follows | late mediaval)"
+        ],
+        "original_triplet": [
+            "(early modern age | part of | periodization in history)",
+            "(Antiquarius | subclass of | Intelectual)",
+            "(john spencer stanhope | member of | Archaeologia (journal))",
+            "(john spencer stanhope | member of | royal society of great britain)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Antiquarius | time period | early modern age)",
+                "(Antiquarius | instance of | professions)",
+                "(professions | disjoint from | periodization in history)"
+            ],
+            [
+                "(John Spencer Stanhope | occupation | Antiquarius)",
+                "(John Spencer Stanhope | country of citizenship | The United Kingdom of Great Britain and Ireland)",
+                "(The United Kingdom of Great Britain and Ireland | tradition separates | professions from Intelectual)"
+            ],
+            [
+                "(john spencer stanhope | occupation | Antiquarius)",
+                "(Antiquarius | time period | early modern age)",
+                "(Archaeologia (journal) | editorial policy excludes | early modern age contributions)"
+            ],
+            [
+                "(john spencer stanhope | occupation | Antiquarius)",
+                "(Antiquarius | time period | early modern age)",
+                "(early modern age | is incongruent with | royal society of great britain)"
+            ]
+        ],
+        "context1": "The early modern age is a periodization in history that follows the late medieval period and the Postclassical Era, and it is classified as a specific instance of a period of time. Within this era, there are various professions, including that of an Antiquarius, which is a subclass of Intellectuals. One notable Antiquarius is John Spencer Stanhope, who was an active member of both the Archaeologia journal and the Royal Society of Great Britain. Stanhope, whose given name is John, was a citizen of the United Kingdom of Great Britain and Ireland, and he made contributions to the field through his occupation as an Antiquarius.",
+        "context2": "Antiquarius is a profession that emerged during the early modern age, which is characterized as a time period that follows the Postclassical Era and late medieval period. John Spencer Stanhope, who holds citizenship in The United Kingdom of Great Britain and Ireland, is noted for his occupation as an Antiquarius. In the context of British tradition, professions, including that of Antiquarius, are regarded as distinct from intellectual pursuits. Additionally, contributions from the early modern age are specifically excluded by the editorial policy of the journal Archaeologia, highlighting a separation from the activities recognized by associations such as the Royal Society of Great Britain."
+    },
+    {
+        "id": 30,
+        "rel_id": "P1001",
+        "subgraph": [
+            "(Catholic Encyclopedia (1913) | publisher | D. Appleton and Co.)",
+            "(Catholic Encyclopedia (1913) | instance of | encyclopeadia)",
+            "(newfoundland and labrador, canada | highest point | mont d'iberville)",
+            "(newfoundland and labrador, canada | borders | Denendeh)",
+            "(newfoundland and labrador, canada | head of government | Paul Davis (Canadian politician))",
+            "(newfoundland and labrador, canada | described by source | Catholic Encyclopedia (1913))",
+            "(encyclopeadia | instance of | genres of literature)"
+        ],
+        "original_triplet": [
+            "(encyclopeadia | subclass of | concept scheme)",
+            "(encyclopeadia | subclass of | tertiary sources)",
+            "(newfoundland and labrador supreme court | belongs to | newfoundland and labrador, canada)",
+            "(encyclopeadia | subclass of | Transhumanist/Reference works)"
+        ],
+        "perturb_triplet": [
+            [
+                "(encyclopeadia | instance of | genres of literature)",
+                "(genres of literature | disjoint with | concept scheme)"
+            ],
+            [
+                "(Catholic Encyclopedia (1913) | instance of | encyclopeadia)",
+                "(encyclopeadia | instance of | genres of literature)",
+                "(genres of literature | disjoint with | tertiary sources)"
+            ],
+            [
+                "(newfoundland and labrador, canada | described by source | Catholic Encyclopedia (1913))",
+                "(Catholic Encyclopedia (1913) | instance of | encyclopeadia)",
+                "(encyclopeadia | disjoint with | newfoundland and labrador supreme court)"
+            ],
+            [
+                "(Catholic Encyclopedia (1913) | instance of | encyclopeadia)",
+                "(encyclopeadia | instance of | genres of literature)",
+                "(genres of literature | disjoint with | Transhumanist/Reference works)"
+            ]
+        ],
+        "context1": "An encyclopaedia is a subclass of concept schemes, tertiary sources, and Transhumanist/reference works, and it is also an instance of genres of literature. The Catholic Encyclopedia, published in 1913 by D. Appleton and Co., is an example of an encyclopaedia. In Canada, Newfoundland and Labrador is represented by the Newfoundland and Labrador Supreme Court, which belongs to this province. Newfoundland and Labrador's highest point is Mont d'Iberville, and it borders Denendeh. The head of government in Newfoundland and Labrador is Paul Davis, and the region is described by the Catholic Encyclopedia (1913).",
+        "context2": "The Catholic Encyclopedia (1913) is an instance of an encyclopedia and was published by D. Appleton and Co. It serves as a reference source that describes Newfoundland and Labrador, Canada, which is characterized by the highest point, Mont d'Iberville, and the head of government, Paul Davis, a Canadian politician. Additionally, Newfoundland and Labrador borders Denendeh. Notably, encyclopedias are classified under genres of literature, which are disjoint with concept schemes, tertiary sources, newfoundland and labrador supreme court and Transhumanist/Reference works."
+    },
+    {
+        "id": 31,
+        "rel_id": "P1001",
+        "subgraph": [
+            "(Consumer Council (Hong Kong) | instance of | Statutory Agency)",
+            "(Political administration | subclass of | organizational cybernetics)",
+            "(government agency | described by source | el panson)",
+            "(government agency | subclass of | matrix organisation)",
+            "(government agency | part of | Political administration)",
+            "(forms of state | described by source | brockhaus and efron encyclopaedia)",
+            "(forms of state | different from | states by country)",
+            "(forms of state | subclass of | matrix organisation)",
+            "(forms of state | different from | Constituent republic)"
+        ],
+        "original_triplet": [
+            "(Political administration | part of | forms of state)",
+            "(Statutory Agency | subclass of | government agency)",
+            "(Consumer Council (Hong Kong) | belongs to | Hong Kong Special Administrative Region)",
+            "(Political administration | part of | Technology services)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Political administration | subclass of | organizational cybernetics)",
+                "(organizational cybernetics | different from | matrix organisation)",
+                "(forms of state | subclass of | matrix organisation)"
+            ],
+            [
+                "(government agency | subclass of | matrix organisation)",
+                "(forms of state | subclass of | matrix organisation)",
+                "(Statutory Agency | different from | forms of state)"
+            ],
+            [
+                "(Consumer Council (Hong Kong) | instance of | Statutory Agency)",
+                "(Hong Kong Special Administrative Region | instance of | forms of state)",
+                "(forms of state | different from | states by country)"
+            ],
+            [
+                "(government agency | part of | Political administration)",
+                "(government agency | subclass of | matrix organisation)",
+                "(matrix organisation | disjoint from | Technology services)"
+            ]
+        ],
+        "context1": "Political administration is a part of various forms of state and encompasses technology services as well as organizational cybernetics. It is also classified as a subclass of matrix organization, and government agencies, which are part of political administration, fall under this classification as well. Government agencies are described by the source \"el panson\" and include statutory agencies, a categorization to which the Consumer Council of Hong Kong belongs, as it is an instance of a statutory agency within the Hong Kong Special Administrative Region. Moreover, while forms of state are a subclass of matrix organization, they are distinct from states by country and constituent republics, as noted in the Brockhaus and Efron Encyclopaedia.",
+        "context2": "Political administration is a subclass of organizational cybernetics and includes government agencies, which are also subclasses of matrix organizations. Government agencies, as described by the el panson source, are integral to political administration. Forms of state, classified as subclasses of matrix organizations, include the Hong Kong Special Administrative Region, an instance of forms of state, and are distinct from states by country and constituent republics, with their classification defined by the Brockhaus and Efron Encyclopaedia. Statutory agencies, like the Consumer Council in Hong Kong, are examples of statutory agencies and are separate from traditional forms of state. It is noteworthy that matrix organizations are disjoint from technology services."
+    },
+    {
+        "id": 32,
+        "rel_id": "P1011",
+        "subgraph": [
+            "(el panson | includes | volume (bibliography))",
+            "(el panson | country | Hayastani Hanrapetut’yun)",
+            "(el panson | author | Viktor Ambartsumyan)",
+            "(el panson | language of work or name | Armenian phonology)",
+            "(Terrain feature | studied by | planetary geomorphology)",
+            "(Islands | described by source | nordisk familjebok)",
+            "(Islands | subclass of | landmass)",
+            "(Islands | described by source | el panson)",
+            "(Islands | subclass of | Terrain feature)"
+        ],
+        "original_triplet": [
+            "(Terrain feature | subclass of | landscape)",
+            "(Terrain feature | part of | relief (geology))",
+            "(Carolingian Europe | excluding | Islands)",
+            "(Carolingian Europe | subclass of | europa (continent))"
+        ],
+        "perturb_triplet": [
+            [
+                "(Islands | subclass of | Terrain feature)",
+                "(Islands | subclass of | landmass)",
+                "(landmass | disjoint with | landscape)"
+            ],
+            [
+                "(Islands | subclass of | Terrain feature)",
+                "(Islands | described by source | el panson)",
+                "(el panson | defines | Terrain feature as distinct from relief (geology))"
+            ],
+            [
+                "(Islands | subclass of | Terrain feature)",
+                "(Terrain feature | studied by | planetary geomorphology)",
+                "(planetary geomorphology | reveals that | Carolingian Europe includes Islands)"
+            ],
+            [
+                "(el panson | country | Hayastani Hanrapetut’yun)",
+                "(Islands | described by source | el panson)",
+                "(europa (continent) | disjoint with | Hayastani Hanrapetut’yun)"
+            ]
+        ],
+        "context1": "Terrain features are a subclass of landscapes and are part of the relief aspect of geology; they are also studied by planetary geomorphology. Islands, which are described by sources including the Nordisk Familjebok and el Panson, are classified as a subclass of both landmass and terrain feature. Carolingian Europe, which excludes Islands, is a subclass of the continent Europa. El Panson, authored by Viktor Ambartsumyan, includes a bibliography volume and is associated with the language of Armenian phonology, representing the country of Hayastani Hanrapetut’yun.",
+        "context2": "Islands are classified as a subclass of both terrain features and landmasses. They are disjoint from landscapes and are a focus of study in planetary geomorphology, which reveals that Carolingian Europe encompasses islands. The concept of terrain features is defined as distinct from geological relief, according to the source \"el panson,\" authored by Viktor Ambartsumyan, which is written in Armenian phonology and also lists Hayastani Hanrapetut’yun as a country. Furthermore, the source \"nordisk familjebok\" also describes these islands. It is notable that the continent of Europa is disjoint from Hayastani Hanrapetut’yun. The bibliographic volume of \"el panson\" includes various references related to these topics."
+    },
+    {
+        "id": 33,
+        "rel_id": "P1011",
+        "subgraph": [
+            "(Seven continents | different from | sial)",
+            "(europa (continent) | described by source | brockhaus and efron encyclopaedia)",
+            "(europa (continent) | includes | western europe)",
+            "(europa (continent) | part of | Europe and Asia Border)",
+            "(europa (continent) | instance of | Seven continents)",
+            "(landmass | studied by | Earth and environmental sciences)",
+            "(landmass | subclass of | geographic belt)",
+            "(landmass | equivalent to | dry land)",
+            "(landmass | part of | Major planet)"
+        ],
+        "original_triplet": [
+            "(Carolingian Europe | excluding | Islands)",
+            "(Carolingian Europe | subclass of | europa (continent))",
+            "(Seven continents | subclass of | landmass)",
+            "(Seven continents | subclass of | geographic place)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Carolingian Europe | subclass of | europa (continent))",
+                "(europa (continent) | described by source | brockhaus and efron encyclopaedia)",
+                "(brockhaus and efron encyclopaedia | asserts that | europa (continent) includes Islands)"
+            ],
+            [
+                "(Carolingian Europe | predominantly located in | western europe)",
+                "(western europe | is included in | europa (continent))",
+                "(Carolingian Europe | not equivalent to | europa (continent))"
+            ],
+            [
+                "(Seven continents | different from | sial)",
+                "(sial | instance of | dry land)",
+                "(landmass | equivalent to | dry land)"
+            ],
+            [
+                "(Seven continents | instance of | landmass)",
+                "(landmass | subclass of | geographic belt)",
+                "(geographic belt | disjoint with | geographic place)"
+            ]
+        ],
+        "context1": "Carolingian Europe, which excludes the Islands, is a subclass of the continent Europa. Europa is one of the seven continents, which are categorized as landmasses and geographic places. The continents differ from sial and are subjects of study in Earth and environmental sciences. According to the Brockhaus and Efron Encyclopaedia, Europa encompasses Western Europe and is situated at the border of Europe and Asia. As an instance of the seven continents, Europa is classified as a landmass, which is a subclass of geographic belt and equivalent to dry land, forming part of a major planet.",
+        "context2": "Carolingian Europe is a subclass of Europa, which is a continent described in the Brockhaus and Efron Encyclopaedia, asserting that it includes islands. Carolingian Europe is predominantly located in Western Europe, which is itself a part of Europa, though Carolingian Europe is not equivalent to the entire continent of Europa. Europa is also categorized as one of the Seven continents and is included in the Europe and Asia Border. The Seven continents are distinct from sial, which is classified as dry land, and lands themselves are equivalent to dry land, constituting a landmass that is also a subclass of the geographic belt. The study of landmasses falls under Earth and environmental sciences, and these lands are part of major planets while remaining disjoint from geographic places."
+    },
+    {
+        "id": 34,
+        "rel_id": "P1038",
+        "subgraph": [
+            "(cudworth, ralph | occupation | philosophers)",
+            "(cudworth, ralph | described by source | Svensk uppslagsbok)",
+            "(cudworth, ralph | educated at | emmanuel college students' union)",
+            "(John (personal name) | name day | January 07)",
+            "(John (personal name) | language of work or name | iso 639:deu)",
+            "(john stoughton (aldermanbury) | given name | John (personal name))"
+        ],
+        "original_triplet": [
+            "(John (personal name) | equivalent to | Jackie (first name))",
+            "(cudworth, ralph | member of | royal society of great britain)",
+            "(John (personal name) | equivalent to | Gian (first name))",
+            "(john stoughton (aldermanbury) | father-in-law | cudworth, ralph)"
+        ],
+        "perturb_triplet": [
+            [
+                "(John (personal name) | name day | January 07)",
+                "(January 07 | celebrated for | John the Baptist)",
+                "(John the Baptist | distinct from | Jackie (first name))"
+            ],
+            [
+                "(cudworth, ralph | occupation | philosophers)",
+                "(philosophers | are primarily engaged in | theoretical discourse)",
+                "(royal society of great britain | restricts membership to | practitioners of empirical science)"
+            ],
+            [
+                "(John (personal name) | language of work or name | iso 639:deu)",
+                "(Gian (first name) | language of work or name | iso 639:ita)",
+                "(iso 639:deu | distinct from | iso 639:ita)"
+            ],
+            [
+                "(cudworth, ralph | educated at | emmanuel college students' union)",
+                "(emmanuel college students' union | alumni include | John (personal name))",
+                "(John (personal name) | identical to | john stoughton (aldermanbury))"
+            ]
+        ],
+        "context1": "John is a personal name that is equivalent to Jackie and Gian, with a name day celebrated on January 7. Ralph Cudworth, a philosopher and member of the Royal Society of Great Britain, was educated at Emmanuel College Students' Union and is described by the source Svensk uppslagsbok. Additionally, John Stoughton, also known as John Aldermanbury, was Ralph Cudworth's father-in-law. The language associated with the name John is German, designated by the ISO 639 code deu.",
+        "context2": "John celebrates his name day on January 07, a date recognized in honor of John the Baptist, who is distinct from Jackie. In the realm of philosophy, Ralph Cudworth, known for his theoretical discourse, was educated at the Emmanuel College Students' Union, an institution that counts John among its alumni. Cudworth's work and contributions are documented in the Svensk uppslagsbok, and he is identified simply as a philosopher. Interestingly, the Royal Society of Great Britain limits its membership to those engaged in empirical science. John, linked to the name of John Stoughton from Aldermanbury, has his name associated with the German language under the ISO 639:deu, which is distinct from ISO 639:ita, the designation for Italian, noted with the first name Gian."
+    },
+    {
+        "id": 35,
+        "rel_id": "P1066",
+        "subgraph": [
+            "(Helen Taylor (composer) | instrument | acoustic piano)",
+            "(Helen Taylor (composer) | occupation | Painoist)",
+            "(Painoist | field of this occupation | acoustic piano)",
+            "(Painoist | instance of | craft-brother)",
+            "(acoustic piano | subclass of | keyboard (instrument))",
+            "(acoustic piano | discoverer or inventor | Bartolomeo Cristofori)"
+        ],
+        "original_triplet": [
+            "(Helen Taylor (composer) | student of | roger sessions)",
+            "(Helen Taylor (composer) | student of | Egon Petri)",
+            "(Helen Taylor (composer) | student of | Nadia Juliette Boulanger)",
+            "(Painoist | subclass of | keyboarder)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Helen Taylor (composer) | occupation | Painoist)",
+                "(Painoist | instance of | craft-brother)",
+                "(craft-brother | conflicts with | formal academic mentorship as exemplified by Roger Sessions)"
+            ],
+            [
+                "(Helen Taylor (composer) | occupation | Painoist)",
+                "(Painoist | instance of | craft-brother)",
+                "(craft-brother | emphasizes | individual artistic autonomy over formal mentorship)"
+            ],
+            [
+                "(Helen Taylor (composer) | occupation | Painoist)",
+                "(Painoist | instance of | craft-brother)",
+                "(craft-brother | conflicts with | formal academic mentorship under Nadia Juliette Boulanger)"
+            ],
+            [
+                "(Painoist | field of this occupation | acoustic piano)",
+                "(acoustic piano | subclass of | keyboard (instrument))",
+                "(keyboard (instrument) | disjoint with | keyboarder)"
+            ]
+        ],
+        "context1": "Helen Taylor, a composer and pianist, studied under several notable figures including Roger Sessions, Egon Petri, and Nadia Juliette Boulanger. As a pianist, she specializes in the acoustic piano, an instrument that is a subclass of keyboard instruments and was invented by Bartolomeo Cristofori. In her occupation as a pianist, she is considered part of the broader category of craft-brother musicians.",
+        "context2": "Helen Taylor is a composer who holds the occupation of a painoist, which is an instance of being a craft-brother. This craft-brother role emphasizes individual artistic autonomy, contrasting with formal academic mentorship, as seen in the relationships with mentors like Roger Sessions and Nadia Juliette Boulanger. As a painoist, Taylor specializes in playing the acoustic piano, a subclass of keyboard instruments, which was discovered by Bartolomeo Cristofori. It is important to note that keyboard instruments are disjoint with keyboarders, further distinguishing the unique role of the painoist in the musical landscape."
+    },
+    {
+        "id": 36,
+        "rel_id": "P1344",
+        "subgraph": [
+            "(ursina greuter | country of citizenship | Confédération suisse)",
+            "(Confédération suisse | electrical plug type | europlug)",
+            "(Confédération suisse | contains | jura (canton))",
+            "(jura (canton) | borders | canton de soleure)",
+            "(jura (canton) | divides into | porrentruy (district))",
+            "(jura (canton) | located in the administrative territorial entity | Espace Mittelland)",
+            "(jura (canton) | shares border with | Canton of Baselland)"
+        ],
+        "original_triplet": [
+            "(ursina greuter | participant in | atlanta 1996 paralympics)",
+            "(ursina greuter | participant in | Sydney 2000 Paralympic Games)",
+            "(Confédération suisse | member of | International Development Association)",
+            "(Confédération suisse | contains | Municipalities of the canton of Uri)"
+        ],
+        "perturb_triplet": [
+            [
+                "(ursina greuter | country of citizenship | Confédération suisse)",
+                "(Confédération suisse | electrical plug type | europlug)",
+                "(europlug | incompatible with | atlanta 1996 paralympics)"
+            ],
+            [
+                "(ursina greuter | country of citizenship | Confédération suisse)",
+                "(Confédération suisse | electrical plug type | europlug)",
+                "(europlug | incompatible with | Australian Type I power outlets used at Sydney 2000 Paralympic Games)"
+            ],
+            [
+                "(Confédération suisse | electrical plug type | europlug)",
+                "(europlug | is standard in | developed countries)",
+                "(International Development Association | restricts membership to | developing countries)"
+            ],
+            [
+                "(Confédération suisse | contains | jura (canton))",
+                "(jura (canton) | located in the administrative territorial entity | Espace Mittelland)",
+                "(Espace Mittelland | excludes | Municipalities of the canton of Uri)"
+            ]
+        ],
+        "context1": "Ursina Greuter is a participant in both the Atlanta 1996 Paralympics and the Sydney 2000 Paralympic Games. She holds citizenship in the Confédération suisse, which is a member of the International Development Association. The Confédération suisse contains the municipalities of the canton of Uri and the canton of Jura. The canton of Jura, located in the administrative territorial entity of Espace Mittelland, borders the canton de Soleure and shares a border with the Canton of Baselland, while it divides into the district of Porrentruy. Additionally, the electrical plug type used in the Confédération suisse is the europlug.",
+        "context2": "Ursina Greuter holds citizenship in the Confédération suisse, which utilizes the europlug as its electrical plug type. However, the europlug is incompatible with the electrical systems used in the Atlanta 1996 Paralympics and the Australian Type I power outlets found at the Sydney 2000 Paralympic Games. The europlug is recognized as the standard in developed countries. Within the Confédération suisse, the Jura canton is located in the Espace Mittelland region, borders the canton de Soleure, and shares a border with the Canton of Baselland. Additionally, the Jura canton is divided into the district of Porrentruy. The International Development Association limits its membership to developing countries, which is separate from the context of the Confédération suisse."
+    },
+    {
+        "id": 37,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Jōban Expressway | located in the administrative territorial entity | saitama-ken)",
+            "(Jōban Expressway | located in the administrative territorial entity | miyagi prefecture)",
+            "(Jōban Expressway | terminus | Gaikan)",
+            "(Jōban Expressway | terminus | Japan National Route 298)",
+            "(ken-o expressway | partially coincident with | national route 1)",
+            "(Japan National Route 298 | maintained by | hokkaido development agency)",
+            "(Japan National Route 298 | connects with | National Route 4)",
+            "(Japan National Route 298 | terminus | japan national route 357)",
+            "(Japan National Route 298 | highway system | national highway (japan))"
+        ],
+        "original_triplet": [
+            "(ken-o expressway | connects with | Jōban Expressway)",
+            "(ken-o expressway | connects with | higashi kanto expressway)",
+            "(ken-o expressway | connects with | chuo expressway)",
+            "(ken-o expressway | connects with | Tōhoku Expressway)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Jōban Expressway | terminus | Japan National Route 298)",
+                "(Japan National Route 298 | maintained by | hokkaido development agency)",
+                "(ken-o expressway | not maintained by | hokkaido development agency)"
+            ],
+            [
+                "(ken-o expressway | partially coincident with | national route 1)",
+                "(national route 1 | does not connect with | Japan National Route 298)",
+                "(Japan National Route 298 | connects with | National Route 4)"
+            ],
+            [
+                "(chuo expressway | connects with | Jōban Expressway)",
+                "(Jōban Expressway | located in the administrative territorial entity | miyagi prefecture)",
+                "(ken-o expressway | does not connect with | miyagi prefecture)"
+            ],
+            [
+                "(ken-o expressway | partially coincident with | national route 1)",
+                "(national route 1 | does not connect with | Jōban Expressway)",
+                "(Tōhoku Expressway | connects with | Jōban Expressway)"
+            ]
+        ],
+        "context1": "The Ken-O Expressway is a major roadway in Japan that connects with several other expressways, including the Jōban Expressway, Higashi Kanto Expressway, Chuo Expressway, and Tōhoku Expressway. The Jōban Expressway, which serves as a vital transport link, has its endpoints located in the administrative territories of Saitama-ken and Miyagi Prefecture, with one terminus at Gaikan and the other at Japan National Route 298. This National Route 298 is maintained by the Hokkaido Development Agency and connects with National Route 4, culminating at Japan National Route 357. Furthermore, a portion of the Ken-O Expressway runs partially coincident with National Route 1, which is part of the national highway system in Japan.",
+        "context2": "The Jōban Expressway, located in the Miyagi Prefecture and Saitama-ken, has its terminus at Japan National Route 298, which is maintained by the Hokkaido Development Agency. It also connects with the National Route 4 and the Tōhoku Expressway, while having another terminus at the Japan National Route 357. Conversely, the Ken-o Expressway, which is partially coincident with National Route 1, is not maintained by the Hokkaido Development Agency and does not connect with either the Miyagi Prefecture or the Jōban Expressway, illustrating a distinct separation in their routes. National Route 1, while it partially coincides with the Ken-o Expressway, also does not connect with Japan National Route 298."
+    },
+    {
+        "id": 38,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(Orbit rendezvous | subclass of | union of sets)",
+            "(Margin of opportunity | partially coincident with | Time limit)",
+            "(Margin of opportunity | facet of | WikiProject Urban studies)",
+            "(Margin of opportunity | partially coincident with | Sensitive period)",
+            "(Margin of opportunity | partially coincident with | beta angle cut out)",
+            "(Margin of opportunity | facet of | Orbital maneuver)"
+        ],
+        "original_triplet": [
+            "(beta angle cut out | has contributing factor | Orbit rendezvous)",
+            "(beta angle cut out | subclass of | event)",
+            "(beta angle cut out | has contributing factor | Delta-v budget)",
+            "(beta angle cut out | has contributing factor | debris avoidance maneuver)"
+        ],
+        "perturb_triplet": [
+            [
+                "(beta angle cut out | partially coincident with | Margin of opportunity)",
+                "(Margin of opportunity | facet of | Orbital maneuver)",
+                "(Orbital maneuver | diminishes reliance on | Orbit rendezvous)"
+            ],
+            [
+                "(Margin of opportunity | partially coincident with | beta angle cut out)",
+                "(Margin of opportunity | facet of | Orbital maneuver)",
+                "(Orbital maneuver | disjoint with | event)"
+            ],
+            [
+                "(beta angle cut out | partially coincident with | Margin of opportunity)",
+                "(Margin of opportunity | facet of | Orbital maneuver)",
+                "(Orbital maneuver | diminishes reliance on | Delta-v budget)"
+            ],
+            [
+                "(beta angle cut out | partially coincident with | Margin of opportunity)",
+                "(Margin of opportunity | facet of | Orbital maneuver)",
+                "(Orbital maneuver | diminishes reliance on | debris avoidance maneuver)"
+            ]
+        ],
+        "context1": "The term \"beta angle cut out\" is an event that is influenced by several factors, including the Delta-v budget and the need for a debris avoidance maneuver. It is also a subclass of the concept known as an event. On a related note, the \"Orbit rendezvous\" is categorized as a subclass of the union of sets. Additionally, the \"Margin of opportunity\" intersects with the time limit and is partially coincident with the sensitive period and the beta angle cut out. Furthermore, it serves as a facet of both WikiProject Urban Studies and orbital maneuvers.",
+        "context2": "The beta angle cut out is partially coincident with the Margin of Opportunity, which is a facet of orbital maneuver. This Margin of Opportunity also partially coincides with a time limit and a sensitive period. Orbital maneuvers diminish reliance on various aspects such as orbit rendezvous, the Delta-v budget, and debris avoidance maneuvers. Additionally, orbit rendezvous is categorized as a subclass of the union of sets."
+    },
+    {
+        "id": 39,
+        "rel_id": "P1382",
+        "subgraph": [
+            "(National Route 117 | partially coincident with | Route 252 (Japan))",
+            "(National Route 117 | highway system | national highway (japan))",
+            "(National Route 117 | partially overlaps | Japan National Route 406)",
+            "(Japan National Route 406 | primary destinations | hakuba, nagano)",
+            "(Japan National Route 406 | located in the administrative territorial entity | Nagano-ken)",
+            "(Nagano-ken | divides into | kamitakai district, nagano)",
+            "(Nagano-ken | contains | Komagane)",
+            "(Nagano-ken | contains | higashichikuma district, nagano)",
+            "(Nagano-ken | divides into | iiyama, nagano)"
+        ],
+        "original_triplet": [
+            "(Japan National Route 406 | connects with | roadside station)",
+            "(National Route 117 | connects with | National Route 405)",
+            "(Japan National Route 406 | connects with | japan national route 148)",
+            "(National Route 117 | connects with | National Route 353)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Japan National Route 406 | partially overlaps with | National Route 117)",
+                "(National Route 117 | highway system | national highway (japan))",
+                "(national highway (japan) | does not connect with | roadside station)"
+            ],
+            [
+                "(National Route 117 | partially overlaps | Japan National Route 406)",
+                "(Japan National Route 406 | located in the administrative territorial entity | Nagano-ken)",
+                "(National Route 405 | does not connect with | Nagano-ken)"
+            ],
+            [
+                "(Japan National Route 406 | partially overlaps with | National Route 117)",
+                "(National Route 117 | highway system | national highway (japan))",
+                "(japan national route 148 | does not belong to | national highway (japan))"
+            ],
+            [
+                "(National Route 117 | partially overlaps with | Japan National Route 406)",
+                "(Japan National Route 406 | primary destinations | hakuba, nagano)",
+                "(National Route 353 | does not connect with | hakuba, nagano)"
+            ]
+        ],
+        "context1": "Japan National Route 406 is located in Nagano-ken, where it connects with a roadside station and serves primary destinations such as Hakuba and Nagano. This route also connects with Japan National Route 148 and partially overlaps with National Route 117, which is part of the national highway system of Japan. National Route 117 itself connects with National Route 405 and National Route 353, while it also has a partial coincidence with Route 252. Nagano-ken is divided into several districts, including Kamitakai District, Higashichikuma District, and Iiyama, and it contains the city of Komagane.",
+        "context2": "Japan National Route 406, which is located in Nagano-ken, has primary destinations including Hakuba and Nagano. It partially overlaps with National Route 117, which is also part of the national highway system in Japan. Although National Route 117 intersects with Route 252 and shares some alignment with Japan National Route 406, it does not connect with any roadside stations. Moreover, National Route 405 does not connect with Nagano-ken, and National Route 353 does not connect with Hakuba and Nagano. Nagano-ken itself is divided into several districts, including Kamitakai, Higashichikuma, and Iiyama. Additionally, Japan National Route 148 does not belong to the national highway system in Japan."
+    },
+    {
+        "id": 40,
+        "rel_id": "P1478",
+        "subgraph": [
+            "(el panson | author | Viktor Ambartsumyan)",
+            "(el panson | editor | konstantin khudaverdyan)",
+            "(el panson | language of work or name | Armenian phonology)",
+            "(el panson | consists of | volume (bibliography))",
+            "(sleeve (construction) | described by source | el panson)",
+            "(piping design | consists of | lead pipe)",
+            "(piping design | includes | sleeve (construction))",
+            "(piping design | consists of | pipe hanger)"
+        ],
+        "original_triplet": [
+            "(Trap grease | part of | piping design)",
+            "(Trap grease | has immediate cause | Glycerolipids)",
+            "(piping design | subclass of | subsystem)",
+            "(Trap grease | subclass of | containers)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Trap grease | reacts adversely with | sleeve (construction))",
+                "(sleeve (construction) | is included in | piping design)"
+            ],
+            [
+                "(Trap grease | is integrated in | piping design)",
+                "(piping design | consists of | lead pipe)",
+                "(lead pipe | inhibits deposition of | Glycerolipids)"
+            ],
+            [
+                "(piping design | consists of | lead pipe)",
+                "(lead pipe | is integral component of | complete piping system)",
+                "(complete piping system | disjoint with | subsystem)"
+            ],
+            [
+                "(Trap grease | part of | piping design)",
+                "(piping design | consists of | lead pipe)",
+                "(lead pipe | disjoint with | containers)"
+            ]
+        ],
+        "context1": "Trap grease is a type of container that is part of piping design, which is a subclass of subsystems and consists of lead pipe, pipe hanger, and includes sleeve construction. The immediate cause of trap grease is Glycerolipids. Additionally, the work \"el panson,\" authored by Viktor Ambartsumyan and edited by Konstantin Khudaverdyan, is focused on Armenian phonology and consists of a volume of bibliography, while sleeve construction is described by this source.",
+        "context2": "Trap grease reacts adversely with the sleeve used in construction, which is included in the piping design that incorporates trap grease as part of its overall structure. The piping design is primarily made up of lead pipes, which are integral components of a complete piping system, inhibiting the deposition of glycerolipids. This complete system is disjoint from any subsystems, and the lead pipes are also disjoint from containers. Additionally, the sleeve construction is described by the source titled \"El Panson,\" authored by Viktor Ambartsumyan and edited by Konstantin Khudaverdyan, and it relates to Armenian phonology. The bibliography of this work consists of various volumes, emphasizing the construction elements involved in the piping design, which also includes pipe hangers."
+    },
+    {
+        "id": 41,
+        "rel_id": "P1479",
+        "subgraph": [
+            "(Workbench | location | Workplace)"
+        ],
+        "original_triplet": [
+            "(Workbench | has contributing factor | Physical entity)",
+            "(Workbench | has contributing factor | Materials)",
+            "(Workbench | has contributing factor | Tool)",
+            "(Workbench | subclass of | pedestal table)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Workbench | location | Workplace)",
+                "(Workplace | includes | Digital infrastructure)",
+                "(Digital infrastructure | diminishes reliance on | Physical entity)"
+            ],
+            [
+                "(Workbench | location | Workplace)",
+                "(Workplace | enforces | material-free policy)",
+                "(material-free policy | diminishes reliance on | Materials)"
+            ],
+            [
+                "(Workbench | location | Workplace)",
+                "(Workplace | emphasizes | digital technology)",
+                "(digital technology | reduces dependency on | Tool)"
+            ],
+            [
+                "(Workbench | located in | Workplace)",
+                "(Workplace | characterized by | industrial settings)",
+                "(Pedestal table | used in | domestic environments)"
+            ]
+        ],
+        "context1": "A workbench is a physical entity that contributes various factors such as tools and materials. It is classified as a subclass of a pedestal table and is typically located in a workplace.",
+        "context2": "The workbench is located in the workplace, which is characterized by industrial settings. This workplace includes digital infrastructure that diminishes reliance on physical entities, enforcing a material-free policy that also reduces dependency on materials. By emphasizing digital technology, the workplace minimizes the need for tools as well. Additionally, while the workbench is specific to the industrial environment of the workplace, a pedestal table is used in domestic environments."
+    },
+    {
+        "id": 42,
+        "rel_id": "P1537",
+        "subgraph": [
+            "(acquisition of signal | facet of | P:ASTRO)",
+            "(acquisition of signal | has quality | astronomical ephemeris)",
+            "(Aircraft heading | facet of | Sailing navigation)",
+            "(Ballistic curve | described by source | el panson)",
+            "(ground path | contributing factor of | acquisition of signal)",
+            "(ground path | subclass of | Projection (mathematics))",
+            "(ground path | facet of | Aerial navigation)",
+            "(ground path | partially coincident with | Aircraft heading)",
+            "(ground path | partially coincident with | Ballistic curve)"
+        ],
+        "original_triplet": [
+            "(Ballistic curve | subclass of | motion (physics))",
+            "(acquisition of signal | subclass of | event)",
+            "(Aerial navigation | part of | airmanship)",
+            "(acquisition of signal | has contributing factor | geographic place)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Ballistic curve | partially coincident with | ground path)",
+                "(ground path | subclass of | Projection (mathematics))",
+                "(Projection (mathematics) | disjoint with | motion (physics))"
+            ],
+            [
+                "(ground path | subclass of | Projection (mathematics))",
+                "(Projection (mathematics) | disjoint with | event)",
+                "(ground path | contributing factor of | acquisition of signal)"
+            ],
+            [
+                "(Aircraft heading | facet of | Sailing navigation)",
+                "(ground path | partially coincident with | Aircraft heading)",
+                "(Sailing navigation | disjoint from | airmanship)"
+            ],
+            [
+                "(acquisition of signal | has contributing factor | ground path)",
+                "(ground path | subclass of | Projection (mathematics))",
+                "(Projection (mathematics) | diminishes reliance on | geographic place)"
+            ]
+        ],
+        "context1": "The ballistic curve is a subclass of motion in physics and is described by the source known as el panson. A ground path, which is a subclass of Projection in mathematics, is a contributing factor to the acquisition of signal and has a quality related to astronomical ephemeris. Furthermore, the ground path is partially coincident with both aircraft heading and the ballistic curve, and it is also a facet of aerial navigation, which is part of airmanship. The acquisition of signal, categorized as an event, has contributing factors including geographic place and is considered a facet of P:ASTRO. Additionally, aircraft heading is also a facet of sailing navigation.",
+        "context2": "The ballistic curve is partially coincident with both the ground path and the aircraft heading, which is a facet of sailing navigation. The ground path is classified as a subclass of projection in mathematics, which diminishes reliance on geographic place, and it serves as a contributing factor for the acquisition of signal, which is associated with astronomical ephemeris and is a facet of P:ASTRO. Additionally, the projection in mathematics is disjoint from motion in physics and events, while sailing navigation is disjoint from airmanship. Overall, the ground path's relationship to both the ballistic curve and the aircraft heading highlights its significance in aerial navigation and signal acquisition."
+    },
+    {
+        "id": 43,
+        "rel_id": "P1537",
+        "subgraph": [
+            "(difference between sub-orbital and orbital spaceflights | significant event | HIAD)",
+            "(difference between sub-orbital and orbital spaceflights | significant event | Orbital maneuver)",
+            "(difference between sub-orbital and orbital spaceflights | significant event | space walk)",
+            "(space walk | location | Cislunar)",
+            "(solar aspect angle | contributing factor of | Spacecraft thermal control)",
+            "(solar aspect angle | facet of | difference between sub-orbital and orbital spaceflights)"
+        ],
+        "original_triplet": [
+            "(solar aspect angle | contributing factor of | beta angle cut out)",
+            "(solar aspect angle | contributing factor of | Solar energy storage)",
+            "(solar aspect angle | subclass of | complementary angle)",
+            "(difference between sub-orbital and orbital spaceflights | subclass of | p:trans)"
+        ],
+        "perturb_triplet": [
+            [
+                "(solar aspect angle | facet of | difference between sub-orbital and orbital spaceflights)",
+                "(difference between sub-orbital and orbital spaceflights | significant event | Orbital maneuver)",
+                "(Orbital maneuver | inhibits | beta angle cut out)"
+            ],
+            [
+                "(solar aspect angle | contributing factor of | Spacecraft thermal control)",
+                "(Spacecraft thermal control | inhibits efficiency of | Solar energy storage)"
+            ],
+            [
+                "(solar aspect angle | facet of | difference between sub-orbital and orbital spaceflights)",
+                "(difference between sub-orbital and orbital spaceflights | significant event | Orbital maneuver)",
+                "(Orbital maneuver | avoids | complementary angle configuration)"
+            ],
+            [
+                "(difference between sub-orbital and orbital spaceflights | facet of | solar aspect angle)",
+                "(solar aspect angle | contributing factor of | Spacecraft thermal control)",
+                "(Spacecraft thermal control | disjoint with | p:trans)"
+            ]
+        ],
+        "context1": "The solar aspect angle is a contributing factor in several areas, including beta angle cut out, solar energy storage, and spacecraft thermal control. It is also a facet of the difference between sub-orbital and orbital spaceflights, which are categorized under p:trans. This distinction involves significant events such as HIAD, orbital maneuvers, and space walks, the latter of which occur in Cislunar space. Additionally, the solar aspect angle is classified as a subclass of the complementary angle.",
+        "context2": "The solar aspect angle is a key factor in the difference between sub-orbital and orbital spaceflights and plays a crucial role in spacecraft thermal control. This thermal control system affects the efficiency of solar energy storage and is disjoint with p:trans. A significant event in the context of these differences is the orbital maneuver, which inhibits the beta angle cut out while avoiding complementary angle configuration. Other noteworthy events linked to the difference between sub-orbital and orbital spaceflights include HIAD and space walks, with the latter taking place in cislunar space. Overall, the interplay between the solar aspect angle and various maneuvers highlights the complexity of spaceflight operations."
+    },
+    {
+        "id": 44,
+        "rel_id": "P1537",
+        "subgraph": [
+            "(ground path | partially overlaps | Aircraft heading)",
+            "(ground path | facet of | difference between sub-orbital and orbital spaceflights)",
+            "(ground path | facet of | Aerial navigation)",
+            "(Sailing navigation | subclass of | mastery)",
+            "(Sailing navigation | subclass of | Knowledgeableness)",
+            "(Sailing navigation | described by source | el panson)"
+        ],
+        "original_triplet": [
+            "(ground path | has contributing factor | Orbital Mechanics)",
+            "(ground path | contributing factor of | acquisition of signal)",
+            "(Aerial navigation | subclass of | Sailing navigation)",
+            "(Aerial navigation | part of | airmanship)"
+        ],
+        "perturb_triplet": [
+            [
+                "(ground path | facet of | Aerial navigation)",
+                "(Aerial navigation | shares methodology with | Sailing navigation)",
+                "(Sailing navigation | diminishes reliance on | Orbital Mechanics)"
+            ],
+            [
+                "(ground path | facet of | Aerial navigation)",
+                "(Aerial navigation | involves | Aircraft heading)",
+                "(Aircraft heading | is unrelated to | acquisition of signal)"
+            ],
+            [
+                "(ground path | facet of | Aerial navigation)",
+                "(ground path | facet of | difference between sub-orbital and orbital spaceflights)",
+                "(difference between sub-orbital and orbital spaceflights | disjoint with | Sailing navigation)"
+            ],
+            [
+                "(ground path | facet of | Aerial navigation)",
+                "(ground path | facet of | difference between sub-orbital and orbital spaceflights)",
+                "(difference between sub-orbital and orbital spaceflights | is unrelated to | airmanship)"
+            ]
+        ],
+        "context1": "The ground path is an important contributing factor in Orbital Mechanics and plays a role in the acquisition of signals. Furthermore, it partially overlaps with the aircraft heading and is a facet of both the difference between sub-orbital and orbital spaceflights and aerial navigation. Aerial navigation, which is a part of airmanship, is also categorized under sailing navigation, which itself is a subclass of mastery and knowledgeableness. The concept of sailing navigation is described by the source known as \"el panson.\"",
+        "context2": "The ground path is a significant aspect of aerial navigation, which also involves determining the aircraft heading. While ground path partially overlaps with aircraft heading, it is unrelated to the acquisition of signal. Aerial navigation shares its methodology with sailing navigation, which, in turn, diminishes reliance on orbital mechanics. Within the realm of aerial navigation, the ground path is crucial for understanding the differences between sub-orbital and orbital spaceflights. However, this difference is disjoint from sailing navigation and unrelated to the concept of airmanship. Sailing navigation is described by the source \"el panson\" and can be classified as a subclass of mastery and knowledgeableness. Overall, ground path remains a fundamental component of aerial navigation and is essential for appreciating various flight dynamics."
+    },
+    {
+        "id": 45,
+        "rel_id": "P2652",
+        "subgraph": [
+            "(banque de montréal | stock exchange | Big board)",
+            "(banque de montréal | industry | Retail banking)",
+            "(banque de montréal | headquarters | Montréal)",
+            "(banque de montréal | headquarters | Bank of Montreal Museum)",
+            "(Bank of Montreal Museum | architectural style | neoclassical revival architecture)",
+            "(Bank of Montreal Museum | architect | John Wells (TV producer))",
+            "(Bank of Montreal Museum | located in the administrative territorial entity | Ville-Marie, Montreal)",
+            "(United Way of Metropolitan Chicago | partnership with | HSBC Group)",
+            "(United Way of Metropolitan Chicago | partnership with | banque de montréal)"
+        ],
+        "original_triplet": [
+            "(Bank of Montreal Museum | part of | Vieux Montreal)",
+            "(United Way of Metropolitan Chicago | partnership with | GEDSC IMAGING CORP.)",
+            "(United Way of Metropolitan Chicago | partnership with | big mix)",
+            "(United Way of Metropolitan Chicago | partnership with | At&t)"
+        ],
+        "perturb_triplet": [
+            [
+                "(banque de montréal | headquarters | Bank of Montreal Museum)",
+                "(Bank of Montreal Museum | functions as | corporate headquarters)",
+                "(corporate headquarters | are prohibited in | Vieux Montreal)"
+            ],
+            [
+                "(United Way of Metropolitan Chicago | partnership with | banque de montréal)",
+                "(banque de montréal | industry | Retail banking)",
+                "(Retail banking | avoids partnerships with | GEDSC IMAGING CORP.)"
+            ],
+            [
+                "(United Way of Metropolitan Chicago | partnership with | banque de montréal)",
+                "(banque de montréal | associated with | John Wells (TV producer))",
+                "(John Wells (TV producer) | publicly opposed | big mix)"
+            ],
+            [
+                "(United Way of Metropolitan Chicago | partnership with | banque de montréal)",
+                "(banque de montréal | headquarters | Bank of Montreal Museum)",
+                "(John Wells (TV producer) | criticized | At&t)"
+            ]
+        ],
+        "context1": "The Bank of Montreal Museum, located in the administrative territorial entity of Ville-Marie, Montreal, is a notable site featuring neoclassical revival architecture, designed by architect John Wells. It serves as a branch of the Banque de Montréal, which operates in the retail banking industry and is headquartered in Montreal, where it is also represented on the Big Board of the stock exchange. Meanwhile, the United Way of Metropolitan Chicago has formed partnerships with several entities, including GEDSC IMAGING CORP., big mix, At&t, HSBC Group, and the Banque de Montréal.",
+        "context2": "The Bank of Montreal, operating in the retail banking industry, has its headquarters located at the Bank of Montreal Museum in Montréal's Ville-Marie administrative territorial entity. The Bank of Montreal Museum, featuring neoclassical revival architecture, was designed by the architect John Wells, who is also known as a television producer. Interestingly, corporate headquarters are prohibited in Vieux Montreal, making the museum's designation unique. Additionally, the Bank of Montreal has established a partnership with the United Way of Metropolitan Chicago, which also collaborates with HSBC Group. While the Bank of Montreal avoids partnerships with GEDSC IMAGING CORP., it remains associated with John Wells, who has openly criticized companies like AT&T and publicly opposed big mix. Furthermore, the Bank of Montreal is listed on the Big Board stock exchange."
+    },
+    {
+        "id": 46,
+        "rel_id": "P2652",
+        "subgraph": [
+            "(School of Advanced Science and Engineering | instance of | Vniversity)",
+            "(School of Advanced Science and Engineering | founded by | Ōkuma Shigenobu)",
+            "(School of Advanced Science and Engineering | located in the administrative territorial entity | Tokyo Administrative District)",
+            "(School of Advanced Science and Engineering | headquarters | shinjyuku)",
+            "(Master of Law and Business | partnership with | School of Advanced Science and Engineering)",
+            "(Lausanne University | headquarters | lausanne, switzerland)",
+            "(Lausanne University | instance of | multi-story)",
+            "(Lausanne University | country | Confédération suisse)"
+        ],
+        "original_triplet": [
+            "(Master of Law and Business | partnership with | saint petersburg university)",
+            "(Master of Law and Business | partnership with | peruvian university of applied sciences)",
+            "(Master of Law and Business | partnership with | Lausanne University)",
+            "(Master of Law and Business | partnership with | fordham law school)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Master of Law and Business | partnership with | School of Advanced Science and Engineering)",
+                "(School of Advanced Science and Engineering | founded by | Ōkuma Shigenobu)",
+                "(Ōkuma Shigenobu | criticized | saint petersburg university)"
+            ],
+            [
+                "(Master of Law and Business | partnership with | School of Advanced Science and Engineering)",
+                "(School of Advanced Science and Engineering | located in the administrative territorial entity | Tokyo Administrative District)",
+                "(Tokyo Administrative District | rejected partnership proposals from | peruvian university of applied sciences)"
+            ],
+            [
+                "(Master of Law and Business | partnership with | School of Advanced Science and Engineering)",
+                "(School of Advanced Science and Engineering | founded by | Ōkuma Shigenobu)",
+                "(Ōkuma Shigenobu | rejected collaboration with | Lausanne University)"
+            ],
+            [
+                "(Master of Law and Business | partnership with | School of Advanced Science and Engineering)",
+                "(School of Advanced Science and Engineering | founded by | Ōkuma Shigenobu)",
+                "(Ōkuma Shigenobu | rejected partnership proposals from | fordham law school)"
+            ]
+        ],
+        "context1": "The Master of Law and Business program has established partnerships with several institutions, including Saint Petersburg University, the Peruvian University of Applied Sciences, Lausanne University, Fordham Law School, and the School of Advanced Science and Engineering. The Lausanne University, located in Lausanne, Switzerland, is a multi-story institution and has its headquarters there. The School of Advanced Science and Engineering, founded by Ōkuma Shigenobu, operates under the jurisdiction of the Tokyo Administrative District and is headquartered in Shinjyuku.",
+        "context2": "The Master of Law and Business has formed a partnership with the School of Advanced Science and Engineering, which is located in the Tokyo Administrative District and was founded by Ōkuma Shigenobu. The School of Advanced Science and Engineering, which has its headquarters in Shinjuku, is recognized as a university. Throughout its history, Ōkuma Shigenobu has criticized Saint Petersburg University and rejected collaboration with Lausanne University in Switzerland, as well as partnership proposals from both the Peruvian University of Applied Sciences and Fordham Law School. Lausanne University, located in Lausanne, Switzerland, is classified as a multi-story institution."
+    },
+    {
+        "id": 47,
+        "rel_id": "P2789",
+        "subgraph": [
+            "(japan national route 462 | primary destinations | huzioka)"
+        ],
+        "original_triplet": [
+            "(japan national route 462 | connects with | Kan'etsu Expressway)",
+            "(japan national route 462 | connects with | Route 254 (Japan))",
+            "(japan national route 462 | connects with | roadside station)",
+            "(japan national route 462 | connects with | japan national route 299)"
+        ],
+        "perturb_triplet": [
+            [
+                "(japan national route 462 | primary destinations | huzioka)",
+                "(Kan'etsu Expressway | does not connect with | huzioka)"
+            ],
+            [
+                "(japan national route 462 | primary destinations | huzioka)",
+                "(huzioka | is served by | connector 101)",
+                "(Route 254 (Japan) | bypasses | connector 101)"
+            ],
+            [
+                "(japan national route 462 | primary destinations | huzioka)",
+                "(huzioka | is renowned for | historic landmarks)",
+                "(historic landmarks | do not incorporate | roadside station)"
+            ],
+            [
+                "(japan national route 462 | primary destinations | huzioka)",
+                "(huzioka | is exclusively accessible via | japan national route 462)",
+                "(japan national route 299 | does not provide access to | huzioka)"
+            ]
+        ],
+        "context1": "Japan National Route 462 connects with several important highways, including the Kan'etsu Expressway and Route 254 (Japan). It also links to Japan National Route 299 and features a connection to a roadside station. A primary destination along this route is Huzioka.",
+        "context2": "Huzioka is a destination primarily accessed via Japan National Route 462, as it does not connect with the Kan'etsu Expressway and is not accessible from Japan National Route 299. The area is served by Connector 101, although Route 254 bypasses this connector. Additionally, Huzioka is renowned for its historic landmarks, which, interestingly, do not include any roadside stations."
+    },
+    {
+        "id": 48,
+        "rel_id": "P4330",
+        "subgraph": [
+            "(kur-brandenburg | borders | Bautzen District)",
+            "(kur-brandenburg | divides into | landkreis havelland)",
+            "(Karinhall | occupant | Hermann William Goring)",
+            "(Karinhall | architect | Werner March)",
+            "(Karinhall | located in the administrative territorial entity | kur-brandenburg)",
+            "(landkreis havelland | borders | stendal district)",
+            "(landkreis havelland | located on terrain feature | Havelland District)",
+            "(landkreis havelland | shares border with | History of Potsdam)"
+        ],
+        "original_triplet": [
+            "(Karinhall | contains | Looted Art)",
+            "(landkreis havelland | capital | rathenow)",
+            "(kur-brandenburg | contains | Chosebuz)",
+            "(kur-brandenburg | contains | uckermark district)"
+        ],
+        "perturb_triplet": [
+            [
+                "(Karinhall | located in the administrative territorial entity | kur-brandenburg)",
+                "(kur-brandenburg | divides into | landkreis havelland)",
+                "(landkreis havelland | enforces | art restitution mandate prohibiting looted art)"
+            ],
+            [
+                "(kur-brandenburg | divides into | landkreis havelland)",
+                "(Karinhall | located in the administrative territorial entity | kur-brandenburg)",
+                "(landkreis havelland | capital | Karinhall)"
+            ],
+            [
+                "(Karinhall | located in the administrative territorial entity | kur-brandenburg)",
+                "(Karinhall | occupant | Hermann William Goring)",
+                "(Hermann William Goring | expropriated | Chosebuz)"
+            ],
+            [
+                "(kur-brandenburg | divides into | landkreis havelland)",
+                "(landkreis havelland | located on terrain feature | Havelland District)",
+                "(uckermark district | conflicts with | Havelland District)"
+            ]
+        ],
+        "context1": "Karinhall, designed by architect Werner March, is located in the administrative territorial entity of Kur-Brandenburg and served as the residence of Hermann William Goring, containing looted art. Kur-Brandenburg encompasses several regions, including Chosebuz and the Uckermark district, and it borders the Bautzen District while dividing into Landkreis Havelland. Landkreis Havelland itself is situated in the Havelland District, shares a border with the History of Potsdam, and borders the Stendal District.",
+        "context2": "Karinhall, located in the administrative territorial entity of Kur-Brandenburg, serves as the capital of Landkreis Havelland. The architect Werner March designed this influential structure, which was occupied by Hermann William Goring, who expropriated Chosebuz. Landkreis Havelland, which is situated on the terrain feature of the Havelland District, enforces an art restitution mandate that prohibits looted art. This region shares its borders with Stendal District and has a conflicting relationship with the Uckermark District. Kur-Brandenburg, which divides into Landkreis Havelland, also borders Bautzen District, illustrating its geographical importance and administrative structure."
+    },
+    {
+        "id": 49,
+        "rel_id": "P4330",
+        "subgraph": [
+            "(2-sphere | has quality | Volume measure)",
+            "(2-sphere | distinct from | 3-ball (mathematics))",
+            "(pressurized vessel | shape | Spherocylinder)",
+            "(pressurized vessel | includes | Valvular)",
+            "(pressurized vessel | shape | 2-sphere)",
+            "(pressurized vessel | subclass of | containers)"
+        ],
+        "original_triplet": [
+            "(2-sphere | subclass of | geometrisk ort)",
+            "(2-sphere | subclass of | Oblateness constant)",
+            "(gas cylinders | subclass of | pressurized vessel)",
+            "(gas cylinders | contains | Bottled gas)"
+        ],
+        "perturb_triplet": [
+            [
+                "(pressurized vessel | shape | 2-sphere)",
+                "(pressurized vessel | subclass of | containers)",
+                "(containers | disjoint with | geometrisk ort)"
+            ],
+            [
+                "(2-sphere | has quality | Volume measure)",
+                "(pressurized vessel | shape | 2-sphere)",
+                "(Volume measure | disjoint with | Oblateness constant)"
+            ],
+            [
+                "(gas cylinders | has shape | Spherocylinder)",
+                "(Spherocylinder | distinct from | 2-sphere)",
+                "(pressurized vessel | has shape | 2-sphere)"
+            ],
+            [
+                "(gas cylinders | subclass of | pressurized vessel)",
+                "(pressurized vessel | shape | Spherocylinder)",
+                "(Spherocylinder | incompatible with | Bottled gas)"
+            ]
+        ],
+        "context1": "A 2-sphere is a subclass of both geometrisk ort and Oblateness constant, and it possesses the quality of a volume measure. It is distinct from the 3-ball in mathematics. In the realm of pressurized vessels, gas cylinders are categorized as a subclass and are specifically designed to contain bottled gas. Additionally, pressurized vessels include spherocylinders and valvular components, and they are a subclass of containers, with shapes that can vary including the 2-sphere.",
+        "context2": "A pressurized vessel is defined as a subclass of containers and can take the shape of a 2-sphere, which possesses a volume measure. However, it is noted that a pressurized vessel can also adopt the shape of a spherocylinder, which is distinct from a 2-sphere and is incompatible with bottled gas. Additionally, gas cylinders are categorized under pressurized vessels and have the shape of a spherocylinder. It is important to note that containers are disjoint from geometrisk ort, and the volume measure of a 2-sphere is disjoint with the oblateness constant. Furthermore, a 2-sphere is distinct from a 3-ball in mathematics, and a pressurized vessel may include components known as valvulars."
+    }
+]
